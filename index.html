@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar NZF & Amonia</title>
+<meta name="claude:search" content="Dashboard monitoring regulasi IMO Net-Zero Framework dan amonia sebagai bahan bakar kapal. Berisi early warning system dengan indikator lampu lalu lintas, peta risiko, pembaruan terhadap kajian sebelumnya, strategi penanggulangan bisnis, dan umpan berita yang diperbarui otomatis. Tampilan seperti peta navigasi laut dengan rute milestone regulasi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: briefing desk for a decision team, precise and calm
+   IDEA: a ship's nautical chart (ECDIS) plotting the regulatory voyage
+   PICTURE: route chart with waypoint buoys for each IMO milestone and the ship at today
+   COLOUR+TYPE: chart-paper / deep-sea ground, sea teal, international-orange accent; IBM Plex Sans + Condensed
+   LAYOUT: finding + key figures, route chart, EWS grid, risk map, paper update, strategy board, news */
+:root{color-scheme:light dark;
+--bg:light-dark(#eef2ef,#071d24);--panel:light-dark(#ffffff,#0c2a33);--panel2:light-dark(#f6f8f6,#0f323c);
+--ink:light-dark(#0d2a33,#e4efee);--mute:light-dark(#4f666d,#9db5b8);--line:light-dark(#d3ddd9,#1d4550);
+--sea:light-dark(#0f5c6e,#4fb3c4);--seaSoft:light-dark(#d9e9ea,#123f4a);--acc:light-dark(#e2501a,#ff7a45);
+--g:light-dark(#1b8a5e,#3ccf8e);--a:light-dark(#b97c0c,#f2b84b);--r:light-dark(#c73a33,#ff6b61);
+--cond:"IBM Plex Sans Condensed","IBM Plex Sans","Arial Narrow",system-ui,sans-serif;
+--gS:light-dark(#dff2e8,#123b2e);--aS:light-dark(#fbf0d9,#3d321a);--rS:light-dark(#fbe3e1,#43201f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--cond),"IBM Plex Sans",sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(24px,3vw,32px)}h3{font-size:18px}
+a{color:var(--sea)}.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.mute{color:var(--mute)}.small{font-size:13px}.lede{max-width:70ch;margin:8px 0 22px;color:var(--mute)}
+.ico{width:18px;height:18px;stroke-width:2;vertical-align:-3px;flex:none}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.st-red{background:var(--rS);color:var(--r)}.st-amber{background:var(--aS);color:var(--a)}.st-green{background:var(--gS);color:var(--g)}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}.d-red{background:var(--r)}.d-amber{background:var(--a)}.d-green{background:var(--g)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.grid{display:grid;gap:16px}
+button,select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px}
+button{cursor:pointer;font-weight:600}button[aria-pressed=true]{background:var(--sea);color:var(--panel);border-color:var(--sea)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-family:var(--cond);font-size:18px;white-space:nowrap}
+.brand svg{width:30px;height:30px}
+.nav .scroll{display:flex;gap:4px;margin-left:auto}
+.nav .scroll a{flex:none;text-decoration:none;color:var(--mute);font-weight:500;padding:10px 12px;border-radius:8px;font-size:15px}
+.nav .scroll a:hover{background:var(--panel2);color:var(--ink)}
+@media(max-width:900px){.nav{position:static}.nav .wrap{flex-wrap:wrap}.nav .scroll{margin-left:0;width:100%}}
+</style>
+<nav class="nav"><div class="wrap">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="var(--sea)"/><circle cx="16" cy="16" r="9" fill="none" stroke="var(--panel)" stroke-width="1.5" opacity=".5"/><path d="M16 16 L27 9" stroke="var(--acc)" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="16" r="2.5" fill="var(--panel)"/><circle cx="22" cy="20" r="1.8" fill="var(--acc)"/></svg>Radar NZF & Amonia</div>
+  <div class="scroll">
+    <a href="#rute">Rute regulasi</a><a href="#ews">EWS</a><a href="#risiko">Peta risiko</a><a href="#paper">Update paper</a><a href="#strategi">Strategi</a><a href="#berita">Berita</a><a href="#metode">Metode</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--panel) 0,var(--bg) 100%);border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(30px,4.4vw,50px);max-width:22ch;margin-top:12px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-family:var(--cond);font-size:clamp(26px,3vw,36px);line-height:1.1;white-space:nowrap}
+.kpi>span{font-size:13px;color:var(--mute)}
+.level{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:6px 14px;border-radius:99px;background:var(--aS);color:var(--a)}
+.htop{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,48px);align-items:center}
+.radar{position:relative;aspect-ratio:1;max-width:440px;width:100%;justify-self:center}
+.radar svg{width:100%;height:100%;display:block}
+.sweep{transform-origin:50% 50%;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rcap{font-size:13px;color:var(--mute);text-align:center;margin-top:6px}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.htop{grid-template-columns:1fr}.radar{max-width:320px}}
+</style>
+<header class="band hero"><div class="wrap">
+ <div class="htop">
+  <div>
+  <span class="level" id="level"><i data-lucide="siren" class="ico"></i><span>Status: memuat…</span></span>
+  <h1 id="finding">Memuat data radar…</h1>
+  <p class="lede" id="levelNote"></p>
+  </div>
+  <figure style="margin:0"><div class="radar"><svg id="radarSvg" viewBox="0 0 400 400" role="img" aria-label="Radar status sepuluh indikator EWS"></svg></div><figcaption class="rcap">Radar EWS: semakin dekat ke pusat, semakin mendesak. Arahkan kursor ke titik untuk melihat nama indikator.</figcaption></figure>
+ </div>
+  <div class="kpis">
+    <div class="kpi"><b id="kDays">–</b><span>hari menuju MEPC 86 (8 Apr 2027)</span></div>
+    <div class="kpi"><b id="kEws">–</b><span>indikator EWS: merah / kuning / hijau</span></div>
+    <div class="kpi"><b id="kNews">–</b><span>berita relevan 30 hari terakhir</span></div>
+    <div class="kpi"><b id="kUpd">–</b><span id="kUpdL">pembaruan berita terakhir</span></div>
+  </div>
+</div></header>
+
+<style>
+.route{background:var(--seaSoft);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:16px;padding:12px 18px;border-top:1px solid var(--line);background:var(--panel);font-size:13px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.vlist{display:none;list-style:none;margin:0;padding:16px 18px 6px}
+.vlist li{display:grid;grid-template-columns:22px 1fr;gap:10px;padding-bottom:14px;position:relative}
+.vlist li::before{content:"";position:absolute;left:10px;top:20px;bottom:0;border-left:2px dashed var(--sea);opacity:.5}
+.vlist li:last-child::before{display:none}
+@media(max-width:640px){.route .fig{display:none}.vlist{display:block}}
+</style>
+<section class="band" id="rute"><div class="wrap">
+  <h2>Rute regulasi: kapal kita sekarang di antara MEPC 85 dan MEPC 86</h2>
+  <p class="lede">Setiap pelampung adalah milestone IMO. Garis penuh menunjukkan perjalanan yang sudah lewat, garis putus menunjukkan rencana. Jarak antartitik tidak proporsional dengan waktu.</p>
+  <div class="route">
+    <div class="fig" id="routeFig"><svg id="routeSvg" role="img" aria-label="Peta rute milestone regulasi IMO dari 2025 sampai 2040"></svg></div>
+    <ol class="vlist" id="routeList"></ol>
+    <div class="legend"><span><span class="dot" style="background:var(--mute)"></span>Sudah terjadi</span><span><span class="dot" style="background:var(--acc)"></span>Milestone berikutnya</span><span><span class="dot" style="background:var(--sea)"></span>Rencana jangka panjang</span><span><i data-lucide="ship" class="ico"></i>Posisi hari ini</span></div>
+  </div>
+</div></section>
+
+<style>
+.ewsbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ewsgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.ews{display:flex;flex-direction:column;gap:10px;border-left-width:5px}
+.ews.red{border-left-color:var(--r)}.ews.amber{border-left-color:var(--a)}.ews.green{border-left-color:var(--g)}
+.ews .top{display:flex;align-items:center;gap:10px}
+.ews .badge{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--panel2);color:var(--sea);flex:none}
+.ews .top div{flex:1}.ews .grp{font-size:13px;color:var(--mute)}
+.ews .read{font-family:var(--cond);font-weight:600;font-size:19px;line-height:1.25}
+.ews .trig{font-size:14px;background:var(--panel2);border-radius:10px;padding:8px 10px}
+.ews .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--mute);margin-top:auto}
+.ews .meta a{color:var(--sea)}
+.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--seaSoft);color:var(--sea);white-space:nowrap}
+.stale{color:var(--a);font-weight:600}
+</style>
+<section class="band" id="ews" style="background:var(--panel2);border-block:1px solid var(--line)"><div class="wrap">
+  <h2>Early warning system: regulasi merah, infrastruktur mulai hijau</h2>
+  <p class="lede">Sepuluh indikator utama, masing-masing dengan pembacaan terakhir, ambang pemicu perubahan status, dan sumbernya. Klik filter untuk menyaring.</p>
+  <div class="ewsbar" id="ewsFilter"></div>
+  <div class="grid ewsgrid" id="ewsGrid"></div>
+</div></section>
+
+<style>
+.rgrid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start}
+.matrix{display:grid;grid-template-columns:34px repeat(5,minmax(0,1fr));grid-template-rows:repeat(5,minmax(64px,auto)) 30px;gap:4px}
+.cell{border-radius:8px;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:4px;padding:4px}
+.ylab,.xlab{font-size:12px;color:var(--mute);display:grid;place-items:center}
+.chip{font:600 13px var(--cond);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:3px 7px;cursor:pointer;min-height:28px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+.axis{font-size:13px;color:var(--mute);text-align:center;margin-top:6px}
+.rlist{display:grid;gap:10px}
+.ritem{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:center;padding:12px 14px}
+.ritem .sc{font:700 20px var(--cond);width:42px;height:42px;border-radius:10px;display:grid;place-items:center}
+.ritem.on{outline:2px solid var(--acc)}
+.press{font-size:13px;white-space:nowrap;text-align:right}
+@media(max-width:860px){.rgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="risiko"><div class="wrap">
+  <h2>Peta risiko: regulasi dan harga memimpin, bunkering domestik jadi celah</h2>
+  <p class="lede">Matriks kemungkinan × dampak (skala 1–5). Panah tekanan berita dihitung otomatis dari berita 30 hari terakhir: berita negatif dikurangi berita positif untuk tiap risiko.</p>
+  <div class="grid rgrid">
+    <div class="card"><div class="matrix" id="matrix"></div><div class="axis">Kemungkinan →</div></div>
+    <div class="rlist" id="rlist"></div>
+  </div>
+</div></section>
+
+<style>
+.pgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr))}
+.pq{display:grid;gap:10px}.pq .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 10px;align-items:start}
+.pq dl{margin:0;display:grid;gap:8px}.pq dt{font-size:13px;font-weight:600;color:var(--mute)}.pq dd{margin:0}
+.ev{display:flex;flex-wrap:wrap;gap:6px}
+.s-partial{background:var(--aS);color:var(--a)}.s-shift{background:var(--seaSoft);color:var(--sea)}.s-open{background:var(--rS);color:var(--r)}.s-pending{background:var(--panel2);color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mute);font-weight:600}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<section class="band" id="paper" style="background:var(--panel2);border-block:1px solid var(--line)"><div class="wrap">
+  <h2>Update terhadap paper: kerangka masih berlaku, waktunya bergeser</h2>
+  <p class="lede">Empat pertanyaan kajian lanjutan "After DBTC-IKMS", masing-masing dengan kondisi terkini, implikasinya bagi paper, dan indikator EWS pendukung. Jumlah berita baru per pertanyaan dihitung otomatis.</p>
+  <div class="grid pgrid" id="pgrid"></div>
+  <div class="card" style="margin-top:16px">
+    <h3><i data-lucide="file-text" class="ico"></i> Baseline klaim dan asumsi paper</h3>
+    <div class="scroll"><table class="stack" id="claims"><thead><tr><th>Klaim / asumsi paper</th><th>Baseline</th><th>Status kini</th><th>Catatan</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</div></section>
+
+<style>
+.sgrid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.scol h3{display:flex;align-items:center;gap:8px;padding-bottom:10px;border-bottom:2px solid var(--sea);margin-bottom:12px}
+.scol{display:grid;gap:12px;align-content:start}
+.strat{display:grid;gap:8px;padding:16px}
+.strat .h{display:flex;gap:10px;align-items:center}
+.strat .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--seaSoft);color:var(--sea);flex:none}
+.strat b{font-family:var(--cond);font-size:17px;line-height:1.2}
+.strat p{margin:0;font-size:15px}
+.strat .tr{font-size:13px;color:var(--mute)}
+.t-No-regret{background:var(--gS);color:var(--g)}.t-Hedge{background:var(--seaSoft);color:var(--sea)}.t-Trigger{background:color-mix(in srgb,var(--acc) 16%,transparent);color:var(--acc)}
+@media(max-width:900px){.sgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="strategi"><div class="wrap">
+  <h2>Strategi countermeasure: buka opsi sekarang, komit saat pemicu terpenuhi</h2>
+  <p class="lede">Usulan dibagi menjadi tiga tipe. <b>No-regret</b> tetap bernilai di semua skenario. <b>Hedge</b> menjaga opsi dengan biaya kecil. <b>Trigger</b> hanya dijalankan bila sinyal EWS terpenuhi. Klik sebuah risiko di peta untuk menyorot strategi terkait.</p>
+  <div class="grid sgrid" id="sgrid"></div>
+</div></section>
+
+<style>
+.ngrid{grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start}
+.ntools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.ntools input{flex:1 1 220px}
+.news{display:grid;gap:10px}
+.ni{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:14px 16px}
+.ni .sig{width:34px;height:34px;border-radius:10px;display:grid;place-items:center}
+.sig.pos{background:var(--gS);color:var(--g)}.sig.neg{background:var(--rS);color:var(--r)}.sig.neu{background:var(--panel2);color:var(--mute)}
+.ni a{color:var(--ink);font-weight:600;text-decoration:none}.ni a:hover{color:var(--sea);text-decoration:underline}
+.ni .m{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13px;color:var(--mute);margin-top:6px;align-items:center}
+.more{margin-top:12px}
+.ms{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ms li{display:grid;grid-template-columns:auto 1fr;gap:12px}
+.ms .pin{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--sea);color:var(--panel)}
+.ms .plan .pin{background:var(--panel2);color:var(--sea);border:2px dashed var(--sea)}
+.empty{padding:24px;text-align:center;color:var(--mute)}
+@media(max-width:900px){.ngrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="berita" style="background:var(--panel2);border-block:1px solid var(--line)"><div class="wrap">
+  <h2>Berita & milestone: diperbarui otomatis setiap pagi</h2>
+  <p class="lede">Berita dikumpulkan dari Google News (Inggris dan Indonesia), lalu diberi tag risiko, pertanyaan paper, dan arah sinyal secara otomatis. Item bertanda <b>kurasi</b> sudah diverifikasi manual.</p>
+  <div class="grid ngrid">
+    <div>
+      <div class="ntools">
+        <input id="q" type="search" placeholder="Cari berita, mis. bunkering, MEPC, B50" aria-label="Cari berita">
+        <select id="fRisk" aria-label="Filter risiko"><option value="">Semua risiko</option></select>
+        <select id="fSig" aria-label="Filter sinyal"><option value="">Semua sinyal</option><option value="neg">Negatif bagi jalur amonia</option><option value="pos">Positif bagi jalur amonia</option><option value="neu">Netral</option></select>
+      </div>
+      <div class="news" id="news"></div>
+      <button class="more" id="more" hidden>Tampilkan lebih banyak</button>
+    </div>
+    <aside class="card">
+      <h3 style="margin-bottom:14px"><i data-lucide="map-pin" class="ico"></i> Milestone bunkering amonia</h3>
+      <ul class="ms" id="ms"></ul>
+    </aside>
+  </div>
+</div></section>
+
+<style>
+.foot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.foot h3{margin-bottom:8px}.foot p,.foot li{font-size:15px;color:var(--mute)}.foot ul{padding-left:18px;margin:0}
+details{margin-top:24px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:13px}
+@media(max-width:860px){.foot{grid-template-columns:1fr}}
+</style>
+<footer class="band" id="metode"><div class="wrap">
+  <div class="foot">
+    <div><h3>Metode</h3><p id="note"></p><p>Skala risiko: kemungkinan dan dampak 1–5, skor = K × D. Status EWS diperbarui manual di <code>data/dashboard.json</code> saat ada milestone baru.</p></div>
+    <div><h3>Pembaruan otomatis</h3><ul><li>GitHub Actions menjalankan <code>scripts/fetch_news.py</code> setiap hari pukul 06:17 WITA.</li><li>Berita disimpan di <code>data/news.json</code>, dengan arsip 180 hari.</li><li>Tekanan berita per risiko dihitung di browser.</li></ul></div>
+    <div><h3>Batasan</h3><ul><li>Tag otomatis berbasis kata kunci, jadi bisa salah klasifikasi. Verifikasi dulu sebelum dikutip.</li><li>Angka harga mengikuti tanggal sumbernya.</li><li>Baseline paper menunggu dokumen final.</li></ul></div>
+  </div>
+  <details><summary>Struktur data untuk diedit tim</summary><pre>data/dashboard.json  → headline, timeline, indicators (EWS), risks, papers, paper_claims, strategies, milestones
+data/news.json       → dibuat otomatis; item dengan "curated": true tidak pernah dihapus
+scripts/fetch_news.py → daftar QUERIES dan kata kunci sinyal bisa ditambah</pre></details>
+  <p class="small mute" id="stamp" style="margin-top:18px"></p>
+</div></footer>
+
+<script src="assets/lucide.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icon=(n,c='ico')=>`<i data-lucide="${esc(n)}" class="${c}"></i>`;
+const today=new Date();today.setHours(0,0,0,0);
+const pd=s=>{const[y,m,d]=String(s).slice(0,10).split('-').map(Number);return new Date(y,m-1,d)};
+const fmt=s=>pd(s).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});
+const daysAgo=s=>Math.round((today-pd(s))/864e5);
+const ST={red:'Merah',amber:'Kuning',green:'Hijau'};
+const PS={partial:'Sebagian berlaku',shift:'Bergeser',open:'Belum terjawab',pending:'Menunggu paper'};
+let D,N,selRisk=null,ewsF='all',shown=12;
+const refresh=()=>{try{lucide.createIcons()}catch(e){}};
+
+async function load(){
+  try{
+    const [d,n]=await Promise.all(['data/dashboard.json','data/news.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(u);return r.json()})));
+    D=d;N=n;render();
+  }catch(e){
+    $('#finding').textContent='Data belum bisa dimuat';
+    $('#levelNote').textContent='Buka halaman ini lewat GitHub Pages atau server lokal (misalnya: python -m http.server), bukan langsung sebagai file.';
+  }
+}
+
+function pressure(id){
+  let p=0,c=0;for(const it of N.items){if(daysAgo(it.date)>30||!(it.risks||[]).includes(id))continue;c++;p+=it.signal==='neg'?1:it.signal==='pos'?-1:0}
+  return {p,c};
+}
+
+function render(){
+  const h=D.headline;
+  $('#finding').textContent=h.finding;$('#levelNote').textContent=h.level_note;
+  $('#level').innerHTML=icon('siren')+`<span>Status: ${esc(h.level)}</span>`;
+  const m86=D.timeline.find(t=>t.label==='MEPC 86');
+  $('#kDays').textContent=m86?Math.max(0,Math.round((pd(m86.date)-today)/864e5)):'–';
+  const cnt=s=>D.indicators.filter(i=>i.status===s).length;
+  $('#kEws').innerHTML=`<span style="color:var(--r)">${cnt('red')}</span> / <span style="color:var(--a)">${cnt('amber')}</span> / <span style="color:var(--g)">${cnt('green')}</span>`;
+  $('#kNews').textContent=N.items.filter(i=>daysAgo(i.date)<=30).length;
+  const up=new Date(N.updated);$('#kUpd').textContent=up.toLocaleDateString('id-ID',{day:'numeric',month:'short'});
+  $('#kUpdL').textContent=`pembaruan berita terakhir, ${up.toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'})}`;
+  $('#note').textContent=D.meta.assessment_note;
+  $('#stamp').textContent=`Data kurasi: ${fmt(D.meta.curated_updated)} · Berita: ${up.toLocaleString('id-ID')} · ${N.fetched||0} item diambil pada pembaruan terakhir`;
+  radar();route();ews();matrix();papers();strategies();newsUI();milestones();refresh();
+}
+
+/* ---------- Radar ---------- */
+function radar(){
+  const C=200,R={red:62,amber:112,green:162},col={red:'var(--r)',amber:'var(--a)',green:'var(--g)'};
+  const groups=[...new Set(D.indicators.map(i=>i.group))],step=360/groups.length;
+  const xy=(r,a)=>[C+r*Math.cos((a-90)*Math.PI/180),C+r*Math.sin((a-90)*Math.PI/180)];
+  let g=`<defs><radialGradient id="rg"><stop offset="0" stop-color="var(--sea)" stop-opacity=".22"/><stop offset="1" stop-color="var(--sea)" stop-opacity=".04"/></radialGradient>
+   <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--sea)" stop-opacity="0"/><stop offset="1" stop-color="var(--sea)" stop-opacity=".35"/></linearGradient></defs>
+   <circle cx="${C}" cy="${C}" r="188" fill="url(#rg)" stroke="var(--line)"/>`;
+  [['red',86],['amber',136],['green',186]].forEach(([s,r])=>{g+=`<circle cx="${C}" cy="${C}" r="${r}" fill="none" stroke="${col[s]}" stroke-opacity=".45" stroke-dasharray="3 5"/>`});
+  groups.forEach((gr,k)=>{const a=k*step,[x,y]=xy(188,a);g+=`<line x1="${C}" y1="${C}" x2="${x}" y2="${y}" stroke="var(--sea)" stroke-opacity=".18"/>`;
+    const [lx,ly]=xy(173,a+step/2);g+=`<text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="600" fill="var(--mute)" opacity=".85">${esc(gr)}</text>`});
+  g+=`<g class="sweep"><path d="M${C} ${C} L${C} ${C-188} A188 188 0 0 1 ${xy(188,40).join(' ')} Z" fill="url(#sw)"/></g>`;
+  groups.forEach((gr,k)=>{const its=D.indicators.filter(i=>i.group===gr);its.forEach((it,j)=>{
+    const a=k*step+step*(its.length===1?.27:(j+1)/(its.length+1)),r=R[it.status]-18+(j%2)*12,[x,y]=xy(r,a);
+    g+=`<g><title>${esc(it.id)} · ${esc(it.name)}: ${esc(it.reading)}</title><circle cx="${x}" cy="${y}" r="13" fill="${col[it.status]}" fill-opacity=".18"/><circle cx="${x}" cy="${y}" r="6.5" fill="${col[it.status]}" stroke="var(--panel)" stroke-width="2"/>
+    <text x="${x}" y="${y-13}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">${esc(it.id)}</text></g>`})});
+  g+=`<circle cx="${C}" cy="${C}" r="22" fill="var(--panel)" stroke="var(--acc)" stroke-width="2"/><text x="${C}" y="${C+4}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--acc)">NZF</text>`;
+  $('#radarSvg').innerHTML=g;
+}
+
+/* ---------- Route chart ---------- */
+const svg=$('#routeSvg'),fig=$('#routeFig');
+function route(){
+  const T=D.timeline;
+  $('#routeList').innerHTML=T.map(t=>{const col=t.kind==='past'?'var(--mute)':t.kind==='next'?'var(--acc)':'var(--sea)';
+    return `<li><span class="dot" style="background:${col};width:14px;height:14px;margin-top:4px"></span><div><b>${esc(t.label)}</b> <span class="mute small">${fmt(t.date)}</span><br>${esc(t.text)}</div></li>`}).join('');
+  drawRoute();
+}
+function drawRoute(){
+  if(!D)return;const W=fig.clientWidth,H=fig.clientHeight;if(!W)return;
+  const T=D.timeline,n=T.length,pad=Math.max(56,W*.06),x=i=>pad+i*(W-2*pad)/(n-1);
+  const y=i=>H*.52+Math.sin(i*1.1)*H*.08;
+  let ti=0;for(let i=0;i<n-1;i++){const a=pd(T[i].date),b=pd(T[i+1].date);if(today>=a&&today<b){ti=i+(today-a)/(b-a);break}if(today>=b)ti=i+1}
+  const pt=f=>{const i=Math.min(n-2,Math.floor(f)),k=f-i;return[x(i)+(x(i+1)-x(i))*k,y(i)+(y(i+1)-y(i))*k]};
+  let contours='';for(let k=0;k<7;k++){const yy=H*(.12+k*.13);contours+=`<path d="M0 ${yy} C ${W*.25} ${yy-26}, ${W*.5} ${yy+30}, ${W*.75} ${yy-10} S ${W} ${yy+12}, ${W} ${yy}" fill="none" stroke="var(--sea)" stroke-opacity="${.07+k%2*.05}" stroke-width="1.2"/>`}
+  let grid='';for(let gx=0;gx<W;gx+=80)grid+=`<line x1="${gx}" y1="0" x2="${gx}" y2="${H}" stroke="var(--sea)" stroke-opacity=".06"/>`;
+  const path=(a,b)=>{let d='';for(let i=a;i<=b;i++)d+=(i===a?'M':'L')+x(i)+' '+y(i);return d};
+  const [sx,sy]=pt(ti);const cut=Math.floor(ti);
+  let past=`M${x(0)} ${y(0)}`;for(let i=1;i<=cut;i++)past+=` L${x(i)} ${y(i)}`;past+=` L${sx} ${sy}`;
+  let fut=`M${sx} ${sy}`;for(let i=cut+1;i<n;i++)fut+=` L${x(i)} ${y(i)}`;
+  const small=W<820;
+  const marks=T.map((t,i)=>{const col=t.kind==='past'?'var(--mute)':t.kind==='next'?'var(--acc)':'var(--sea)';const up=i%2===0;const ly=up?y(i)-34:y(i)+40;
+    const yr=pd(t.date).getFullYear();
+    return `<g><line x1="${x(i)}" y1="${y(i)}" x2="${x(i)}" y2="${up?y(i)-22:y(i)+22}" stroke="${col}" stroke-width="1.5" stroke-dasharray="2 3"/>
+    <circle cx="${x(i)}" cy="${y(i)}" r="${t.kind==='next'?11:8}" fill="var(--panel)" stroke="${col}" stroke-width="3"/><circle cx="${x(i)}" cy="${y(i)}" r="3.5" fill="${col}"/>
+    <text x="${x(i)}" y="${ly}" text-anchor="middle" font-family="IBM Plex Sans Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="${small?12:14}" fill="var(--ink)">${esc(t.label)}</text>
+    <text x="${x(i)}" y="${ly+(up?-16:16)}" text-anchor="middle" font-size="12" fill="var(--mute)">${small?yr:esc(fmt(t.date))}</text>
+    ${small?'':`<text x="${x(i)}" y="${ly+(up?-32:32)}" text-anchor="middle" font-size="12" fill="var(--mute)">${esc(t.text)}</text>`}</g>`}).join('');
+  const ship=`<g transform="translate(${sx},${sy-4})"><circle r="26" fill="var(--acc)" fill-opacity=".14"><animate attributeName="r" values="18;30;18" dur="3s" repeatCount="indefinite"/></circle>
+    <path d="M-18 2 L18 2 L12 12 L-13 12 Z" fill="var(--ink)"/><rect x="-9" y="-9" width="13" height="11" rx="1.5" fill="var(--ink)"/><rect x="-6" y="-6" width="3" height="3" fill="var(--panel)"/><rect x="-1" y="-6" width="3" height="3" fill="var(--panel)"/><rect x="5" y="-16" width="4" height="14" fill="var(--acc)"/>
+    <text y="34" text-anchor="middle" font-size="12" font-weight="700" fill="var(--acc)">Hari ini</text></g>`;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  svg.innerHTML=grid+contours+`<path d="${past}" fill="none" stroke="var(--mute)" stroke-width="3" stroke-linecap="round"/><path d="${fut}" fill="none" stroke="var(--sea)" stroke-width="3" stroke-dasharray="9 7" stroke-linecap="round"/>`+marks+ship+
+   `<g transform="translate(${W-46},38)" opacity=".55"><circle r="22" fill="none" stroke="var(--sea)"/><path d="M0 -20 L5 0 L0 20 L-5 0 Z" fill="var(--sea)"/><text y="-26" text-anchor="middle" font-size="11" fill="var(--sea)" font-weight="700">U</text></g>`;
+}
+const roRoute=new ResizeObserver(drawRoute);roRoute.observe(fig);
+
+/* ---------- EWS ---------- */
+function ews(){
+  const groups=['all',...new Set(D.indicators.map(i=>i.group))];
+  $('#ewsFilter').innerHTML=groups.map(g=>`<button data-g="${esc(g)}" aria-pressed="${g===ewsF}">${g==='all'?'Semua':esc(g)}</button>`).join('')+
+   ['red','amber','green'].map(s=>`<button data-g="${s}" aria-pressed="${s===ewsF}"><span class="dot d-${s}"></span> ${ST[s]}</button>`).join('');
+  const list=D.indicators.filter(i=>ewsF==='all'||i.group===ewsF||i.status===ewsF);
+  $('#ewsGrid').innerHTML=list.map(i=>`<article class="card ews ${esc(i.status)}">
+    <div class="top"><span class="badge">${icon(i.icon)}</span><div><div class="grp">${esc(i.id)} · ${esc(i.group)}</div><h3>${esc(i.name)}</h3></div><span class="pill st-${esc(i.status)}"><span class="dot d-${esc(i.status)}"></span>${ST[i.status]}</span></div>
+    <div class="read">${esc(i.reading)}</div><div>${esc(i.detail)}</div>
+    <div class="trig">${icon('crosshair')} <b>Pemicu:</b> ${esc(i.trigger)}</div>
+    <div class="meta"><span>Per ${fmt(i.as_of)}${i.stale?' · <span class="stale">perlu data baru</span>':''}</span>${i.risks.map(r=>`<span class="tag">${esc(r)}</span>`).join('')}${i.papers.map(p=>`<span class="tag">${esc(p)}</span>`).join('')}</div>
+    <div class="meta">${i.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${icon('external-link')} ${esc(s.t)}</a>`).join('')}</div></article>`).join('');
+  refresh();
+}
+$('#ewsFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ewsF=b.dataset.g;ews()});
+
+/* ---------- Risk matrix ---------- */
+const heat=s=>s>=16?'var(--rS)':s>=10?'var(--aS)':s>=5?'color-mix(in srgb,var(--aS) 45%,var(--panel2))':'var(--gS)';
+function matrix(){
+  let h='';
+  for(let im=5;im>=1;im--){
+    h+=`<div class="ylab">${im}</div>`;
+    for(let l=1;l<=5;l++){const rs=D.risks.filter(r=>r.l===l&&r.i===im);
+      h+=`<div class="cell" style="background:${heat(l*im)}">${rs.map(r=>`<button class="chip" data-r="${esc(r.id)}" aria-pressed="${selRisk===r.id}" title="${esc(r.name)}">${esc(r.id)}</button>`).join('')}</div>`}
+  }
+  h+=`<div class="xlab">D↑</div>`+[1,2,3,4,5].map(v=>`<div class="xlab">${v}</div>`).join('');
+  $('#matrix').innerHTML=h;
+  const sorted=[...D.risks].sort((a,b)=>b.l*b.i-a.l*a.i);
+  $('#rlist').innerHTML=sorted.map(r=>{const s=r.l*r.i,{p,c}=pressure(r.id);
+    const arrow=p>0?`<span style="color:var(--r)">${icon('trending-up')} +${p}</span>`:p<0?`<span style="color:var(--g)">${icon('trending-down')} ${p}</span>`:`<span class="mute">${icon('minus')} 0</span>`;
+    return `<div class="card ritem${selRisk===r.id?' on':''}" data-r="${esc(r.id)}"><span class="sc" style="background:${heat(s)}">${s}</span>
+     <div><b>${esc(r.id)} · ${esc(r.name)}</b><div class="small mute">${esc(r.why)}</div></div>
+     <div class="press">${arrow}<div class="small mute">${c} berita/30 hr</div></div></div>`}).join('');
+  refresh();
+}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-r]');if(!t||!D)return;selRisk=selRisk===t.dataset.r?null:t.dataset.r;matrix();strategies();if(t.classList.contains('chip'))return});
+
+/* ---------- Paper ---------- */
+function papers(){
+  $('#pgrid').innerHTML=D.papers.map(p=>{const c=N.items.filter(i=>daysAgo(i.date)<=30&&(i.papers||[]).includes(p.id)).length;
+    return `<article class="card pq"><div class="h"><h3>${esc(p.id)} · ${esc(p.q)}</h3><span class="pill s-${esc(p.status)}">${PS[p.status]}</span></div>
+    <dl><dt>Kondisi terkini</dt><dd>${esc(p.now)}</dd><dt>Implikasi bagi paper</dt><dd>${esc(p.impact)}</dd></dl>
+    <div class="ev">${p.ev.map(e=>{const ind=D.indicators.find(i=>i.id===e);return ind?`<span class="pill st-${esc(ind.status)}"><span class="dot d-${esc(ind.status)}"></span>${esc(e)} ${esc(ind.name)}</span>`:''}).join('')}<span class="pill s-pending">${icon('newspaper')} ${c} berita baru</span></div></article>`}).join('');
+  $('#claims tbody').innerHTML=D.paper_claims.map(c=>`<tr><td>${esc(c.claim)}</td><td>${esc(c.baseline)}</td><td><span class="pill s-${esc(c.status)}">${PS[c.status]||esc(c.status)}</span></td><td>${esc(c.note)}</td></tr>`).join('');
+}
+
+/* ---------- Strategies ---------- */
+function strategies(){
+  const hs=[['2026–2027','Sekarang–2027','zap'],['2027–2030','2027–2030','git-branch'],['2030+','2030 ke atas','flag']];
+  $('#sgrid').innerHTML=hs.map(([k,lab,ic])=>`<div class="scol"><h3>${icon(ic)} ${esc(lab)}</h3>${D.strategies.filter(s=>s.h===k).map(s=>{const hit=!selRisk||s.risks.includes(selRisk);
+    return `<article class="card strat" style="${hit?'':'opacity:.35'}"><div class="h"><span class="ic">${icon(s.icon)}</span><b>${esc(s.name)}</b></div>
+    <div><span class="pill t-${esc(s.type)}">${esc(s.type)}</span> ${s.risks.map(r=>`<span class="tag">${esc(r)}</span>`).join(' ')}</div>
+    <p>${esc(s.do)}</p><div class="tr">${icon('crosshair')} Pemicu: ${esc(s.trigger)}</div></article>`}).join('')}</div>`).join('');
+  refresh();
+}
+
+/* ---------- News ---------- */
+function newsUI(){
+  $('#fRisk').innerHTML='<option value="">Semua risiko</option>'+D.risks.map(r=>`<option value="${esc(r.id)}">${esc(r.id)} · ${esc(r.name)}</option>`).join('');
+  drawNews();
+}
+function drawNews(){
+  const q=$('#q').value.trim().toLowerCase(),fr=$('#fRisk').value,fs=$('#fSig').value;
+  const list=N.items.filter(i=>(!q||(i.title+' '+i.source).toLowerCase().includes(q))&&(!fr||(i.risks||[]).includes(fr))&&(!fs||i.signal===fs));
+  const sigI={pos:'arrow-up-right',neg:'arrow-down-right',neu:'minus'};
+  $('#news').innerHTML=list.length?list.slice(0,shown).map(i=>`<article class="card ni"><span class="sig ${esc(i.signal)}">${icon(sigI[i.signal]||'minus')}</span>
+    <div><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+    <div class="m"><span>${esc(i.source||'—')}</span><span>${fmt(i.date)}</span>${i.curated?'<span class="tag" style="background:var(--gS);color:var(--g)">kurasi</span>':''}${(i.risks||[]).map(r=>`<span class="tag">${esc(r)}</span>`).join('')}${(i.papers||[]).map(p=>`<span class="tag" style="background:var(--panel2);color:var(--mute)">${esc(p)}</span>`).join('')}</div></div></article>`).join(''):'<div class="card empty">Tidak ada berita yang cocok dengan filter ini.</div>';
+  $('#more').hidden=list.length<=shown;refresh();
+}
+['#q','#fRisk','#fSig'].forEach(s=>$(s).addEventListener('input',()=>{shown=12;drawNews()}));
+$('#more').addEventListener('click',()=>{shown+=12;drawNews()});
+function milestones(){
+  $('#ms').innerHTML=D.milestones.map(m=>`<li class="${m.plan?'plan':''}"><span class="pin">${icon(m.plan?'clock':'anchor')}</span><div><b>${esc(m.place)}</b> <span class="small mute">${fmt(m.date)}${m.plan?' · rencana':''}</span><br><span class="small">${esc(m.text)}</span> <a class="small" href="${esc(m.u)}" target="_blank" rel="noopener">sumber</a></div></li>`).join('');
+}
+load();
+}
+</script>
+</body>
+</html>

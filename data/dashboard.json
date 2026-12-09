@@ -1,0 +1,672 @@
+{
+  "meta": {
+    "title": "Radar NZF & Amonia Marine Fuel",
+    "subtitle": "Monitoring kelanjutan kajian Team Ammonite (DBTC-IKMS 2026)",
+    "curated_updated": "2026-12-09",
+    "assessment_note": "Status EWS, skor risiko, dan strategi adalah penilaian awal berbasis sumber yang dicantumkan. Perlu divalidasi tim sebelum dipakai di paper atau presentasi."
+  },
+  "headline": {
+    "finding": "MEPC 85 menunda NZF lagi. Adopsi kini ditargetkan Oktober 2027, kepatuhan mulai 2030.",
+    "level": "SIAGA",
+    "level_note": "Arah regulasi tetap (GFI well-to-wake + insentif bahan bakar ZNZ), tapi waktunya bergeser dan trajektorinya dibuat lunak di awal."
+  },
+  "timeline": [
+    {
+      "date": "2025-04-11",
+      "label": "MEPC 83",
+      "text": "Draft NZF disetujui",
+      "kind": "past",
+      "src": "https://imo.org/en/MediaCentre/MeetingSummaries/Pages/MEPC-83-Summary-Temporary.aspx"
+    },
+    {
+      "date": "2025-10-17",
+      "label": "MEPC/ES.2",
+      "text": "Adopsi ditunda setahun",
+      "kind": "past",
+      "src": "https://www.hilldickinson.com/our-view/articles/imo-s-net-zero-framework-adoption-adjourned-and-consensus-building-continues/"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "MEPC 85",
+      "text": "Tidak diadopsi, outline baru",
+      "kind": "past",
+      "src": "https://ww2.eagle.org/en/rules-and-resources/regulatory-updates/regulatory-news/MEPC85.html"
+    },
+    {
+      "date": "2027-04-08",
+      "label": "MEPC 86",
+      "text": "Persetujuan untuk sirkulasi",
+      "kind": "next",
+      "src": "https://ww2.eagle.org/en/rules-and-resources/regulatory-updates/regulatory-news/MEPC85.html"
+    },
+    {
+      "date": "2027-10-15",
+      "label": "MEPC 87",
+      "text": "Target adopsi NZF",
+      "kind": "next",
+      "src": "https://ww2.eagle.org/en/rules-and-resources/regulatory-updates/regulatory-news/MEPC85.html"
+    },
+    {
+      "date": "2029-01-01",
+      "label": "Berlaku",
+      "text": "Target entry into force 2029",
+      "kind": "future",
+      "src": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/"
+    },
+    {
+      "date": "2030-01-01",
+      "label": "Kepatuhan",
+      "text": "Periode kepatuhan pertama",
+      "kind": "future",
+      "src": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/"
+    },
+    {
+      "date": "2035-01-01",
+      "label": "Review",
+      "text": "Review trajektori (≤2035)",
+      "kind": "future",
+      "src": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/"
+    },
+    {
+      "date": "2040-01-01",
+      "label": "Target 2040",
+      "text": "Target trajektori GFI",
+      "kind": "future",
+      "src": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/"
+    }
+  ],
+  "indicators": [
+    {
+      "id": "E1",
+      "icon": "landmark",
+      "group": "Regulasi",
+      "name": "Status adopsi NZF",
+      "status": "red",
+      "reading": "Ditunda ke MEPC 87 (11–15 Okt 2027)",
+      "detail": "MEPC 85 tidak mengadopsi amandemen MARPOL Annex VI. Negosiasi lanjut lewat ISWG-GHG 24 (31 Mar–6 Apr 2027).",
+      "trigger": "Naik ke kuning bila MEPC 86 (8 Apr 2027) menyetujui teks untuk disirkulasikan; hijau bila diadopsi di MEPC 87.",
+      "risks": [
+        "R1"
+      ],
+      "papers": [
+        "Q1"
+      ],
+      "as_of": "2026-12-04",
+      "src": [
+        {
+          "t": "ABS — Brief MEPC 85",
+          "u": "https://ww2.eagle.org/en/rules-and-resources/regulatory-updates/regulatory-news/MEPC85.html"
+        },
+        {
+          "t": "Lloyd's Register — MEPC 85",
+          "u": "https://www.lr.org/en/knowledge/regulatory-updates/imo-meetings-and-future-legislation/mepc-85-summary-report/"
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "icon": "calendar-clock",
+      "group": "Regulasi",
+      "name": "Jadwal kepatuhan",
+      "status": "amber",
+      "reading": "Berlaku 2029, kepatuhan mulai 1 Jan 2030",
+      "detail": "Outline MEPC 85 menargetkan entry into force 2029 dan periode kepatuhan pertama 1 Januari 2030.",
+      "trigger": "Merah bila target adopsi 2027 bergeser lagi; hijau bila tanggal ini dikunci dalam teks yang diadopsi.",
+      "risks": [
+        "R1"
+      ],
+      "papers": [
+        "Q1",
+        "Q2"
+      ],
+      "as_of": "2026-12-04",
+      "src": [
+        {
+          "t": "DNV — Outline kerangka GHG",
+          "u": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/"
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "icon": "trending-up",
+      "group": "Regulasi",
+      "name": "Bentuk trajektori GFI",
+      "status": "amber",
+      "reading": "Lunak di awal, makin curam; target 2040",
+      "detail": "Pendekatan hibrida: satu kurva lalu pecah jadi dua tier. Review paling lambat 2035. Tekanan permintaan bahan bakar ZNZ bergeser ke belakang.",
+      "trigger": "Pantau angka tier dan tahun pemisahan kurva saat teks hukum disusun (April 2027).",
+      "risks": [
+        "R1",
+        "R6"
+      ],
+      "papers": [
+        "Q2",
+        "Q3"
+      ],
+      "as_of": "2026-12-04",
+      "src": [
+        {
+          "t": "DNV — Outline kerangka GHG",
+          "u": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/"
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "icon": "badge-check",
+      "group": "Regulasi",
+      "name": "Pengakuan amonia di LCA",
+      "status": "amber",
+      "reading": "Belum ada faktor default amonia",
+      "detail": "Faktor default baru disetujui untuk LNG fosil, LNG sintetis, dan etanol tebu. Nilai well-to-tank aktual yang tersertifikasi didukung untuk semua jalur bahan bakar.",
+      "trigger": "Hijau bila faktor default amonia (hijau/biru) disetujui; merah bila amonia biru dikecualikan dari status ZNZ.",
+      "risks": [
+        "R2"
+      ],
+      "papers": [
+        "Q4"
+      ],
+      "as_of": "2026-12-04",
+      "src": [
+        {
+          "t": "DNV — Outline kerangka GHG",
+          "u": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/"
+        },
+        {
+          "t": "Lloyd's Register — MEPC 85",
+          "u": "https://www.lr.org/en/knowledge/regulatory-updates/imo-meetings-and-future-legislation/mepc-85-summary-report/"
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "icon": "ship",
+      "group": "Pasar",
+      "name": "Momentum order kapal amonia",
+      "status": "red",
+      "reading": "4 order amonia vs 73 LNG (Semester I 2026)",
+      "detail": "Total order kapal berbahan bakar alternatif turun ke 137 di Semester I 2026. LNG tetap dominan, metanol hanya 2.",
+      "trigger": "Kuning bila order amonia tahunan melewati 15 kapal; hijau bila melewati 30.",
+      "risks": [
+        "R6"
+      ],
+      "papers": [
+        "Q3"
+      ],
+      "as_of": "2026-07-02",
+      "src": [
+        {
+          "t": "Argus — Order kapal BBM alternatif S1 2026",
+          "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2847293-alternative-fuel-vessel-orders-fall-in-1h-2026-dnv"
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "icon": "fuel",
+      "group": "Infrastruktur",
+      "name": "Kesiapan bunkering amonia global",
+      "status": "green",
+      "reading": "3 operasi komersial pertama di 2026",
+      "detail": "Ulsan port-to-ship (Apr 2026), STS NYK di Jepang (Sep 2026), dan STS 1.000 t amonia hijau di Zhoushan (13 Okt 2026).",
+      "trigger": "Pantau hub terdekat (Singapura: bunker vessel pertama dijadwalkan 2027) dan inisiatif di Indonesia.",
+      "risks": [
+        "R4"
+      ],
+      "papers": [
+        "Q2"
+      ],
+      "as_of": "2026-10-14",
+      "src": [
+        {
+          "t": "Ship & Bunker — Zhoushan",
+          "u": "https://shipandbunker.com/news/apac/965358-cmbtechs-ammonia-fuelled-bulker-bunkers-green-ammonia-in-china"
+        },
+        {
+          "t": "Maritime Executive — Ulsan",
+          "u": "https://maritime-executive.com/article/first-commercial-bunkering-of-ammonia-completed-on-exmar-ship-in-ulsan"
+        }
+      ]
+    },
+    {
+      "id": "E7",
+      "icon": "circle-dollar-sign",
+      "group": "Pasar",
+      "name": "Harga amonia rendah-karbon",
+      "status": "amber",
+      "reading": "Tawaran hijau Asia US$600–700/t; standar RFNBO >US$800/t",
+      "detail": "Angka dari laporan Des 2025 dan Feb 2026. Data harga perlu diperbarui berkala dari asesmen pasar.",
+      "trigger": "Hijau bila tawaran hijau Asia stabil di bawah US$600/t; merah bila di atas US$900/t.",
+      "risks": [
+        "R3"
+      ],
+      "papers": [
+        "Q1",
+        "Q4"
+      ],
+      "as_of": "2026-02-10",
+      "stale": true,
+      "src": [
+        {
+          "t": "S&P Global — pasar amonia rendah-karbon",
+          "u": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/121125-low-carbon-ammonia-markets-firm-ahead-of-eu-carbon-border-rules"
+        },
+        {
+          "t": "QCIntel — amonia hijau >US$800/t",
+          "u": "https://www.qcintel.com/hydrogen/article/over-800-mt-for-highest-standard-green-ammonia-says-am-green-exec-report-58393.html"
+        }
+      ]
+    },
+    {
+      "id": "E8",
+      "icon": "shield-check",
+      "group": "Keselamatan",
+      "name": "Kerangka keselamatan amonia",
+      "status": "green",
+      "reading": "Pedoman interim MSC disetujui (Mei 2026)",
+      "detail": "IMO MSC menyetujui pedoman interim kapal berbahan bakar amonia beserta pedoman pelatihan awak.",
+      "trigger": "Merah bila terjadi insiden kebocoran amonia besar pada operasi bunkering atau kapal.",
+      "risks": [
+        "R5"
+      ],
+      "papers": [
+        "Q2"
+      ],
+      "as_of": "2026-09-18",
+      "src": [
+        {
+          "t": "Safety4Sea — STS pertama & pedoman MSC",
+          "u": "https://safety4sea.com/world-first-ship-to-ship-ammonia-bunkering-marks-step-toward-fuel-supply-at-sea/"
+        }
+      ]
+    },
+    {
+      "id": "E9",
+      "icon": "euro",
+      "group": "Regional",
+      "name": "Tekanan karbon regional (UE)",
+      "status": "amber",
+      "reading": "EU ETS 100% mulai 2026; surplus FuelEU €180–210/tCO2e",
+      "detail": "Penalti FuelEU setara sekitar €640/tCO2e untuk VLSFO. Relevan untuk pelayaran internasional (PIS non-captive), kecil untuk armada domestik eks-PIS.",
+      "trigger": "Pantau reformasi EU ETS/MRV/FuelEU 2026 dan apakah UE menahan diri bila NZF diadopsi.",
+      "risks": [
+        "R7"
+      ],
+      "papers": [
+        "Q1"
+      ],
+      "as_of": "2026-09-29",
+      "src": [
+        {
+          "t": "S&P Global — FuelEU & IMO",
+          "u": "https://www.spglobal.com/energy/en/news-research/blog/shipping/051526-shipping-decarbonization-options-geopolitical-uncertainties"
+        },
+        {
+          "t": "WFW — Reformasi EU ETS maritim",
+          "u": "https://www.wfw.com/articles/reform-of-maritime-eu-ets-mrv-and-fueleu-what-to-expect/"
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "icon": "leaf",
+      "group": "Domestik",
+      "name": "Bridge fuel domestik (biofuel)",
+      "status": "green",
+      "reading": "B40 wajib untuk kapal berbendera RI; B50 ditargetkan 2026",
+      "detail": "Data presentasi IMO Future Fuels: 111 kapal PIS siap biodiesel, 5 siap LPG, 2 mesin siap amonia (tangki perlu modifikasi). Hanya 35 terminal siap B40.",
+      "trigger": "Merah bila B50 ditunda atau ada isu kualitas FAME yang mengganggu operasi kapal.",
+      "risks": [
+        "R8",
+        "R6"
+      ],
+      "papers": [
+        "Q3"
+      ],
+      "as_of": "2026-02-01",
+      "src": [
+        {
+          "t": "IMO Future Fuels — Indonesia Marine Biofuel Pathway",
+          "u": "https://futurefuels.imo.org/wp-content/uploads/2026/02/09.-Indonesias-Marine-Biofuel-Pathway-for-energy-transition.pdf"
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "icon": "scale",
+      "name": "Ketidakpastian regulasi IMO",
+      "l": 4,
+      "i": 5,
+      "why": "NZF dua kali tertunda; sinyal harga dan reward ZNZ belum pasti sampai Okt 2027.",
+      "kw": [
+        "net-zero framework",
+        "nzf",
+        "mepc",
+        "imo ghg",
+        "gfi",
+        "greenhouse gas fuel intensity",
+        "carbon levy",
+        "kerangka net-zero"
+      ]
+    },
+    {
+      "id": "R2",
+      "icon": "file-check-2",
+      "name": "Status amonia (hijau/biru) di LCA",
+      "l": 3,
+      "i": 4,
+      "why": "Belum ada faktor default amonia; amonia yang 'dihitung' bergantung sertifikasi WtT aktual.",
+      "kw": [
+        "life-cycle",
+        "lca",
+        "well-to-wake",
+        "well-to-tank",
+        "fuel certification",
+        "blue ammonia",
+        "chain of custody",
+        "amonia biru"
+      ]
+    },
+    {
+      "id": "R3",
+      "icon": "banknote",
+      "name": "Harga & pasokan amonia rendah-karbon",
+      "l": 4,
+      "i": 4,
+      "why": "Tawaran hijau masih jauh di atas amonia abu-abu; proyek skala besar baru mulai pasok ~2028.",
+      "kw": [
+        "ammonia price",
+        "green ammonia",
+        "low-carbon ammonia",
+        "harga amonia",
+        "amonia hijau",
+        "offtake"
+      ]
+    },
+    {
+      "id": "R4",
+      "icon": "anchor",
+      "name": "Infrastruktur bunkering di Indonesia",
+      "l": 4,
+      "i": 4,
+      "why": "Hub global mulai beroperasi; belum terpantau rencana bunkering amonia di Indonesia dalam sumber yang dikumpulkan.",
+      "kw": [
+        "ammonia bunkering",
+        "bunker vessel",
+        "bunkering amonia",
+        "ship-to-ship ammonia",
+        "port-to-ship"
+      ]
+    },
+    {
+      "id": "R5",
+      "icon": "triangle-alert",
+      "name": "Keselamatan & kompetensi awak",
+      "l": 3,
+      "i": 5,
+      "why": "Toksisitas amonia; pedoman interim sudah ada tapi pengalaman operasi masih tipis.",
+      "kw": [
+        "ammonia leak",
+        "ammonia safety",
+        "toxic",
+        "kebocoran amonia",
+        "seafarer training",
+        "interim guidelines"
+      ]
+    },
+    {
+      "id": "R6",
+      "icon": "lock",
+      "name": "Lock-in bridge fuel (LNG)",
+      "l": 4,
+      "i": 3,
+      "why": "Orderbook didominasi LNG; investasi LNG bisa menunda kebutuhan amonia.",
+      "kw": [
+        "lng-fuelled",
+        "lng bunkering",
+        "methanol-fuelled",
+        "dual-fuel",
+        "lng fueled",
+        "methanol"
+      ]
+    },
+    {
+      "id": "R7",
+      "icon": "globe",
+      "name": "Fragmentasi aturan regional",
+      "l": 3,
+      "i": 3,
+      "why": "EU ETS/FuelEU berjalan sendiri; berisiko rezim ganda bagi pelayaran internasional.",
+      "kw": [
+        "eu ets",
+        "fueleu",
+        "regional",
+        "emission trading",
+        "carbon border",
+        "cbam"
+      ]
+    },
+    {
+      "id": "R8",
+      "icon": "landmark",
+      "name": "Arah kebijakan domestik",
+      "l": 3,
+      "i": 3,
+      "why": "Prioritas nasional condong ke biofuel (B40/B50); peta jalan dekarbonisasi maritim masih difinalkan.",
+      "kw": [
+        "pertamina",
+        "b40",
+        "b50",
+        "biodiesel",
+        "esdm",
+        "kemenhub",
+        "indonesia",
+        "roadmap hidrogen",
+        "peta jalan"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "id": "Q1",
+      "q": "Apa dari paper yang masih berlaku pasca-MEPC 85?",
+      "status": "partial",
+      "now": "Arsitektur yang dibahas paper (standar intensitas GFI well-to-wake + mekanisme ekonomi + insentif ZNZ) dipertahankan di outline MEPC 85. Yang bergeser adalah waktu: adopsi 2027, berlaku 2029, kepatuhan 2030.",
+      "impact": "Logika kerangka keputusan (stress test, gate investasi) tetap relevan; parameter waktu dan harga karbon perlu diuji ulang sebagai skenario.",
+      "ev": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "Q2",
+      "q": "Pathway baru dengan fokus horizon G1–G2",
+      "status": "shift",
+      "now": "Trajektori lunak di awal dan curam belakangan, dengan target 2040 dan review ≤2035. Bunkering amonia komersial baru dimulai di Asia Timur pada 2026.",
+      "impact": "Tekanan kepatuhan jangka dekat lebih rendah, jadi G1–G2 sebaiknya diisi langkah opsi (ready, kompetensi, pilot) dan bukan konversi penuh.",
+      "ev": [
+        "E3",
+        "E6",
+        "E8"
+      ]
+    },
+    {
+      "id": "Q3",
+      "q": "Bridge fuel sebelum amonia",
+      "status": "partial",
+      "now": "LNG mendominasi orderbook global; di dalam negeri, B40 sudah wajib untuk kapal berbendera Indonesia dan B50 ditargetkan.",
+      "impact": "Biofuel adalah bridge paling siap untuk armada eks-PIS; LNG perlu dinilai terhadap risiko lock-in.",
+      "ev": [
+        "E5",
+        "E10"
+      ]
+    },
+    {
+      "id": "Q4",
+      "q": "Amonia jenis apa yang diakui di bawah NZF?",
+      "status": "open",
+      "now": "Belum ada faktor default amonia. WtT aktual yang tersertifikasi didukung, dan kerangka sertifikasi serta chain-of-custody masih dikembangkan.",
+      "impact": "Asumsi jenis amonia di paper dipertahankan, tapi diberi catatan bahwa status ZNZ bergantung sertifikasi jalur produksinya.",
+      "ev": [
+        "E4",
+        "E7"
+      ]
+    }
+  ],
+  "paper_claims": [
+    {
+      "claim": "Menunggu ekstraksi dari paper/deck final IKMS 2026",
+      "baseline": "—",
+      "status": "pending",
+      "note": "Lampirkan PDF/PPTX final; asumsi, gate investasi, dan angka kunci akan dimasukkan di sini sebagai baseline."
+    }
+  ],
+  "strategies": [
+    {
+      "h": "2026–2027",
+      "type": "No-regret",
+      "icon": "radar",
+      "name": "Re-run skenario di tiap milestone IMO",
+      "do": "Uji ulang stress test paper setelah MEPC 86 dan MEPC 87 dengan parameter waktu dan harga terbaru.",
+      "risks": [
+        "R1"
+      ],
+      "trigger": "Hasil MEPC 86 (8 Apr 2027)"
+    },
+    {
+      "h": "2026–2027",
+      "type": "No-regret",
+      "icon": "leaf",
+      "name": "Maksimalkan biofuel untuk armada eks-PIS",
+      "do": "Gunakan B40→B50 sebagai penurun intensitas tercepat tanpa ganti mesin, sambil memperkuat QC FAME.",
+      "risks": [
+        "R8",
+        "R6"
+      ],
+      "trigger": "Keputusan implementasi B50"
+    },
+    {
+      "h": "2026–2027",
+      "type": "No-regret",
+      "icon": "hard-hat",
+      "name": "Bangun kompetensi keselamatan amonia",
+      "do": "Susun SOP dan pelatihan berbasis pedoman interim MSC; manfaatkan pengalaman produsen amonia domestik.",
+      "risks": [
+        "R5"
+      ],
+      "trigger": "Sekarang"
+    },
+    {
+      "h": "2027–2030",
+      "type": "Hedge",
+      "icon": "puzzle",
+      "name": "Spesifikasi ammonia-ready untuk kapal baru",
+      "do": "Minta desain siap-amonia (ruang tangki, mesin convertible) tanpa konversi penuh, sehingga opsi tetap terbuka dengan biaya kecil.",
+      "risks": [
+        "R1",
+        "R6"
+      ],
+      "trigger": "Pengadaan/retrofit kapal berikutnya"
+    },
+    {
+      "h": "2027–2030",
+      "type": "Hedge",
+      "icon": "handshake",
+      "name": "Kontrak opsi pasokan amonia bersertifikat",
+      "do": "MoU dengan produsen amonia domestik: opsi volume, harga terindeks, dan sertifikasi chain-of-custody.",
+      "risks": [
+        "R3",
+        "R2"
+      ],
+      "trigger": "Faktor default amonia disetujui IMO"
+    },
+    {
+      "h": "2027–2030",
+      "type": "Hedge",
+      "icon": "anchor",
+      "name": "Pilot bunkering STS skala kecil",
+      "do": "Kaji pilot ship-to-ship di hub domestik dengan meniru tahapan Ulsan/Zhoushan (izin, kapal bunker, kelas).",
+      "risks": [
+        "R4"
+      ],
+      "trigger": "Order kapal amonia di Asia Tenggara"
+    },
+    {
+      "h": "2030+",
+      "type": "Trigger",
+      "icon": "door-open",
+      "name": "Gate investasi konversi armada",
+      "do": "Buka konversi hanya bila tiga syarat terpenuhi: NZF diadopsi, nilai reward ZNZ jelas, dan bunkering tersedia di rute.",
+      "risks": [
+        "R1",
+        "R3",
+        "R4"
+      ],
+      "trigger": "Ketiga syarat terpenuhi"
+    },
+    {
+      "h": "2030+",
+      "type": "Trigger",
+      "icon": "layers",
+      "name": "Gunakan pooling dan banking",
+      "do": "Rancang strategi kepatuhan armada memakai fleksibilitas transfer, pooling, dan banking agar konversi bertahap.",
+      "risks": [
+        "R1"
+      ],
+      "trigger": "Periode kepatuhan pertama (2030)"
+    },
+    {
+      "h": "2027–2030",
+      "type": "Hedge",
+      "icon": "globe",
+      "name": "Segmen internasional sebagai early mover",
+      "do": "Prioritaskan kapal rute internasional (terpapar EU ETS/FuelEU) untuk uji bahan bakar ZNZ lebih dulu.",
+      "risks": [
+        "R7"
+      ],
+      "trigger": "Reformasi EU ETS maritim selesai"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2026-04-23",
+      "place": "Ulsan, Korea Selatan",
+      "text": "Bunkering amonia port-to-ship pertama untuk kapal komersial",
+      "u": "https://www.marinelink.com/news/worlds-first-ammonia-porttoship-bunkering-538504"
+    },
+    {
+      "date": "2026-05-22",
+      "place": "Singapura",
+      "text": "MPA memberi otorisasi pertama untuk operasi bunkering amonia STS",
+      "u": "https://maritime-executive.com/article/singapore-issues-first-authorization-for-ammonia-bunkering-trials"
+    },
+    {
+      "date": "2026-09-18",
+      "place": "Jepang",
+      "text": "Bunkering STS pertama ke kapal berbahan bakar amonia (konsorsium NYK)",
+      "u": "https://seatrade-maritime.com/bunkering/world-s-first-ammonia-ship-to-ship-bunkering-completed-in-japan"
+    },
+    {
+      "date": "2026-10-13",
+      "place": "Zhoushan, Tiongkok",
+      "text": "STS komersial 1.000 t amonia hijau ke bulk carrier Mineral Europa",
+      "u": "https://shipandbunker.com/news/apac/965358-cmbtechs-ammonia-fuelled-bulker-bunkers-green-ammonia-in-china"
+    },
+    {
+      "date": "2026-10-22",
+      "place": "Ulsan, Korea Selatan",
+      "text": "VLAC dual-fuel amonia pertama diberi nama; bunkering amonia hijau direncanakan",
+      "u": "https://shipandbunker.com/news/apac/892006-worlds-first-ammonia-fuelled-vlac-set-to-bunker-green-ammonia-in-ulsan"
+    },
+    {
+      "date": "2027-09-01",
+      "place": "Singapura",
+      "text": "Kapal bunker amonia newbuild pertama dijadwalkan dikirim",
+      "u": "https://www.marinelink.com/news/worlds-first-green-ammonia-bunkering-528747",
+      "plan": true
+    }
+  ]
+}
