@@ -164,7 +164,7 @@ button{cursor:pointer;font-weight:600}button[aria-pressed=true]{background:var(-
 .pq{display:grid;gap:10px}.pq .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 10px;align-items:start}
 .pq dl{margin:0;display:grid;gap:8px}.pq dt{font-size:13px;font-weight:600;color:var(--mute)}.pq dd{margin:0}
 .ev{display:flex;flex-wrap:wrap;gap:6px}
-.s-partial{background:var(--aS);color:var(--a)}.s-shift{background:var(--seaSoft);color:var(--sea)}.s-open{background:var(--rS);color:var(--r)}.s-pending{background:var(--panel2);color:var(--mute)}
+.s-partial{background:var(--aS);color:var(--a)}.s-shift{background:var(--seaSoft);color:var(--sea)}.s-open{background:var(--rS);color:var(--r)}.s-pending{background:var(--panel2);color:var(--mute)}.s-valid{background:var(--gS);color:var(--g)}.s-void{background:var(--rS);color:var(--r)}
 table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mute);font-weight:600}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 </style>
@@ -264,7 +264,7 @@ const pd=s=>{const[y,m,d]=String(s).slice(0,10).split('-').map(Number);return ne
 const fmt=s=>pd(s).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});
 const daysAgo=s=>Math.round((today-pd(s))/864e5);
 const ST={red:'Merah',amber:'Kuning',green:'Hijau'};
-const PS={partial:'Sebagian berlaku',shift:'Bergeser',open:'Belum terjawab',pending:'Menunggu paper'};
+const PS={partial:'Sebagian berlaku',shift:'Bergeser',open:'Belum terjawab',pending:'Menunggu paper',valid:'Berlaku',void:'Sudah terjadi / gugur'};
 let D,N,selRisk=null,ewsF='all',shown=12;
 const refresh=()=>{try{lucide.createIcons()}catch(e){}};
 
