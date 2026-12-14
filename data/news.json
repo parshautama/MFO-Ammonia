@@ -1,8 +1,136 @@
 {
- "updated": "2026-12-13T23:13:43Z",
- "fetched": 445,
+ "updated": "2026-12-14T23:32:26Z",
+ "fetched": 452,
  "errors": [],
  "items": [
+  {
+   "title": "Le Havre wraps up first LNG bunkering operation for container ship",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQalFWWWpsT2JNVXRwSW9WN1UzTTJVQ3dXSWt5TkxybHE5RXZUQ3FtWFNGemF4LVNNeWhJQVVrTF83aHlZTUFUYkNNWFFtVkN1NnVzR09JNEZSUWRxX3o1d0JjWDRWOXNaQ0lIY0tCRWViYzdGblRWMnZuMjdTZ0M5TVlEcHlYU0lpNUNsdjhsOUVudXE5aFJKZUZFU3Qwbzh5ZlYtVQ?oc=5",
+   "source": "Manifold Times",
+   "date": "2026-12-14",
+   "lang": "en",
+   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "pos",
+   "score": 1.5,
+   "id": "3a9a0573ba"
+  },
+  {
+   "title": "Shell completes first containership LNG bunkering in Le Havre",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU2EzeHVET0hQWFlxVFVXRHpwNDd4NVpmNFdBeFVSZll1QzBXeFNKQkpfenNxUVh0M3JqYnlidzlqZzRJenNLS1dGODJwd3A4MWU5d1lhWlJ0MDgtR0pYWFhreEl3Sm14V2Y1Rjg2cndOaFJQdHdNVWF2VzNUcWRxOTNDaERxcUpOS0NFamxLOXpwQWd4VW5oZHl0YzFzQQ?oc=5",
+   "source": "LNG Prime",
+   "date": "2026-12-14",
+   "lang": "en",
+   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "pos",
+   "score": 1.5,
+   "id": "6bafbb205d"
+  },
+  {
+   "title": "BIMCO Proposes IMO Rules Ammonia-Fuelled Ship Wastewater",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52SlJkWTUwRXh4a0h2OXkwYWoyZks5Nkl6X2owdTRqU0d2dDBGTFpRZ0RMcWZmakI2bFhEbnJhY0F4bG5TcUNna1Vaa0tuV2U3a2ZXQjM1dVltT3EwUndnQjVmREQ3LVBheVBNVF9uMlotVUVpeDRRM0lNUjQ?oc=5",
+   "source": "Maritime Gateway",
+   "date": "2026-12-14",
+   "lang": "en",
+   "query": "\"ammonia-fuelled\" OR \"ammonia-fueled\" vessel",
+   "risks": [],
+   "papers": [],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "df1e7a73ed"
+  },
+  {
+   "title": "Nearly 9 in 10 ships Use Pooling for FuelEU Maritime Compliance in 1st Year",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGUxZ2YzWW4xNFFrNkY1MWZOdEpnbGdoeVlPYW9fS04zQkFvckszbWdlenJYbzhJTXEyelE5Ums1QUdBbFRIS0JXNkI3Szl5Y2FJcW4xZ1BsWFFpdTdycXdsZUctUHo3cGNDbGFWdVRGcW1qN0tEeV9iRlJjN25ySEZaSXExaVBIaThERE4waDNHNmE1NHQ3NWVZSUhIOWpaOC1sQUFtbWpTOU1yVkp6RmltbjRmdEU?oc=5",
+   "source": "The Maritime Executive",
+   "date": "2026-12-14",
+   "lang": "en",
+   "query": "\"FuelEU Maritime\" OR \"EU ETS\" shipping",
+   "risks": [
+    "R7"
+   ],
+   "papers": [
+    "Q1"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "57ef20963c"
+  },
+  {
+   "title": "DNV: FuelEU Maritime pooling dominates as compliance surplus prices decline",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVml4bklZeFpJeXkxSmRxRE1GOUxNTnB5X3lYZmFqanZPTHRNQWQxZlZPUUJwc3ZzUWtIZlRBcGRGWmQ4dDBLbjRwMF90dTYxMHBHTGJucXFXcnpYNUZVSEU3VkRfN3FsRlFTUHBqNndNRjhEcy1pdERhbTlzcUFER2dWQXV0MzRaNUhrZFNXV0d6RFFXdnFIQjlnQUkzNG8?oc=5",
+   "source": "safety4sea",
+   "date": "2026-12-14",
+   "lang": "en",
+   "query": "\"FuelEU Maritime\" OR \"EU ETS\" shipping",
+   "risks": [
+    "R7"
+   ],
+   "papers": [
+    "Q1"
+   ],
+   "signal": "neg",
+   "score": 1.0,
+   "id": "c7db952fb6"
+  },
+  {
+   "title": "European Environmental Council fails to reach agreement on EU ETS revisions",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWplQ1lsTGFuQ3Zqd2pEYUVjakdmMTU2WFdnYi1GWldiYjRFLU4yQWJCVUlJYnQ3Qks0WUo0WU8zc0ZDemdNNFUySzBvdE5jTWRfT0NGN2lEeUoxazhYUzBUbjhKZHE5VmpMZ0JKbVdmUFpQMWtZdUxiMllEVWxXQklvdnhEWFJFcmg5NW9CTExsb05MU3FhVG1SMUhRODFRY2wtbw?oc=5",
+   "source": "ship.energy",
+   "date": "2026-12-14",
+   "lang": "en",
+   "query": "\"FuelEU Maritime\" OR \"EU ETS\" shipping",
+   "risks": [
+    "R7"
+   ],
+   "papers": [
+    "Q1"
+   ],
+   "signal": "neg",
+   "score": 1.0,
+   "id": "d74fddda6e"
+  },
+  {
+   "title": "EU environment ministers fail to reach EU ETS compromise: a split within the bloc",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXhLTktlRU1STm54dGdWSUFzbUdlVW5GRjc0czAzU0t2aFFSMzRybEYwTkplekdfbFI5RXI5cGlkRC1ONVlIMmV1bjlDRnBtdm1teGViWXgxeXlaQy1ueGpSa05TdFNCdG55NVlkWGJqN2Y3VnJYbzRsYWh2MjFRMXF3dFhHeWhzMkdoTXJzb0JabjFIb05WTVF2OVMxZ014SV9kbE5iRDNOOWhzeTF1b29GSTdvUQ?oc=5",
+   "source": "ЭкоПолитика",
+   "date": "2026-12-14",
+   "lang": "en",
+   "query": "\"FuelEU Maritime\" OR \"EU ETS\" shipping",
+   "risks": [
+    "R7"
+   ],
+   "papers": [
+    "Q1"
+   ],
+   "signal": "neg",
+   "score": 1.0,
+   "id": "738fa9c78b"
+  },
+  {
+   "title": "MISC teams with Chinese partner in ammonia shipping venture",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXA2RDh3eEZIWlFiQUdwVEZyNmNtYjc2RnVaWHg2dnd3Y01BcE9PWHN1MjRVT3BsakhZd3d1TElNcDNtUU5YeG5nMDZuQWRsenVtUWRrTkktdEJtMTM3S051NlQxR3FRcG12djNON0NTUzZKcU9adzFkQXhOOVgwNzcyaWszUWk4Wmc?oc=5",
+   "source": "Splash247",
+   "date": "2026-12-14",
+   "lang": "en",
+   "query": "Indonesia ammonia shipping OR bunkering",
+   "risks": [],
+   "papers": [],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "c02ecd6d4c"
+  },
   {
    "title": "In Response to the Minister of Agriculture's Directive, Pupuk Indonesia Shuts Down Fertilizer Outlets Selling Above the HET (Highest Retail Price)",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWkFwVjdaLW5qbzA2OEhhVFFSZG8zVjhNLVFMM0VEeE90Qmw3Ulo4UjZWYW9LUDlDMTRMYld3Q3duTGtwb0pKV0pvQTc1dUVSb1BKX3doVk9DWVdycHZJQkMwQmQyZThCazFqOVAtYXQxakRfRzQxdmdNTTNqTE9TcTVYTkQ3c3I5YWwzVkNhRERlMC01T3FndkhmaWVFVjdWc0NhUFNSdjZZbDhKVDJWY3VzbHhRQXEyRXlUdkFBMkQtMktfdE05a3cyUFMwOUVDRFRyUTZhajluUQ?oc=5",
@@ -932,6 +1060,24 @@
    "signal": "neu",
    "score": 1.0,
    "id": "1e4732599e"
+  },
+  {
+   "title": "Fragile NZF leaves confusing picture for maritime decarbonisation",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdWU0d2ZFb25EU1NNXzgxZ3VDX2pMdlFPSnY2UnFvbndYMWFmUjdtTjZuaHFaSzNkRlpFVG5pUjJhRmE2Y2xKbTNOeVJTZEhBMndPc2x5N1g3RjdxS3dUU2sxdUdNWmxGUnhIdzlmN2l3RUlqcVNrSnpCSVhHcHlTcUZjUGx4Q0NpaWpPc2d5R0xGbEtoajIyZDluanBuMXNEdFVMR044Nk11blRJeXRyaA?oc=5",
+   "source": "Seatrade Maritime News",
+   "date": "2026-12-09",
+   "lang": "en",
+   "query": "\"Net-Zero Framework\" IMO",
+   "risks": [
+    "R1"
+   ],
+   "papers": [
+    "Q1",
+    "Q2"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "313a950fea"
   },
   {
    "title": "NTPC Green Invites EoI for Green Ammonia and Green Methanol Offtake",
@@ -2021,6 +2167,24 @@
    "id": "0ec5f4a829"
   },
   {
+   "title": "Indian Oil clears Rs 16,600 crore investment in green ammonia, refining projects",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcFowTnhGOUsxNnhZQUpzWjNiYXBKWWthSmhHVjR2VThMSjd1REYxeEJTbTlCNHFaVW1TeWZGanFVOUlDcTUxbklGQXNRUUU2M3FSc2RodERzS0NRUEtlcFI1Q29PTmhHaXFub1lwMHU3amVXYmREQkZhdVZQdU1kalljV0VBQ2NmVDI2eW9qS2lWUURzY0tjeTdvRzBNM1FmWS1IcEY2bXFFbUVPMTFFZTVhNndOakpFcFhNMjZDdHNFbUR0d016TmpoYjZiNlRpS3FZVTJnZzByQXI5NDN2alp0S2JqSXFxc2Y4VdIB8gFBVV95cUxQOFRrdjllRjNmZjVveXZGdGNFY2MtZ2t1ZXp2d1FDeHYteFJ2MzBBU2k4YnB0UXBQVV9kNXM4VGhmbnQtZUUxM0pGdFVLN08tM3ZJektvdE9ORTJLcEFkZ05QLW9mZmwwbXJ2Y1RMS3JyNXQ3LWlsSHJyRUR3eWQzd0FpUnRFb3RzVGM0YnpPTDREV3pYMGFCam9pMXVzUzZVMi1DQ01rbUd1WW44U2hnZWdhdDgtWHhhTWkxcjZWZUVIOUZDb2txeEtWS3pmd2Q5czh1bmhwaWdIdFJZaXNYbkd1eENqQ2x2N0ZoRWI4eGllUQ?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-05",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "cbd8e474ca"
+  },
+  {
    "title": "WWF: Penundaan keputusan IMO hambat dekarbonisasi pelayaran",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcThMbkdHczFsQW5rLXBHZUVQZ1N6Mm5CbE5tV1VaQ3lGY0NQcnVzbmpKWmphTmxjWkRINUcteWh5V0pXcWM4Z3ZndEk1YllKY3lLS0RicjcxWWJiUjZLNWlYeUxwSzZ5Uk5EQ0FGUlFoeGJWdllaU2ZnUGNybzI1WVR0SHZwangyTndfZVBiM2NaSldQcHptUVhHeTMzQnI4UDZ1azRB?oc=5",
    "source": "ANTARA News Sulteng",
@@ -2857,6 +3021,42 @@
    "id": "fe18eca4e5"
   },
   {
+   "title": "Green Ammonia Market Size, Share & Global Forecast Report 2035",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MemhvNDQwRjV1SDlZeFFHdXNuNS1TT3k5eVJSRXpEOV8xbUlyTnJ4UXF3TlVVaW5xOEVCdU9ELTRpUDNGVUpHdk8zWDc4NVdrLUoxZlJocVZYUGI2aUcyVnVIV2dqRlRUYUloM2xyMEdWUzJNRnp6UmNwbw?oc=5",
+   "source": "Market Research Future",
+   "date": "2026-12-01",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "3cf6914623"
+  },
+  {
+   "title": "Green ammonia to drive India’s chemical industry decarbonisation and strengthen its global hydrogen leader..",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNV0VUckU4S1M0aWRJbkcxeVRhMmI0U29BZFhMN2FHaThoMkxFZHlfM21JZXZ6Q2ctTnpkOWYyY3dXbjZBdTBTdWZVQzJjWWlPU3ZvUDRObWJmemIxVWZPS0M3eE1qZWJWWTVyem42RjJLeDNLeHNSQ215N1k2NjJPYU1mdURib2NWd09TMXZnMWhsanprbUJoeG1vWERjamN5S2Z0MEpuOFRhOWJJMzNZN2xTOGJpbFc0YzU1ZDExbnNXdEN1MjI1U25OVFRiZGh1b3hPMDh5VXNCN2hsZTBYZVluLWVzTTNrQnBidFM1b01yMzM4NDFEUTJIOFlLY0F2MUhvTlhTSkkyakFpYlFkQWlnTUdETjdKVERVdzZHRDFCRVpRQlI3NEptOE5wYVnSAbQCQVVfeXFMTkJ0MHdEM0thU241bVBjeExkQTBqd21ZR0d0cVFwN3Q1V0Jpb01BNUZEQWZNUDhRTWpZbXh5QWI3WWhKeHlYLWhES2U0ZWphV2FVZ3J6c2xWclhHQlA1VGxITzVqTlMtRG1RNVlJeVJ6THpQYWNYWW5rRWhxYnI4Vm15Y0xRQVM3SmRMaVlxNzZmR052ajFuMDFTamdWLUNiZ2dLeVdlYUpBZmo4MjdPdWliU0dQN19ULW4xM21ka1owYVF5XzYwZ0FUcGtkNGlBZkJaZExFa290a3gtZXZKazdudXBiTGFtNXl6UnFpMWN3YkVaSWlFQXpPUVZXLXFiZlptYXhCdml6MWJsNFFmSDdvc19rQTlsQ3duMzhXNktxcUpfeVNGaW1lTm14RzFYRlVuYlM?oc=5",
+   "source": "ET Chemicals",
+   "date": "2026-12-01",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "338793d35c"
+  },
+  {
    "title": "No Net-Zero Framework Vote This Week as IMO Extends MEPC 85 Into Friday",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3BuWmllX1dOR2tLMHBiSVpma3c1N1hkQVU3TWpHWDFlWEpxaDFvUkpxcVpGaXJ6OG15SUwycENUSnBDQ3RPbnFuNDQwVXNYSndEWThBRGZvYkgyWC1BaElMSXJJVFU2ZVlObFJPWkpBUUtBSWstYVJNOXdQaWtUWjlLS1lYeDY3Y0xmUnhDZzRPRkliY3BlUGpoSnB4ZUpBM1BqcEhyS1pRakRkQS1QdkJEdnNidw?oc=5",
    "source": "Ship & Bunker",
@@ -2891,6 +3091,24 @@
    "signal": "neu",
    "score": 3.0,
    "id": "a463259f78"
+  },
+  {
+   "title": "IMO to Revisit Shipping’s Net-Zero Framework With 4 December Session Still Unconfirmed",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zVGFoTmx1Mk5RUVJzWnlCUjV2WTg5bDU1dXdBZ1cyVkhXbzBLTUZiRFIwVHRwaFpQUzlpRW56YzF1ZUtOMmVBUFlkTzFGLWsyUmRGRjJ3U09od0VOS0R2RzV5VXhSaGM?oc=5",
+   "source": "Xinde Marine News",
+   "date": "2026-11-30",
+   "lang": "en",
+   "query": "\"Net-Zero Framework\" IMO",
+   "risks": [
+    "R1"
+   ],
+   "papers": [
+    "Q1",
+    "Q2"
+   ],
+   "signal": "neu",
+   "score": 2.0,
+   "id": "2f78d5c331"
   },
   {
    "title": "IBIA 2026: Shell Can Now Offer Bio-LNG at All 29 of Its LNG Bunkering Locations",
@@ -4406,6 +4624,23 @@
    "signal": "neu",
    "score": 1.0,
    "id": "16b199079c"
+  },
+  {
+   "title": "GAPKI Dorong Optimalisasi Produktivitas Sawit Lewat GAP dan Kemitraan Hadapi Era B50",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkM0QUFiSnRpeTROLTFfLXlXVXZSX2ZFak5kS2ZISGI1NmROTXhfQVJBWFZ2RnRWQXRPUU1CWWo5bThHbzJjcllYbFNQLVdQYVZvX3EzOFRnRk5Qa1M4c0g1akhXZjBpUVA4VUZkMW5yaE53U045S0dlZnBwOUtqMmhUZGtfWk5XcXp3WS1oRGZZbF9CVHRqMEVrdjlqT1haNXU2X2F0RWwzTEh5ZkE3RENMcGpwNzB0ckQzbUxmMlN5QTJUeGJTclRwMFV2LTA?oc=5",
+   "source": "republika.co.id",
+   "date": "2026-11-19",
+   "lang": "id",
+   "query": "B50 biodiesel kapal",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "0980354cde"
   },
   {
    "title": "IMO Sets Agenda for MEPC 85, Focused on the Net-Zero Framework",
