@@ -1,8 +1,65 @@
 {
- "updated": "2026-12-17T22:41:21Z",
- "fetched": 452,
- "errors": [],
+ "updated": "2026-12-18T22:41:04Z",
+ "fetched": 250,
+ "errors": [
+  "\"Net-Zero Framework\" IMO: HTTP Error 429: Too Many Requests",
+  "\"LNG bunkering\" OR \"LNG-fuelled\" ship: HTTP Error 429: Too Many Requests",
+  "\"FuelEU Maritime\" OR \"EU ETS\" shipping: HTTP Error 429: Too Many Requests",
+  "dekarbonisasi pelayaran Indonesia: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
+  {
+   "title": "CMA CGM Completes Largest-Ever Bio-methanol Bunkering Operation in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd2Z3bDR0bWpqOGpqNkVFaHVHdlBBQlRMU3l1TlhINmIzR09aM2k1Ym9UaFFzdzVMVzZpSm1tZUZ5b2Q3dlR1a01JVlhQOEhVbWlJTk5rVnZrMUxVdXYtQ2dTdC16dWZjX2dvejRRajB4SHRkWHJZbEdPWWp1UkhURUROMGluenNPTUpPMy1WMEd1cWROQmMxRkYzRjVhM1ZrSG80anhMUzdUcjhSaUs4?oc=5",
+   "source": "Sea News",
+   "date": "2026-12-18",
+   "lang": "en",
+   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "6df4aae39a"
+  },
+  {
+   "title": "Govt Plans Rs 1,200-Crore Assured Offtake Scheme To Support Small Green Hydrogen Producers",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORjdzUm9hQzkzcHZpX014dFBIbWM4ckxkT3NxRE9Ua3o5SWRISGRzcm02VHdpV0pfcWN5SUk5WktsYnpaaGhjUURmanFNN3kzeU85WGRlUnpPYlVBSURvcDhodDJTOFZ5T3BpNTVPN0dMcFFFdlVtWDBETGlDR0JmUUs2LTRlZE9LTEc2Y0FlX2pDMWRJd1pfaldlM0JrWl9FTlBnNTZHcGF5VXdod1dnQURNMWFGSGQ3OE5r?oc=5",
+   "source": "Mena FN",
+   "date": "2026-12-18",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "pos",
+   "score": 1.0,
+   "id": "7d64fefb50"
+  },
+  {
+   "title": "B50 & E50 Dinilai Sulit Hemat Devisa, Defisit Dagang Bisa Rp51 T",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkZoOVJoMVBZbnlldUpnVk1zRTVfS0w2WUpmNXJ3MGt3T0RVVEc1Qm9fSTRtdzNWREZRTTJoTnpjRnpNOWFpMUYxdHhOTGdGVTZvYmxOTHRXR0RtOFhCRkt0d1d3Ym5ENXgwU0tPTWljeFpRX0s3MHZMZndWTHk3OFo0eEc0QXZkQ21zMmwycXJBUHZJRUFCa3JlQjhZTDVGM0Z1emQxODBIZUFjdGZ3YlI0SQ?oc=5",
+   "source": "Bloomberg Technoz",
+   "date": "2026-12-18",
+   "lang": "id",
+   "query": "B50 biodiesel kapal",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "01aa4111ae"
+  },
   {
    "title": "Green Ammonia and CCS: What India Can Learn from Global",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcjBHM05CWDdIMFlkcVZjcWFUdGs5MjZwWmdaOFlEekVCSVZLbERkdkVsZTFDdXM4Vmx2VUhZT1pHbzRscC04VU00NlpmNTN1VFNuYzZuV3RvVXN1a2h2bDVrYjViVlByTXdTVXhXNHJ5em1IRG1qTFJmWEtGakVsUmFtZDRjS19EeFlR?oc=5",
@@ -598,6 +655,23 @@
    "id": "330c551522"
   },
   {
+   "title": "Shell, Chevron comb Indonesia's open acreage as SKK Migas courts investors in London",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDVsdFNNR2N1c1VfWjBXTlYyY252SjlnLXZ1MGJsVUNRaHVuams5TnZiLUdTR2ZPQlhPWTJXWXkwLVpkU0NiNDJ5YnVLckxkTW1OY3FlMk1XNmVsc3JXSmU0X0szWFVlcDd1WHNwYnNFckpMNkd0eEpPLW51S3gwWGhVNEJ4R3oyamhfYUk2OGFxa2pBV2NRbGlwUVJHbElnS3hhS1J1QVprM2VvMm9xUnF0cWRWQnZNSEpDcV85Q2I?oc=5",
+   "source": "Petromindo",
+   "date": "2026-12-15",
+   "lang": "en",
+   "query": "Indonesia ammonia shipping OR bunkering",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "66bb3a2d8d"
+  },
+  {
    "title": "Le Havre wraps up first LNG bunkering operation for container ship",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQalFWWWpsT2JNVXRwSW9WN1UzTTJVQ3dXSWt5TkxybHE5RXZUQ3FtWFNGemF4LVNNeWhJQVVrTF83aHlZTUFUYkNNWFFtVkN1NnVzR09JNEZSUWRxX3o1d0JjWDRWOXNaQ0lIY0tCRWViYzdGblRWMnZuMjdTZ0M5TVlEcHlYU0lpNUNsdjhsOUVudXE5aFJKZUZFU3Qwbzh5ZlYtVQ?oc=5",
    "source": "Manifold Times",
@@ -1119,6 +1193,23 @@
    "signal": "neu",
    "score": 2.5,
    "id": "a1dd661f26"
+  },
+  {
+   "title": "COSCO Shipping Names New Large Methanol Dual-Fuel Boxship in China",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDZ4TmxmWXBab19zY2N1bjhwUV9QOTlvcHA5UzRfMzJCYmZLdkYzZmh3T2lkV1ZVUGx4RUFGZnR5R2ZJWTgwd2V3MGJoN3E1NU1TRjFXRThPQksxN3M0OTNKUU5aYVRNSXNnUU1PcEpWaEVtcW5Oc1FWQmsybkJoNV9VY1F5WHVCellXY3lKN0NWVy1xOUNyQ0pSbWQ1S3pieTc2djZCcUh5cjdQS2c?oc=5",
+   "source": "Ship & Bunker",
+   "date": "2026-12-10",
+   "lang": "en",
+   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 2.5,
+   "id": "6b358c8b70"
   },
   {
    "title": "CMA CGM Names Methanol-Fuelled Boxship in China",
@@ -2034,6 +2125,24 @@
    "id": "a74ed324f2"
   },
   {
+   "title": "Ammonia prices stable but some weakening predicted in Asia",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb0NKU2ctQ251b0l0aEpodWR5XzMwQTQ2dTZKd1dfWlZfNnZkam42cmljc0VHX2ZXRUc1dFJ4a0gybW5KWl9XalY3NVBiWHRJWUh0dzA1T0xicDVDN1hScENaTTdtRklVOE1IeU5xeldXbWZPcHItbXlCZnJreDFnbFRTOHR2dTZtb1ZDbHJpWFpnQllUVzF4VDJiTk5JZlJJMUw1QllxY0Z0c3hqNUE?oc=5",
+   "source": "Quantum Commodity Intelligence",
+   "date": "2026-12-08",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "2d1b9518c0"
+  },
+  {
    "title": "The EU ETS 2026 revision: Aviation and maritime provisions explained",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVjVFdjRIcEd1MThOS09tMS1odlVZZFc0V1dFM1JrQzRuT3VURHQ5SUZKZ013a242RHdfb0wzaWZkdXNKTmhYUGtYdzE1YnEwZWpxaUhoTnN1LV9qN2Y4OTBJcTd1X3lQLUlpU3BhcTZnaHkxTnlxY2NVQk5jVHo1ZE5vY2tWandtaUNUMmV2dXFmSFVFR3hIVWN2RWR3RmVHN1FRUklUdGRudw?oc=5",
    "source": "International Council on Clean Transportation",
@@ -2578,6 +2687,24 @@
    "signal": "pos",
    "score": 1.5,
    "id": "81e44e10b2"
+  },
+  {
+   "title": "IMO Net-Zero Framework Faces Further Delay as Core Provisions Are Renegotiated",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13OGs4WUphMzFtR2hjeFQzMVVDSDdjdjVkM2Y1UGcwb2VHcmRieVoyZlltLUZWb3dzVm5Vc3JHQmZRVFpPUVZKaUpZRUdPVl9zQzVZMDNpRXc5VGZLaTdDZVlRU2ZidlU?oc=5",
+   "source": "Xinde Marine News",
+   "date": "2026-12-07",
+   "lang": "en",
+   "query": "MEPC greenhouse gas shipping",
+   "risks": [
+    "R1"
+   ],
+   "papers": [
+    "Q1",
+    "Q2"
+   ],
+   "signal": "neg",
+   "score": 1.5,
+   "id": "c76f8b6872"
   },
   {
    "title": "IMO Postpones Net-Zero Shipping Decision to 2027",
@@ -3369,6 +3496,19 @@
    "id": "412bd57a92"
   },
   {
+   "title": "IMO adopts new environmental rules and advances assessment of greenhouse gas emissions from marine fuels",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pyaVBLaUpXblhfRjVoNWhrWnIzQzN3ajhqS3BBVHFyOVQteFZCMEFtVFUwSzgxTFdsYmQ2a3VTUi1MUVdNWTR0cGROME5idjJnOW0zTkJGcl9FVllZaXpWZjZCWVQ4c1hWcS1FbFJIV0RURW0wZmNFdzVKQnpqWEhCYVlqbUdvT1VMaEFMUnNrSHo0cUNrWlV3?oc=5",
+   "source": "DatamarNews",
+   "date": "2026-12-04",
+   "lang": "en",
+   "query": "MEPC greenhouse gas shipping",
+   "risks": [],
+   "papers": [],
+   "signal": "pos",
+   "score": 1.0,
+   "id": "9d218aa3ad"
+  },
+  {
    "title": "Trelleborg Safety Link Technology Supports World-First Commercial Green Ammonia Bunkering",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUGc2bGpaWVZBYWxlS1hLcFRsdTNsNlpHeFc5azVxb1VkMm5xWXYzbldaR1Nud1M4UnRzQWEwclNWRldSMEt5ZF93LWkzLXY3LUZjRHA3OHNPZi10WVAzQmNMbU9ZbllvSEdjbm12cXNWd3VMYXJZbTN3aVJxby12Q1pOY1M3X1UzMHU1ZHItN2NtQWhIVUJPQ1RIdDNXX1k2dU43TWI2TTV2UmdhTk9QRjEyc04zVjhJMTN1UVhTUnZ3ZFpqcHl4ZlllamlTVEVHSjlrZFExTQ?oc=5",
    "source": "Fuel Cells Works",
@@ -3495,6 +3635,42 @@
    "signal": "neu",
    "score": 1.5,
    "id": "d636c6d224"
+  },
+  {
+   "title": "Green Ammonia Production Systems Market in Canada: Size, Trends and Forecast to 2035",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa2R1azNaY2o0eURab1kxSWJaalRzQmU2UC1DWFNiWUJZYTRfT01fMXBldFFOMFFTSmczWDBCUU11WXIzNmh3MExFOXJHbGxpRDNFY05JTjJmcVJoYkZvVWczVVI3dWVjS25PaW1UTHhMTFVXWEpRSTg4Q2ZiZlB4VjRfY2R2ZHNNSEF1eUxObl9tanFlcHYyaEdISnRZQ1RzOFljT1RBa2k1blk1NTJNeEd3TDU1TkRrNzNFOA?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-03",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "a223a5123f"
+  },
+  {
+   "title": "Green Ammonia Production Systems Market in Australia: Size, Trends and Forecast to 2035",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYU94QXdSNUtxYzBValZYMGVrX2pacXFGZkhCSnBYTW9TU2xQZHM5dTkybldIVWVRMWx2UE12dW84SzMzLVRFZ0hFYV9GVnlkS3hPMGRnZmJqSXNLRWtvMlZLaTdBYkNGZHBTZnhKeGFLc2M2TEd3NnU3aEFKR29LcGlZOGF3RjVBanhQdzJIYS0tdzA2SWZWWnBxNk52VkNSWngtOHlzeHgzNE9sY0YtVkVBTmZiVExVTzV0UHlCRXo?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-03",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "e63c7f5e36"
   },
   {
    "title": "Adoption of IMO ‘net-zero’ framework for shipping emissions postponed until 2027",
@@ -3973,6 +4149,37 @@
    "id": "f4a2040654"
   },
   {
+   "title": "IMO Delays Net Zero Framework Decision Again as Global Shipping Faces Regulatory Uncertainty",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWtnVnZwTnJHaWtldTNCZE9WX2pBTGthbjNHOFZlOTNuajdnR0ltZGdHYkNnMFY3NWdzUUwyWkVQeEdnZG8zNTdQMXBGLVFBdUM5a3duMi0yWkRwSHBaRExOX0p1aWc4bEJrcHEyWXRYcHN0Rm1TOXU5WkdNdDB6M2tqc2taMWpETDVXOVd5em5fRTRlenpvcVpHYkc4eXlQZHltZWFHVWp6VkQ5XzJXY2tOMVpIZTJHUGVmX2M3WQ?oc=5",
+   "source": "Ships & Ports",
+   "date": "2026-12-02",
+   "lang": "en",
+   "query": "\"GHG fuel intensity\" OR \"GFI\" IMO shipping",
+   "risks": [],
+   "papers": [],
+   "signal": "neg",
+   "score": 1.0,
+   "id": "3b03ada27a"
+  },
+  {
+   "title": "IMO opens MEPC session unable to adopt the Net-Zero Framework",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVm1Lcm05RGw0NWFwc1dxTEpRWS1XSmJvNElpNUstY0pQQkMtczFDV1gxUl95RjlJaElESUtOVmhjb3Z4bzRnYVVLSWQtV28wUmFFRVlMaGsza3hsdERnQnEyUU13T3dhUi1mbG9vQzh0UHFrVkNjU0lYR0lubzBndkhleUpxRFJNd2g5WXdfSzY?oc=5",
+   "source": "energynews.pro",
+   "date": "2026-12-01",
+   "lang": "en",
+   "query": "MEPC greenhouse gas shipping",
+   "risks": [
+    "R1"
+   ],
+   "papers": [
+    "Q1",
+    "Q2"
+   ],
+   "signal": "pos",
+   "score": 3.0,
+   "id": "38f0e71d4d"
+  },
+  {
    "title": "Norway’s Azane orders three ammonia bunkering barges",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXplT19nTzNsQjVLTHhZR1huSDQ3TGVmc2duTjlVbDVIWVRSR2ZaU3Q0MVktdVNiYzNQblRMMVNxTWtLSHMwVDAxaFJVZjJNcC1YaWt4SS05Y2NTUXRXOHViS2JWR1FGcE5nZUdOZjhoNkNHcnlqVGVBZ19ZUUtWb0VTeUgyQmh3NUl6ZFFMdU9Dblg5QXJHOFF6UEtZWEI5UXNDN3FDZmxpV0laYWI0?oc=5",
    "source": "TradeWinds News",
@@ -4039,6 +4246,40 @@
    "signal": "pos",
    "score": 2.0,
    "id": "0d8fb2b479"
+  },
+  {
+   "title": "Azane Infrastructure Orders Three Barges for Ammonia Bunkering",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcERaSHhvZ2Z5bGlMelVrSVVUTlh1V3c4VjU2d0dNVUdNdVFzUnhGaHBIdE54QmxqN0NCSExiYXdudWdaVVRzbEhySjM5d25HTTFoUEZOMkJqUEZyNHpmVkRrb1o4LWdQeUI1NXVocDloeUtaSEVVcnlWT1MtbnVVRHFXd0RGZHNjQnlXMFBMWTMxa3M0M09OZ0pMZ2VQY1VVaTZKemtWOGRXZGtBbElqVjJUQQ?oc=5",
+   "source": "Fuel Cells Works",
+   "date": "2026-12-01",
+   "lang": "en",
+   "query": "\"ammonia bunkering\"",
+   "risks": [
+    "R4"
+   ],
+   "papers": [
+    "Q2"
+   ],
+   "signal": "pos",
+   "score": 2.0,
+   "id": "09b07c404f"
+  },
+  {
+   "title": "DEN soroti tantangan peningkatan biodiesel di atas B50",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlNmVFIzZG4wUjJzVU1wYzJHRTRudmFEMUg1UTFoVTV3dE1JamQxWTd2TC1KTWJWdkdJSHR4aEVpNi1OTkppYnEyYjhJR192QVVpdWxiVXE4RGdkTXZla09MVVg1UERTTDFxNUp6b21XeGRuVEpJOXBQOGR2N2k4cUppc1J0dDQ2NzhMaTFBLU9pOTAwNGxwMXdWRzXSAZ8BQVVfeXFMTmxLaERDcGNDYkV2SGxydmtjbnZFSzRjZEdCbGxBaXM1bnJLdXJtTU1YTTlZNnJiX1AxN3hpLWljMi1kTFNUMjdRZF96OTJkWjN5dG55c2hES2ZzQzhvN0dKR2JjNWZQRUxGMjA0d0FLZWE1eEYwelZJQlViYXBHQmlILTMtbFN0SGlyWVRoQWFrenJTUUdhajVnSkJZVE5V?oc=5",
+   "source": "ANTARA News",
+   "date": "2026-12-01",
+   "lang": "id",
+   "query": "B50 biodiesel kapal",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 2.0,
+   "id": "6acf4a335c"
   },
   {
    "title": "IMO kicks Net-Zero Framework decision into 2027",
@@ -4214,6 +4455,19 @@
    "signal": "neu",
    "score": 1.0,
    "id": "247ee481ad"
+  },
+  {
+   "title": "Azane Fuel Solutions orders ammonia bunker barge trio in China",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlNUYnk0eFlHcHZoTDlhRXJHMkN2d2l3Mjl2OFhjdFByNEdjWW41clZvN29Sd3hzLVF0cEFZZ0lXSnY3VGVQM1otTFdxSmc3dWtfU3U3emJpa1VFeDBHRXhqY0FYaHlOcllaMUhhOFVzTDdBUUtCR2xWbUFxUFJnandidlZZSTVfdkplbG1tSVQyRUxoaHIwS3V5ZXh1cU0zTmNNdHEtX0FfQQ?oc=5",
+   "source": "Seatrade Maritime News",
+   "date": "2026-12-01",
+   "lang": "en",
+   "query": "\"ammonia bunkering\"",
+   "risks": [],
+   "papers": [],
+   "signal": "pos",
+   "score": 1.0,
+   "id": "21891e471a"
   },
   {
    "title": "No Net-Zero Framework Vote This Week as IMO Extends MEPC 85 Into Friday",
@@ -6079,6 +6333,24 @@
    "id": "7c187dc6d9"
   },
   {
+   "title": "ACME takes FID on USD-3.6bn green ammonia plant in India",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0x6RzVLWnhwczJlOHp6bGVIdWVTUUxmVXlQeDk3RWZ1eUVrcVNqYUwwT2VTS2Y1c2V0Y1AtdjMzaTlTVUszQ1ppeVpfUUs3dTF6VFVnY1FwVks4RlBnemJJTFQ4WnN1OHlOSndrVExCSlFOU3RKQ3NhaHRSZGhyVEhVSkEwaGlmV2YwZTRQcWxKOXNEWVlvMl92NXE?oc=5",
+   "source": "Renewables Now",
+   "date": "2026-11-19",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "pos",
+   "score": 1.5,
+   "id": "29886c2ae6"
+  },
+  {
    "title": "Shipping industry groups push IMO to end net-zero stalemate | Maritime Insurance news",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVFlOY0hxQzRNRGlpXzN0RlRnUVBESzUyWXBmTHBLMGNaNFdCQnFJOU9MSDFEWEllalNjZkFBZE55dnFwdmt1azBkNVNWNDE3NEl4S21EbXhFMng5MXF2TzlwMzVMUkI4VEsxVVNxOUdpNkxNNG5zTVFZb3Z4SzRuOGRMSzlVaDJjTUxyNTRuMmtUd0g2MjlDaFNwU3hsSnZXOEhmNGRfM3l1QnQ1LVIxNm5zMXY?oc=5",
    "source": "Shipping Telegraph",
@@ -6171,6 +6443,23 @@
    "signal": "neu",
    "score": 1.0,
    "id": "a56018d6fe"
+  },
+  {
+   "title": "GAPKI Usul Mandatori Biodiesel Fleksibel Ikuti Harga Minyak Dunia",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSFMyeGJyQ3JMcnVyTzYwb2FqVlRCOFB0aUxqbEZQc1VlTjBDY214VzJmZnZGTm93MGFRWWJNTlk1UmtMdTZoTHV2d1V0XzAyN0xJODJUcEFadTNCNGdMY2phM0tWaUdIekp0UE00cW5YYWFSYklwX2JqekdLS3U3RFFzOXo2d1h3LUdHaHVzMGozNThVSENYd2VxVmlFQzMyRXc?oc=5",
+   "source": "RRI.co.id",
+   "date": "2026-11-19",
+   "lang": "id",
+   "query": "B50 biodiesel kapal",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "c16d1e28c7"
   },
   {
    "title": "IMO Sets Agenda for MEPC 85, Focused on the Net-Zero Framework",
@@ -6347,291 +6636,6 @@
    "signal": "neu",
    "score": 1.5,
    "id": "30f08b3da5"
-  },
-  {
-   "title": "ACME completes FID for $3.6-billion green ammonia project in Odisha",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY01zZnVHQ3dhM0pFV0lQSnZTTk1mTHA2eU1lMUVmWmRSdjdYVWtBRmt4VlhQbENqS0lXcmo4ejJ5MFJtSjZrTHRSbVFOZG5UdjR1cDJETWFwd1MteGJLTnJ2T1BwMWlySGJEVkM1VmtRc1MzWU52aDJ5SHZVNEdDV3V5QkIwV1NFRHRyaTJTU3UxYko2RFNzVjhWWlhZV1dBUjYyTll3cTJCeFZiSEc2dmdlRjl4TUpuajRSWXEwU1lkR0xIcFl4aHJ6S3VYZXJySGdYT3MtVdIB3AFBVV95cUxQWl9PYzVkdV81Y19KWEt2Y21NUjg4UGJIMndDTjh4aklqVjFJRDJfaXk0Q0RVUDF5bXNPcGRPVEdoNmNTX2ZJZDMybUpYX0llQUktWl9za0xYOU4yLVdlUFdyb2liNkNsYmRXOVJEb09ncmxOczJwM04wOTJuYTJqSGpwSVBZS05PTmtMY2ZYZ0Q2d1JQRHFSVDdhdDRpOTQyXzBxb3c2c1Z1ajhlbWJDc05NUmxlZllCbTVvMVhhRlpaTl9qdXl1QXJzVjJWdVVhT1ZUQ3l4VUZLMGgx?oc=5",
-   "source": "The Economic Times",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"green ammonia\" price OR offtake",
-   "risks": [
-    "R3"
-   ],
-   "papers": [
-    "Q1",
-    "Q4"
-   ],
-   "signal": "pos",
-   "score": 1.5,
-   "id": "5bd22fcac0"
-  },
-  {
-   "title": "ACME Group's $3.6 bn green ammonia project in Odisha enters execution phase",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObG03cDcyQ0FyYm1NMGFFZjREQWhRb1lrbThOUkFUdV9nUzlSTGFJcER1MW5yd3F5c3JsRWZuY1ZHRGpRTGN6elh1Vm5aREdvTmxNY3Q2blZLODZuSXA3eU9qX3dWeHlCWmJhUm1wb291Z1lGN0NFZHNCVHV2ZEJHUWtLak45NFF6ZE1fN2JQZXQ1WEhzY2NsYVNBNWtPLXcxdWJrazRzcXV4b2o5UlQ1TnlQNHQ4UXZoLWVib2VUbkFEX1hiR0lCZ2lnalM4bDd2bE5CQzFFeU0yVFHSAeABQVVfeXFMT2VvU09qQS1DYVg3bzR2M0E3T1BreklNZEJlLVhVUkd4UndFTVF4cjJ6WHRLbkhzTXpVLTh3SmExeTlkczM1WmtpaXgwamRsQU1pd0VwZDIzR1M1ZXFzTWRTbkQ2ZFBqUVdxMURBck1iM3hIQ3JuTThHaGxPQ0RkVEVyREEwU1k0cGJJWnhfU1hqTzRsZGQxX2NjQ3lpcW45dzlKTlBJUkw3LVQzU2VXSzBZM0lYbUVGZzFUV1YwZ2dzeXpsYkdSYm1OLTNTMHZraTNFa0UwWmt4dUM2ZFJoVFI?oc=5",
-   "source": "Business Standard",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"green ammonia\" price OR offtake",
-   "risks": [
-    "R3"
-   ],
-   "papers": [
-    "Q1",
-    "Q4"
-   ],
-   "signal": "neu",
-   "score": 1.5,
-   "id": "2446e940a4"
-  },
-  {
-   "title": "CIMC SOE Kicks Off Construction of 18,900m³ LNG Bunkering Vessel for Spanish Owner",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84aUFjUkZzRk9aRUhxLVp4dDNFYzRxSzJzN3NWMk5QcDJ3UmdLUl9UcGVyUE5RMENqVlVWdHU3X093QldHbkttbmlnUlpRRVk?oc=5",
-   "source": "iMarine",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
-   "risks": [
-    "R6"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 1.5,
-   "id": "56ef0abc71"
-  },
-  {
-   "title": "Hanwha Ocean and KR to Develop LNG Bunkering Vessel",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFpBSGY3c0NhTjZPOWpwaXVVaHNGZkk0Unpxc2g0R1hadG0xek5xdEVocVdCRHRHbXQtR1pVY0xrbHR1VGMxaWJlVWo2eE9pWHhNS214WHhYZjBoN0JLSHQzVzdMZDN4SUVOMjZuRlBpUU4tSzBreGJzdHkzMkFuUFhCZUZxcHVwclhjMw?oc=5",
-   "source": "Sea News",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
-   "risks": [
-    "R6"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 1.5,
-   "id": "f3195254f1"
-  },
-  {
-   "title": "China: Zhejiang Ocean University plans methanol bunkering vessel design tender",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVl2aFNTZFlqRkxwSEdsWU1tZW9MMmdEa3NXRThXeURLa2lGV1F0dFd0U1hFQ2ZGUml0Z3loNE1UcGlkNUhjZHNWUm1WMnQ0UE9sOEVJX1N3Z19YWmw4YUgwVm1WUHJqcFoyYkYzQjltSWhzX0FSTklqNkxfQS1aNUJDZmpfTDNvSHJLdTg3WkRLZ2lENlVOVkhxcHJhR1ZCMEZmTWhEUkFGY2hjYTlPbklHNA?oc=5",
-   "source": "Manifold Times",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
-   "risks": [
-    "R6"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 1.5,
-   "id": "24fb7d41f3"
-  },
-  {
-   "title": "Acme reaches FID on $3.6bn Odisha green ammonia project",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnJZOC1kcXc3bUZLRGhBazVaMElpWDNBaEtZQm54LVF6UmxXbjBZVGhsTWRuUFVJSDlCMllFRklRdjhkbzFzank1ZnlrSkFuWUNrTDhycGQ1LW96VVRhcXNwdEw0MlRxYWEzQWU4bnBDR3VZOUo1YVFZX0NSN2tBZnczUFRCQVViX1NlVTEyRG9uTVRYOGdOZUtlWExLMVh6VUsxSw?oc=5",
-   "source": "gasworld",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"green ammonia\" price OR offtake",
-   "risks": [
-    "R3"
-   ],
-   "papers": [
-    "Q1",
-    "Q4"
-   ],
-   "signal": "pos",
-   "score": 1.5,
-   "id": "74660e59c2"
-  },
-  {
-   "title": "Industry calls for regulatory stability ahead of MEPC",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVF85RjVuaTBjOW1LZWliRGI5aHF5VGd6d1pkQXhjNTF2eDFxeWp3ZlFiVzRKQms2bm1ldmRnOFpQR18tbjNuYk91UWtNTG9SOUdTeHlZYjlkX2ZXMnRQS2owRWpybHNXbFdvd3pTMEt6eVJzVkVPZTJZSFRfOGNxOG5yb2w5T2pqY0pjdnlaaURkUDEtQkcxd3ZNM3cwM2Nv?oc=5",
-   "source": "Seatrade Maritime News",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [
-    "R1"
-   ],
-   "papers": [
-    "Q1",
-    "Q2"
-   ],
-   "signal": "neu",
-   "score": 1.5,
-   "id": "77a2d793ed"
-  },
-  {
-   "title": "Shipping sector backs an International Maritime Organization IMO climate deal, but not all of the details",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMU4xV1dtRXE2UXBDbzFDNFlxdkRmeXRrRmRqNS00WGJHN3hDcEpYMlF4OUExSUQtM01nelJsT25yQjJEc2xaS0JZTUVJek5FZGtHTGEtQklsTDlNR2s2TG5FTlBMR2dzbDA2cm8tck9VUkhmNURjcmVLRkVYNkMxMGtxNnV2VHB3N0t2UW01NWRrVVdsOXFNekpwMFBvcEZxUkhOZlBxQXdsbHNCTXlhTTZ5bUt0cmZKU0Q3STRsa29jQ05kOElISUl4UHR6eU9OeXRId2QtZl8tdnNjSXlvYw?oc=5",
-   "source": "Cyprus Shipping News",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [],
-   "papers": [],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "64bfc79866"
-  },
-  {
-   "title": "China: CIMC Enric-equipped methanol-powered vessel completes river trials",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUpzX3VpRzRnWmlmV2NxMTRUVUFIbkRGTWtZbEkyb0R4OEh5MTFTbHU2cmotVF9Hd1BiNnhhamg1by1ia0tTblQ4dzhZWHc5bkF6YzRhS2FzM0IyN2JXX2FycG1HN0I4eFFwUWh2NmhQTFRBbWpFTXIxbTMwZ0RVOFZsbUNqREFhVnowZ0E2b2hFSDd3U0FidXpVeEdsUlJ3VlNNVXlDSDBKWFFF?oc=5",
-   "source": "Manifold Times",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
-   "risks": [
-    "R6"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "ff43dbd6a4"
-  },
-  {
-   "title": "LOTTE Fine Chemical, Höegh Autoliners partner on ammonia fuel supply and bunkering",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2hIY0NlY3NGZEM2bHc4OXd3amxKMHc2OV9EWGVjYmNUT3MwUGpVREVKak1KTVJLYjd4TUpmYzM0TFVDNzZhR3VmXzA4UWwwX2FxWHJrUnlaXzNMWXVYcVNnZzNWSVpUZ0xjRDF4YjBxUjRlOWtJenp2VUhaWVoyRDlpSE00SUQ1OVZyNExqd0Y3T2VOcVZNclRoVmt1Sng4czhhZ3lUVlh6ZFE0ZGcxUnJQb2pFVk1W?oc=5",
-   "source": "Manifold Times",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
-   "risks": [],
-   "papers": [],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "1bf3f918f4"
-  },
-  {
-   "title": "Japan's ammonia-powered carrier unveiled as shipping goes low carbon",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWG5ROEFXblU2TkZXaVdPbXVPdDVnYlBZMDFqcEw2Zkx2a3NGUzZJNjhiTUFWekEwX0FidUdENmNyckM4aWM0RGtRbGotWUNRejNCRXBMSmdDanF4Z0VwTkZ4UjkzV1FhZjNCYzZSdU51NnpnczFZTjNrbXJCN0lqNGdONXhHdllFUktxWWNUU0N2UXR2R3dTQVl0Q29zelJTU0JPZ3ZaWEJ4c0ZOYkhTUmp5cldZeU1zUG93czh1U3l1NVJrVmcxdg?oc=5",
-   "source": "Nikkei Asia",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "Indonesia ammonia shipping OR bunkering",
-   "risks": [],
-   "papers": [],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "482b5120c1"
-  },
-  {
-   "title": "Prabowo Ajak Jepang Perkuat Kerja Sama B50 hingga PLTS 100 GW",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVRzTk11NlgxdEMxRHBwa2FpcnlOUTVzRFF3SkdUVGt4QVFsNDk4MWxhTkxaUFBMSF9yc0pGTHdNWm9JS2FKMF9GQ1dKQ0h1RndUQzJoay1QdFdFWk9pb0FBREhBaTVHUzJzODRCQzZSTEl2d0RoMDd4TUZWaUJEZlhKc1NuS3NVRmtaemQzaXBJT3JoOF9pYUFsNWZ0SWE0OFltcVhqb2dRVTZfYmFfSmp0SQ?oc=5",
-   "source": "Bloomberg Technoz",
-   "date": "2026-11-18",
-   "lang": "id",
-   "query": "B50 biodiesel kapal",
-   "risks": [
-    "R8"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "4a00ceff3b"
-  },
-  {
-   "title": "Lauritzen Bulkers names two methanol-capable bulk carriers in Philippines",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGRYb0o4aDFRZklQX0M4T2NBTG5LMzFXMjhnRG5VX2pqbjZFbnpySXN0TDVCbDIwMWlwX3pHZXpsWXlTS2RqSTRtVlhQbWhHc0hFamttNFF6VXZjNjVsMjFVeWt4bXZwdDZTd1JDeWNyRGRFYWk5ZDg0Rlp0WXlKdGZEUG50SjJhVklicnFSejhaVnJ4VVJiWmpwSGcwU2R6aGpPWnlSbk1jaHBvWUE?oc=5",
-   "source": "Manifold Times",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
-   "risks": [
-    "R6"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "0ed786ad87"
-  },
-  {
-   "title": "B50 Menuju 2027, Pakar: Waspada Besar Pasak daripada Tiang",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbXhxNEFFNUNYYXMySWNYSEhJa0xZcG9HMDBBRnhnUWU5TGxSXzA3c2h3SWl5TUxHdmdqV1p6bFJBdTBBc0Nvemw0dHdjVS1hbWl3aDh0QzNKWlhBOXJlSlFIRHY4Y1BYdWJqREduUTRPUGlnc1NKcVQtRnV1aEpBTm44SFduYkNkSllmVVNB0gGOAUFVX3lxTFBtNjY4SW5fZEZMeVdTWWRnNnlqQ19RTExLMUxuampDZVE3VDgtb3BPZ05fZXFGQm5oMzBjWHp0YW8yZW5aTEZhZmlGdGxrTkdMaTdSZzY2dExfQmd4Y2NiaGFOUW1hRXk0SGF3RDdkT1pUbmxfQWVvazJFVkEtVXlzVVRtcDlWYVJRY2E5cWc?oc=5",
-   "source": "DW.com",
-   "date": "2026-11-18",
-   "lang": "id",
-   "query": "B50 biodiesel kapal",
-   "risks": [
-    "R8"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "dff5f3ec68"
-  },
-  {
-   "title": "Danish Topsoe wins technology contract for major fertiliser project in Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDJjcGdRRWVqOGpMSkk4UVhfV1l5cDJ4Z0FZVEJnRkx6T1RQMGxQMU9wbEtYQ3Z3UDB3Y0s1UElTY2JNRkxBRWNHclJtWEx1ZGpITXd1VFhjdFBEdUl0SlE4UUdodkdiWDg2eFdFSHc5QUlKQ2FWeTUwLUZYdEpsUk1RSWFBZ3dpVWphaUNFM0ZlSk1XVGw3SHFIQXFaMXJzd29sNUNB?oc=5",
-   "source": "Scandasia",
-   "date": "2026-11-18",
-   "lang": "en",
-   "query": "Indonesia ammonia shipping OR bunkering",
-   "risks": [
-    "R8"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "pos",
-   "score": 1.0,
-   "id": "9ace766518"
-  },
-  {
-   "title": "IMO Net-Zero Framework faces competing demands ahead of MEPC 85",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeEliTWFYWGF0dEVVNzBYOGVnV2lfSUdvRjZBbWR2WDdzNC1zUlFTN2hfYklFOWpJbEZKdnpvbXJiMllCV3ZnZm9qX19IVmQ3eVRVRDJzYVRCRjVFQjIzeHRtZWZGa2REY1piN2RWSnN0ajluR2UxUEEyVlhmLTJKY01kdmFiVEFOajVHU1hrcnY?oc=5",
-   "source": "safety4sea",
-   "date": "2026-11-17",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [
-    "R1"
-   ],
-   "papers": [
-    "Q1",
-    "Q2"
-   ],
-   "signal": "neu",
-   "score": 3.0,
-   "id": "c0c78ddb1e"
-  },
-  {
-   "title": "Lotte Fine Chemical and Höegh eye green ammonia bunkering network in South Korea",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2dURjk4cHN2R19GNjNHS1BHYkh4VlpzQmFMYXFwbHJZVnBVVXZ5c2ZDZnBiUHpIdDBDclBxZVZYRlhDOXE3dmkzRXl4cEJxTEJFRjVYNmNxS2tGTVhHYTBzWXlfcHZyYWxveC1JMU5ZNWNhWTlCX1dYcHE1dk1PYnlMSEVqejRMQnNZbkxnREJHT3gwT3pYOXRKOFZjMWkzbXFOUW84aWdlcGp3eXlHOFVB?oc=5",
-   "source": "https://www.engine.online/",
-   "date": "2026-11-17",
-   "lang": "en",
-   "query": "\"ammonia bunkering\"",
-   "risks": [
-    "R3",
-    "R4"
-   ],
-   "papers": [
-    "Q1",
-    "Q2",
-    "Q4"
-   ],
-   "signal": "neu",
-   "score": 3.0,
-   "id": "a77662188c"
   },
   {
    "id": "c05",
