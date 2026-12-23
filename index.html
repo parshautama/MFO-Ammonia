@@ -114,7 +114,7 @@ ul.bl.acc li::before{background:var(--acc)}
    <div class="cta"><a class="pri" href="#angka"><i data-lucide="bar-chart-3" class="ico"></i>Angka kunci kajian</a><a href="#ews"><i data-lucide="radar" class="ico"></i>Early warning system</a></div>
   </div>
   <figure class="card radarbox" style="margin:0"><div class="radar"><svg id="radarSvg" viewBox="0 0 400 400" role="img" aria-label="Radar status indikator EWS per kelompok"></svg></div>
-   <figcaption class="rleg"><span><span class="dot d-red"></span>Merah: mendesak</span><span><span class="dot d-amber"></span>Kuning: pantau</span><span><span class="dot d-green"></span>Hijau: aman</span></figcaption></figure>
+   <figcaption class="rleg"><span><span class="dot d-red"></span>KRITIS: memicu respons gerbang</span><span><span class="dot d-amber"></span>WASPADA: menyimpang, masih dalam skenario</span><span><span class="dot d-green"></span>AMAN: sesuai asumsi</span></figcaption></figure>
  </div>
  <div class="kpis">
   <div class="card kpi"><span class="lab"><i data-lucide="calendar-clock" class="ico"></i><span id="kNextL">Milestone berikutnya</span></span><span class="val num" id="kNext">–</span><span class="sub" id="kNextS"></span></div>
@@ -175,8 +175,8 @@ ul.bl.acc li::before{background:var(--acc)}
 .stale{color:var(--a);font-weight:600}
 </style>
 <section class="band alt" id="ews"><div class="wrap">
- <div class="sh"><div><span class="eyebrow"><b>02</b>Early warning system</span><h2>Regulasi masih merah; infrastruktur global mulai hijau</h2></div>
-  <ul class="bl"><li>Tiap indikator: pembacaan terakhir, ambang pemicu perubahan status, dan sumber.</li><li>Saring per kelompok atau status; buka <b>Rincian</b> untuk data pendukung.</li></ul></div>
+ <div class="sh"><div><span class="eyebrow"><b>02</b>Early warning system</span><h2>Satu indikator kritis (harga kredit FuelEU); sebagian besar waspada</h2></div>
+  <ul class="bl"><li>Tiap indikator: bacaan terakhir, ambang AMAN / WASPADA / KRITIS (usulan), dan sumber.</li><li>Status resmi berubah setelah dua bacaan mingguan berturut-turut sama; tanda * = calon.</li><li>Saring per kelompok atau status; buka <b>Rincian</b> untuk data pendukung.</li></ul></div>
  <div class="ewsbar" id="ewsFilter"></div>
  <div class="grid ewsgrid" id="ewsGrid"></div>
 </div></section>
@@ -405,8 +405,8 @@ const fmt=s=>pd(s).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:
 const daysAgo=s=>Math.round((today-pd(s))/864e5);
 const nf=(v,d=0)=>(v<0?'−':'')+Math.abs(v).toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d});
 const sg=(v,d=1)=>(v>0?'+':'')+nf(v,d);
-const ST={red:'Merah',amber:'Kuning',green:'Hijau'};
-const PS={partial:'Sebagian berlaku',shift:'Bergeser',open:'Belum terjawab',pending:'Menunggu',valid:'Berlaku',void:'Gugur / terjadi'};
+const ST={red:'KRITIS',amber:'WASPADA',green:'AMAN'};
+const PS={partial:'Berubah sebagian',shift:'Berubah',open:'Belum terjawab',pending:'Pantau',valid:'Berlaku',void:'Gugur / terjadi'};
 let D,N,selRisk=null,ewsF='all',shown=10;
 const refresh=()=>{try{lucide.createIcons()}catch(e){}};
 
@@ -448,7 +448,7 @@ function render(){
   const cnt=s=>D.indicators.filter(i=>i.status===s).length,tot=D.indicators.length;
   $('#kEws').innerHTML=`${cnt('red')}<span class="mute" style="font-weight:500"> / </span>${cnt('amber')}<span class="mute" style="font-weight:500"> / </span>${cnt('green')}`;
   $('#kEwsBar').innerHTML=['red','amber','green'].map(s=>`<span class="d-${s}" style="flex:${cnt(s)}" title="${ST[s]}: ${cnt(s)}"></span>`).join('');
-  $('#kEwsBar').setAttribute('aria-label',`${cnt('red')} merah, ${cnt('amber')} kuning, ${cnt('green')} hijau dari ${tot}`);
+  $('#kEwsBar').setAttribute('aria-label',`${cnt('red')} kritis, ${cnt('amber')} waspada, ${cnt('green')} aman dari ${tot}`);
   const s0=(D.kajian?.npv||[]).find(x=>x.k.startsWith('S0'));
   if(s0){$('#kNpv').textContent=`${sg(s0.opt)} jt`;$('#kNpvS').textContent=`US$ · moderat ${sg(s0.mod)} · pesimis −11,4`}
   const dly=daily();$('#kNews').textContent=dly.reduce((a,b)=>a+b.neg+b.pos+b.neu,0);spark(dly);
@@ -523,15 +523,15 @@ function drawRoute(){
 /* EWS */
 function ews(){
   const groups=['all',...new Set(D.indicators.map(i=>i.group))],cnt=s=>D.indicators.filter(i=>i.status===s).length;
-  $('#ewsFilter').innerHTML=`<div class="sum"><span class="small mute"><b style="color:var(--ink)">${D.indicators.length} indikator</b> · ${cnt('red')} merah · ${cnt('amber')} kuning · ${cnt('green')} hijau</span><div class="seg">${['red','amber','green'].map(s=>`<span class="d-${s}" style="flex:${cnt(s)}"></span>`).join('')}</div></div>`+
+  $('#ewsFilter').innerHTML=`<div class="sum"><span class="small mute"><b style="color:var(--ink)">${D.indicators.length} indikator</b> · ${cnt('red')} kritis · ${cnt('amber')} waspada · ${cnt('green')} aman · <span title="Ambang usulan; status calon sampai bacaan kedua">* = calon</span></span><div class="seg">${['red','amber','green'].map(s=>`<span class="d-${s}" style="flex:${cnt(s)}"></span>`).join('')}</div></div>`+
    groups.map(g=>`<button class="fbtn" data-g="${esc(g)}" aria-pressed="${g===ewsF}">${g==='all'?'Semua':esc(g)}</button>`).join('')+
    ['red','amber','green'].map(s=>`<button class="fbtn" data-g="${s}" aria-pressed="${s===ewsF}"><span class="dot d-${s}"></span>${ST[s]}</button>`).join('');
   const list=D.indicators.filter(i=>ewsF==='all'||i.group===ewsF||i.status===ewsF);
   $('#ewsGrid').innerHTML=list.map(i=>`<article class="card ews ${esc(i.status)}">
-    <div class="top"><span class="badge">${icon(i.icon)}</span><div><div class="grp">${esc(i.id)} · ${esc(i.group).toUpperCase()}</div><h3>${esc(i.name)}</h3></div><span class="pill st-${esc(i.status)}"><span class="dot d-${esc(i.status)}"></span>${ST[i.status]}</span></div>
+    <div class="top"><span class="badge">${icon(i.icon)}</span><div><div class="grp">${esc(i.id)} · ${esc(i.group).toUpperCase()}</div><h3>${esc(i.name)}</h3></div><span class="pill st-${esc(i.status)}"><span class="dot d-${esc(i.status)}"></span>${ST[i.status]}${i.calon?'*':''}</span></div>
     <div class="read">${esc(i.reading)}</div>
     <details><summary>${icon('chevron-right','ico chev')}Rincian (${L(i.detail).length})</summary>${bl(i.detail)}</details>
-    <div class="trig">${icon('crosshair')}<span><b>Pemicu:</b> ${esc(i.trigger)}</span></div>
+    <div class="trig">${icon('crosshair')}<span><b>Ambang:</b> ${esc(i.trigger)}</span></div>
     <div class="meta"><span>Per ${fmt(i.as_of)}${i.stale?' · <span class="stale">perlu data baru</span>':''}</span>${(i.risks||[]).map(r=>`<span class="tag">${esc(r)}</span>`).join('')}${(i.papers||[]).map(p=>`<span class="tag q">${esc(p)}</span>`).join('')}</div>
     <div class="meta">${(i.src||[]).map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${icon('external-link','ico')} ${esc(s.t)}</a>`).join('')}</div></article>`).join('');
   refresh();
