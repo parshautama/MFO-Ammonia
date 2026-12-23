@@ -75,7 +75,7 @@ ul.bl.acc li::before{background:var(--acc)}
 <nav class="nav" aria-label="Navigasi bagian"><div class="in">
   <a class="brand" href="#ringkasan"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="var(--sea)"/><circle cx="16" cy="16" r="9" fill="none" stroke="var(--panel)" stroke-width="1.5" opacity=".5"/><path d="M16 16 L27 9" stroke="var(--acc)" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="16" r="2.5" fill="var(--panel)"/><circle cx="22" cy="20" r="1.8" fill="var(--acc)"/></svg>Radar NZF & Amonia</a>
   <div class="links" id="links">
-    <a href="#ringkasan">Ringkasan</a><a href="#rute">Rute</a><a href="#ews">EWS</a><a href="#angka">Angka kunci</a><a href="#risiko">Risiko</a><a href="#kajian">Update kajian</a><a href="#strategi">Strategi</a><a href="#berita">Berita</a><a href="#metode">Metode</a>
+    <a href="#ringkasan">Ringkasan</a><a href="#rute">Rute</a><a href="#ews">EWS</a><a href="#angka">Angka kunci</a><a href="#risiko">Risiko</a><a href="#kajian">Update kajian</a><a href="#strategi">Strategi</a><a href="#berita">Berita</a><a href="#istilah">Istilah</a><a href="#metode">Metode</a>
   </div>
   <button class="themebtn" id="theme" aria-label="Ganti tema terang/gelap" title="Ganti tema"><i data-lucide="sun-moon" class="ico"></i></button>
 </div></nav>
@@ -114,7 +114,7 @@ ul.bl.acc li::before{background:var(--acc)}
    <div class="cta"><a class="pri" href="#angka"><i data-lucide="bar-chart-3" class="ico"></i>Angka kunci kajian</a><a href="#ews"><i data-lucide="radar" class="ico"></i>Early warning system</a></div>
   </div>
   <figure class="card radarbox" style="margin:0"><div class="radar"><svg id="radarSvg" viewBox="0 0 400 400" role="img" aria-label="Radar status indikator EWS per kelompok"></svg></div>
-   <figcaption class="rleg"><span><span class="dot d-red"></span>KRITIS: memicu respons gerbang</span><span><span class="dot d-amber"></span>WASPADA: menyimpang, masih dalam skenario</span><span><span class="dot d-green"></span>AMAN: sesuai asumsi</span></figcaption></figure>
+   <figcaption class="rleg"><span><span class="dot d-red"></span>KRITIS: asumsi kajian tidak terpenuhi; perlu respons</span><span><span class="dot d-amber"></span>WASPADA: menyimpang, masih dalam skenario</span><span><span class="dot d-green"></span>AMAN: sesuai asumsi</span></figcaption></figure>
  </div>
  <div class="kpis">
   <div class="card kpi"><span class="lab"><i data-lucide="calendar-clock" class="ico"></i><span id="kNextL">Milestone berikutnya</span></span><span class="val num" id="kNext">–</span><span class="sub" id="kNextS"></span></div>
@@ -157,7 +157,7 @@ ul.bl.acc li::before{background:var(--acc)}
 .ewsbar .sum .seg{height:10px}
 .fbtn{min-height:36px;padding:0 12px;font-size:14px;display:inline-flex;align-items:center;gap:6px;border-radius:99px}
 .fbtn[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
-.ewsgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.ewsgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));align-items:start}
 .ews{display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
 .ews::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--sea)}
 .ews.red::before{background:var(--r)}.ews.amber::before{background:var(--a)}.ews.green::before{background:var(--g)}
@@ -173,10 +173,36 @@ ul.bl.acc li::before{background:var(--acc)}
 .ews .meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:12.5px;color:var(--mute);margin-top:auto;align-items:center}
 .ews .meta a{color:var(--sea);text-decoration:none}.ews .meta a:hover{text-decoration:underline}
 .stale{color:var(--a);font-weight:600}
+.ews .apa{font-size:14px;color:var(--mute);line-height:1.5;margin:0}
+.ews .read{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}.ews .read small{font:500 12.5px/1.3 system-ui,sans-serif;color:var(--mute)}
+.why{border-radius:10px;padding:10px 12px;font-size:14.5px;line-height:1.5;color:var(--ink);margin:0}
+.why.red{background:var(--rS)}.why.amber{background:var(--aS)}.why.green{background:var(--gS)}
+.why b,.imp b{display:block;font:700 12.5px var(--cond);letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.why.red b{color:var(--r)}.why.amber b{color:var(--a)}.why.green b{color:var(--g)}
+.imp{font-size:14.5px;line-height:1.5;color:var(--ink2);border-left:3px solid var(--sea);padding:2px 0 2px 12px;margin:0}.imp b{color:var(--sea)}
+.gauge{display:grid;gap:3px}
+.gtrack{position:relative;height:10px;display:flex;gap:2px;margin-top:14px}
+.gtrack .sg{height:100%}.gtrack .sg:first-child{border-radius:99px 0 0 99px}.gtrack .sg:last-child{border-radius:0 99px 99px 0}
+.sg.red{background:color-mix(in srgb,var(--r) 55%,var(--panel))}.sg.amber{background:color-mix(in srgb,var(--a) 55%,var(--panel))}.sg.green{background:color-mix(in srgb,var(--g) 55%,var(--panel))}
+.gmark{position:absolute;top:-5px;bottom:-5px;width:4px;margin-left:-2px;background:var(--ink);border-radius:2px;box-shadow:0 0 0 2px var(--panel)}
+.gband{position:absolute;top:-5px;bottom:-5px;border:2px solid var(--ink);border-radius:6px;background:color-mix(in srgb,var(--ink) 14%,transparent);box-shadow:0 0 0 2px var(--panel)}
+.gval{position:absolute;bottom:calc(100% + 6px);transform:translateX(-50%);font:700 12px var(--cond);white-space:nowrap;color:var(--ink)}
+.gax{position:relative;height:16px;font-size:11.5px;color:var(--mute);font-variant-numeric:tabular-nums}
+.gax span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.gcap{font-size:12px;color:var(--mute)}
+.more{display:grid;gap:2px}.more h5{margin:12px 0 3px;font:700 12.5px var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.more p{font-size:14.5px;color:var(--ink2);line-height:1.5;margin:0}
+.ladder{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:4px}
+.ladder li{display:grid;grid-template-columns:96px 1fr;gap:8px;font-size:14px;line-height:1.45;padding:6px 8px;border-radius:8px;color:var(--ink2)}
+.ladder li b{font:700 12px var(--cond);letter-spacing:.06em;display:flex;align-items:flex-start;gap:6px;padding-top:2px}
+.ladder li.on{background:var(--panel2);outline:1.5px solid var(--line);color:var(--ink)}
+.ladder li.on b::after{content:"kini";font:600 10.5px var(--cond);background:var(--ink);color:var(--panel);border-radius:4px;padding:0 4px;margin-left:2px}
+abbr.gl{text-decoration:underline dotted;text-decoration-color:color-mix(in srgb,var(--sea) 75%,transparent);text-underline-offset:3px;cursor:help}
+[data-tt]{cursor:help}
 </style>
 <section class="band alt" id="ews"><div class="wrap">
- <div class="sh"><div><span class="eyebrow"><b>02</b>Early warning system</span><h2>Satu indikator kritis (harga kredit FuelEU); sebagian besar waspada</h2></div>
-  <ul class="bl"><li>Tiap indikator: bacaan terakhir, ambang AMAN / WASPADA / KRITIS (usulan), dan sumber.</li><li>Status resmi berubah setelah dua bacaan mingguan berturut-turut sama; tanda * = calon.</li><li>Saring per kelompok atau status; buka <b>Rincian</b> untuk data pendukung.</li></ul></div>
+ <div class="sh"><div><span class="eyebrow"><b>02</b>Early warning system</span><h2 id="ewsH">Indikator peringatan dini</h2></div>
+  <ul class="bl"><li>Tiap kartu menjawab tiga hal: apa yang diukur, kenapa statusnya begitu dibanding batasnya, dan artinya bagi rencana Ammonite.</li><li><b>KRITIS</b> = asumsi kajian tidak terpenuhi pada bacaan ini dan perlu respons di gerbang terdekat (bukan berarti rencana gagal). <b>WASPADA</b> = menyimpang, masih dalam skenario. <b>AMAN</b> = sesuai asumsi.</li><li>Batas status masih usulan tim. Status resmi berubah setelah dua bacaan mingguan berturut-turut sama; tanda * = calon.</li><li>Istilah bergaris titik dapat disentuh atau diarahkan kursor untuk melihat artinya.</li></ul></div>
  <div class="ewsbar" id="ewsFilter"></div>
  <div class="grid ewsgrid" id="ewsGrid"></div>
 </div></section>
@@ -295,8 +321,8 @@ ul.bl.acc li::before{background:var(--acc)}
   <ul class="bl"><li>Empat pertanyaan kajian lanjutan: kondisi terkini, implikasi, dan indikator pendukung.</li><li>Jumlah berita baru per pertanyaan dihitung otomatis dari 30 hari terakhir.</li></ul></div>
  <div class="grid pgrid" id="pgrid"></div>
  <article class="card vc" style="margin-top:16px">
-  <div class="hd"><div><h3>Klaim kajian sebelumnya vs kondisi kini</h3><p>Status: berlaku · bergeser · gugur</p></div></div>
-  <div class="scroll"><table class="dt claims stack" id="claims"><thead><tr><th>Klaim / asumsi</th><th>Kajian sebelumnya</th><th>Kini</th><th>Status</th><th>Catatan</th></tr></thead><tbody></tbody></table></div>
+  <div class="hd"><div><h3>Klaim kajian sebelumnya vs kondisi kini</h3><p>Apa yang berubah sejak kajian sebelumnya, dan artinya bagi kajian lanjutan</p></div></div>
+  <div class="scroll"><table class="dt claims stack" id="claims"><thead><tr><th>Klaim / asumsi</th><th>Kajian sebelumnya</th><th>Kini</th><th>Status</th><th>Artinya</th></tr></thead><tbody></tbody></table></div>
  </article>
 </div></section>
 
@@ -376,8 +402,18 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 footer{background:var(--panel);border-top:1px solid var(--line)}
 @media(max-width:860px){.foot{grid-template-columns:1fr}}
 </style>
+<style>
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;margin:0}
+.gloss div{padding:12px 14px}.gloss dt{font:700 15px var(--cond);color:var(--sea)}.gloss dd{margin:4px 0 0;font-size:14px;color:var(--ink2);line-height:1.5}
+</style>
+<section class="band alt" id="istilah"><div class="wrap">
+ <div class="sh"><div><span class="eyebrow"><b>08</b>Istilah</span><h2>Daftar istilah yang dipakai di radar</h2></div>
+  <ul class="bl"><li>Istilah yang sama bergaris titik di seluruh halaman; sentuh atau arahkan kursor untuk penjelasan singkat.</li></ul></div>
+ <dl class="gloss" id="gloss"></dl>
+</div></section>
+
 <footer class="band" id="metode"><div class="wrap">
- <div class="sh" style="margin-bottom:24px"><div><span class="eyebrow"><b>08</b>Metode</span><h2>Cara membaca dan memperbarui radar</h2></div></div>
+ <div class="sh" style="margin-bottom:24px"><div><span class="eyebrow"><b>09</b>Metode</span><h2>Cara membaca dan memperbarui radar</h2></div></div>
  <div class="foot">
   <div><h3>Metode</h3><ul class="bl" id="notes"></ul></div>
   <div><h3>Pembaruan otomatis</h3><ul class="bl"><li>GitHub Actions menjalankan <code>scripts/fetch_news.py</code> setiap hari pukul 06:17 WITA.</li><li>Berita disimpan di <code>data/news.json</code> dengan arsip 180 hari.</li><li>Tekanan berita per risiko dihitung di browser.</li><li>Indikator, angka kajian, dan strategi diperbarui manual di <code>data/dashboard.json</code>.</li></ul></div>
@@ -399,6 +435,7 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const icon=(n,c='ico')=>`<i data-lucide="${esc(n)}" class="${c}"></i>`;
 const L=x=>Array.isArray(x)?x:(x?[x]:[]);
 const bl=(x,c='')=>`<ul class="bl ${c}">${L(x).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`;
+const glb=(x,c='')=>`<ul class="bl ${c}">${L(x).map(t=>`<li>${gl(t)}</li>`).join('')}</ul>`;
 const today=new Date();today.setHours(0,0,0,0);
 const pd=s=>{const[y,m,d]=String(s).slice(0,10).split('-').map(Number);return new Date(y,m-1,d)};
 const fmt=s=>pd(s).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});
@@ -408,6 +445,71 @@ const sg=(v,d=1)=>(v>0?'+':'')+nf(v,d);
 const ST={red:'KRITIS',amber:'WASPADA',green:'AMAN'};
 const PS={partial:'Berubah sebagian',shift:'Berubah',open:'Belum terjawab',pending:'Pantau',valid:'Berlaku',void:'Gugur / terjadi'};
 let D,N,selRisk=null,ewsF='all',shown=10;
+const GL={
+'IMO':'International Maritime Organization, badan PBB yang mengatur pelayaran internasional.',
+'MEPC':'Marine Environment Protection Committee, sidang IMO yang memutuskan aturan emisi kapal.',
+'NZF':'Net-Zero Framework: rancangan aturan IMO yang mewajibkan kapal menurunkan intensitas emisi bahan bakar dan membayar emisi di atas target.',
+'GFI':'Greenhouse gas Fuel Intensity: intensitas emisi bahan bakar kapal (g CO₂e per MJ) yang dibatasi NZF.',
+'ZNZ':'Zero/near-zero: kategori bahan bakar beremisi sangat rendah yang mendapat insentif di NZF (batas 19 g/MJ s.d. 2034, 14 g/MJ mulai 2035).',
+'near-zero':'Kategori bahan bakar beremisi sangat rendah (ZNZ) yang mendapat insentif di NZF.',
+'WtT':'Well-to-tank: emisi dari produksi dan distribusi bahan bakar sampai masuk tangki kapal.',
+'WtW':'Well-to-wake: emisi total, dari produksi bahan bakar sampai dibakar di kapal.',
+'LCA':'Life-cycle assessment: metode IMO menghitung emisi bahan bakar sepanjang siklus hidupnya.',
+'FuelEU':'FuelEU Maritime: aturan Uni Eropa yang membatasi intensitas emisi bahan bakar kapal yang singgah di pelabuhan UE, berlaku sejak 2025.',
+'pooling':'Mekanisme FuelEU: kapal yang emisinya di atas target membeli surplus dari kapal lain.',
+'OPX':'Indeks harga pooling FuelEU (€ per t CO₂e) yang diterbitkan OceanScore.',
+'EU ETS':'Sistem perdagangan emisi Uni Eropa; mencakup pelayaran sejak 2024.',
+'RFNBO':'Bahan bakar non-bio dari listrik terbarukan (mis. NH₃ green); di FuelEU dihitung 2× s.d. 2033.',
+'MFO LS':'Marine fuel oil low sulfur: bahan bakar kapal residu rendah sulfur produksi Pertamina.',
+'VLSFO':'Very low sulfur fuel oil: bahan bakar kapal konvensional acuan harga pasar.',
+'LNG':'Gas alam cair; bahan bakar kapal alternatif yang kini mendominasi pesanan kapal baru.',
+'NH₃ blue':'Amonia dari gas alam dengan CO₂-nya ditangkap dan disimpan (CCS).',
+'NH₃ green':'Amonia dari hidrogen hasil elektrolisis listrik terbarukan; emisinya sangat rendah.',
+'B30':'Dalam kajian ini: MFO LS dicampur 30% biodiesel (bukan B30 solar nasional).',
+'UCOME':'Biodiesel dari minyak jelantah (used cooking oil methyl ester).',
+'FAME':'Biodiesel (fatty acid methyl ester), di Indonesia umumnya dari sawit.',
+'HVO':'Hydrotreated vegetable oil: diesel terbarukan yang dapat langsung menggantikan bahan bakar fosil.',
+'SAF':'Sustainable aviation fuel: bahan bakar pesawat berbasis bio, pesaing kebutuhan jelantah.',
+'ILUC':'Indirect land-use change: tambahan emisi bagi biofuel yang bahan bakunya bisa memicu pembukaan lahan.',
+'HIP':'Harga Indeks Pasar biodiesel yang ditetapkan Kementerian ESDM tiap bulan.',
+'HGBT':'Harga gas bumi tertentu untuk industri, termasuk pupuk.',
+'CCS':'Carbon capture and storage: penangkapan dan penyimpanan CO₂.',
+'CfD':'Contract for difference: kontrak yang menutup selisih harga produk rendah karbon terhadap harga acuan.',
+'RPP':'Rancangan Peraturan Pemerintah.',
+'LoI':'Letter of intent: surat minat sebelum kontrak.',
+'FID':'Final investment decision: keputusan investasi final suatu proyek.',
+'PA':'Price agreement: perjanjian harga pasokan jangka panjang.',
+'PPN':'PT Pertamina Patra Niaga.',
+'agregator':'Peran PPN: membeli bahan bakar dari produsen lalu menjual dan menyalurkannya ke kapal, tanpa membangun pabrik.',
+'bunkering':'Pengisian bahan bakar ke kapal.',
+'STS':'Ship-to-ship: bunkering dari kapal ke kapal.',
+'TR 148':'Standar teknis bunkering amonia.',
+'NPV':'Net present value: nilai kini arus kas proyek; positif berarti layak.',
+'marjin impas':'Marjin minimum PPN per ton agar biaya tertutup.',
+'Scale Up':'Kuadran bisnis: pasar dan keunggulan sama-sama siap; skala bisa diperbesar.',
+'Low Cost Development':'Kuadran bisnis: keunggulan ada, pasar belum siap; kembangkan dengan biaya rendah.',
+'G1a':'Gerbang April 2027: hasil MEPC 86 dan sidang teknis IMO.',
+'G1R':'Gerbang Oktober 2027: hasil MEPC 87, penentu skenario optimis, moderat, atau pesimis.',
+'G2':'Gerbang Desember 2028: pilot NH₃ (LoI pembeli dan pasokan) dan izin jual bio-blend.',
+'G3':'Gerbang 2031 (paling cepat 2030): kontrak pembeli ≥150 ribu t/th sebelum aset bunker NH₃.',
+'G4':'Gerbang 2035: keputusan kemitraan atau pabrik produksi NH₃.',
+'MB1':'Milestone bio-blend Apr 2027: kategori ILUC dan nilai default IMO.',
+'MB2':'Milestone bio-blend Sep 2027: uji lab biodiesel jelantah dalam MFO LS.',
+'MB3':'Milestone bio-blend Okt 2027–Jun 2028: uji 1–2 kapal ±1.000 jam.',
+'MB4':'Milestone bio-blend Jun 2028: emisi campuran tersertifikasi.',
+'MB5':'Milestone bio-blend Sep 2028: izin jual dari regulator.',
+'MB6':'Milestone bio-blend Sep 2028: LoI jelantah bersertifikat dan LoI pembeli.',
+'skenario pesimis':'NZF tidak diadopsi; tidak ada harga karbon IMO. Posisi kajian saat ini.',
+'skenario optimis':'NZF diadopsi dengan harga karbon setara teks 2025 (US$100/380 per t).',
+'g/MJ':'Gram CO₂e per megajoule energi bahan bakar.',
+'CO₂e':'Setara karbon dioksida: gabungan gas rumah kaca dalam satuan CO₂.'};
+const GLK=Object.keys(GL).sort((a,b)=>b.length-a.length);
+const GLRE=new RegExp('(^|[^\\p{L}\\p{N}])('+GLK.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\p{L}\\p{N}])','gu');
+function gl(s){const seen=new Set();return esc(s).replace(GLRE,(m,a,k)=>{if(seen.has(k))return m;seen.add(k);return `${a}<abbr class="gl" tabindex="0" data-tt="${esc('<b>'+k+'</b><br>'+GL[k])}">${k}</abbr>`})}
+document.addEventListener('pointerover',e=>{const t=e.target.closest('[data-tt]');if(t)tip(e,t.dataset.tt)});
+document.addEventListener('pointerout',e=>{if(e.target.closest('[data-tt]'))untip()});
+document.addEventListener('focusin',e=>{const t=e.target.closest?.('[data-tt]');if(t)tip(e,t.dataset.tt)});
+document.addEventListener('focusout',e=>{if(e.target.closest?.('[data-tt]'))untip()});
 const refresh=()=>{try{lucide.createIcons()}catch(e){}};
 
 /* tema */
@@ -440,7 +542,8 @@ function daily(){const days=[];for(let k=29;k>=0;k--){const dt=new Date(today);d
 function render(){
   const h=D.headline;
   $('#finding').textContent=h.finding;
-  $('#hpoints').innerHTML=L(h.points||h.level_note).map(t=>`<li>${esc(t)}</li>`).join('');
+  $('#hpoints').innerHTML=L(h.points||h.level_note).map(t=>`<li>${gl(t)}</li>`).join('');
+  $('#gloss').innerHTML=Object.keys(GL).sort((a,b)=>a.localeCompare(b,'id',{sensitivity:'base'})).map(k=>`<div class="card"><dt>${esc(k)}</dt><dd>${esc(GL[k])}</dd></div>`).join('');
   $('#level').innerHTML=`<span class="pulse"></span><span>STATUS: ${esc(h.level)}</span>`;
   $('#asof').textContent=`Kurasi per ${fmt(h.as_of||D.meta.curated_updated)}`;
   const nxt=D.timeline.filter(t=>pd(t.date)>=today).sort((a,b)=>pd(a.date)-pd(b.date));
@@ -527,21 +630,44 @@ function ews(){
    groups.map(g=>`<button class="fbtn" data-g="${esc(g)}" aria-pressed="${g===ewsF}">${g==='all'?'Semua':esc(g)}</button>`).join('')+
    ['red','amber','green'].map(s=>`<button class="fbtn" data-g="${s}" aria-pressed="${s===ewsF}"><span class="dot d-${s}"></span>${ST[s]}</button>`).join('');
   const list=D.indicators.filter(i=>ewsF==='all'||i.group===ewsF||i.status===ewsF);
+  const red=D.indicators.filter(i=>i.status==='red');
+  $('#ewsH').textContent=red.length?`${red.length} indikator kritis: ${red.map(i=>i.name).join(', ')}; ${cnt('amber')} waspada, ${cnt('green')} aman`:`Tidak ada indikator kritis; ${cnt('amber')} waspada, ${cnt('green')} aman`;
+  const rk=id=>{const r=D.risks.find(x=>x.id===id);return r?`<span class="tag" tabindex="0" data-tt="${esc('<b>'+r.id+' · '+r.name+'</b><br>'+L(r.why).join(' '))}">Risiko ${esc(id)}</span>`:''};
+  const qk=id=>{const q=D.papers.find(x=>x.id===id);return q?`<span class="tag q" tabindex="0" data-tt="${esc('<b>'+q.id+'</b> '+q.q)}">Pertanyaan ${esc(id)}</span>`:''};
+  const lad=i=>{const L2=i.ladder||{};return `<ol class="ladder">${[['green','AMAN','aman'],['amber','WASPADA','waspada'],['red','KRITIS','kritis']].map(([c,l,k])=>`<li class="${c===i.status?'on':''}"><b><span class="dot d-${c}"></span>${l}</b><span>${gl(L2[k]||'—')}</span></li>`).join('')}</ol>`};
   $('#ewsGrid').innerHTML=list.map(i=>`<article class="card ews ${esc(i.status)}">
     <div class="top"><span class="badge">${icon(i.icon)}</span><div><div class="grp">${esc(i.id)} · ${esc(i.group).toUpperCase()}</div><h3>${esc(i.name)}</h3></div><span class="pill st-${esc(i.status)}"><span class="dot d-${esc(i.status)}"></span>${ST[i.status]}${i.calon?'*':''}</span></div>
-    <div class="read">${esc(i.reading)}</div>
-    <details><summary>${icon('chevron-right','ico chev')}Rincian (${L(i.detail).length})</summary>${bl(i.detail)}</details>
-    <div class="trig">${icon('crosshair')}<span><b>Ambang:</b> ${esc(i.trigger)}</span></div>
-    <div class="meta"><span>Per ${fmt(i.as_of)}${i.stale?' · <span class="stale">perlu data baru</span>':''}</span>${(i.risks||[]).map(r=>`<span class="tag">${esc(r)}</span>`).join('')}${(i.papers||[]).map(p=>`<span class="tag q">${esc(p)}</span>`).join('')}</div>
+    ${i.apa?`<p class="apa">${gl(i.apa)}</p>`:''}
+    <div class="read"><span>${esc(i.reading)}</span><small>bacaan ${fmt(i.as_of)}</small></div>
+    ${i.gauge?gauge(i.gauge):''}
+    ${i.kini?`<p class="why ${esc(i.status)}"><b>Kenapa ${ST[i.status]}${i.calon?' (calon)':''}</b>${gl(i.kini)}</p>`:''}
+    ${i.dampak?`<p class="imp"><b>Artinya bagi rencana</b>${gl(i.dampak)}</p>`:''}
+    <details><summary>${icon('chevron-right','ico chev')}Selengkapnya: batas status, dasar, langkah</summary><div class="more">
+     ${i.kenapa?`<h5>Kenapa dipantau</h5><p>${gl(i.kenapa)}</p>`:''}
+     <h5>Batas status (usulan) · ${esc(i.ukuran||'')}</h5>${lad(i)}
+     ${i.dasar?`<h5>Dasar batas</h5><p>${gl(i.dasar)}</p>`:''}
+     ${i.langkah?`<h5>Langkah dan pemantauan</h5><p>${gl(i.langkah)}</p>`:''}
+     <h5>Bacaan</h5><p>${fmt(i.as_of)}${i.sumber_bacaan?' · '+esc(i.sumber_bacaan):''}. ${i.calon?'Status masih calon; menjadi resmi bila bacaan berikutnya sama.':'Status resmi (dua bacaan berturut-turut sama).'}</p>
+    </div></details>
+    <div class="meta"><span>Per ${fmt(i.as_of)}${i.stale?' · <span class="stale">perlu data baru</span>':''}</span>${(i.risks||[]).map(rk).join('')}${(i.papers||[]).map(qk).join('')}</div>
     <div class="meta">${(i.src||[]).map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${icon('external-link','ico')} ${esc(s.t)}</a>`).join('')}</div></article>`).join('');
   refresh();
 }
+function gauge(g){const span=g.max-g.min,pc=v=>Math.max(0,Math.min(100,(v-g.min)/span*100)),[a,b]=g.batas,d=g.des||0;
+  const segs=g.arah==='naik'?[['red',g.min,a],['amber',a,b],['green',b,g.max]]:[['green',g.min,a],['amber',a,b],['red',b,g.max]];
+  const v=Array.isArray(g.nilai)?g.nilai:[g.nilai,g.nilai],rng=v[0]!==v[1],lab=rng?`${nf(v[0],d)}–${nf(v[1],d)}`:nf(v[0],d);
+  const mk=rng?`<span class="gband" style="left:${pc(v[0])}%;width:${pc(v[1])-pc(v[0])}%"></span>`:`<span class="gmark" style="left:${pc(v[0])}%"></span>`;
+  const mid=(pc(v[0])+pc(v[1]))/2,cl=Math.min(92,Math.max(8,mid));
+  return `<div class="gauge" role="img" aria-label="Nilai kini ${lab} ${esc(g.satuan)}; batas ${nf(a,d)} dan ${nf(b,d)}">
+   <div class="gtrack">${segs.map(([c,x0,x1])=>`<span class="sg ${c}" style="flex:${x1-x0}"></span>`).join('')}${mk}<span class="gval" style="left:${cl}%">kini ${lab}</span></div>
+   <div class="gax"><span style="left:${pc(a)}%">${nf(a,d)}</span><span style="left:${pc(b)}%">${nf(b,d)}</span></div>
+   <div class="gcap">${esc(g.satuan)} · ${g.arah==='naik'?'makin tinggi makin baik':'makin rendah makin baik'}</div></div>`}
 $('#ewsFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ewsF=b.dataset.g;ews()});
 
 /* angka kunci */
 function keypts(){const K=D.kajian;if(!K){$('#angka').hidden=true;return}
   const heads=['NPV','Reduksi','Profit','NH₃ green'];
-  $('#keypts').innerHTML=L(K.points).map((t,i)=>`<div class="card kp"><b>${esc(heads[i]||'Temuan')}</b>${esc(t)}</div>`).join('')}
+  $('#keypts').innerHTML=L(K.points).map((t,i)=>`<div class="card kp"><b>${esc(heads[i]||'Temuan')}</b>${gl(t)}</div>`).join('')}
 const ticks=(a,b,n=5)=>{const span=b-a,st0=Math.pow(10,Math.floor(Math.log10(span/n))),st=[1,2,2.5,5,10].map(m=>m*st0).find(s=>span/s<=n)||st0*10;const out=[];for(let v=Math.ceil(a/st)*st;v<=b+1e-9;v+=st)out.push(+v.toFixed(6));return out};
 function rbar(x0,x1,y,h,r=4){/* bar horizontal, ujung data membulat */const l=Math.min(x0,x1),w=Math.abs(x1-x0);if(w<1)return '';r=Math.min(r,w,h/2);
   return x1>=x0?`M${x0} ${y}H${x1-r}Q${x1} ${y} ${x1} ${y+r}V${y+h-r}Q${x1} ${y+h} ${x1-r} ${y+h}H${x0}Z`:`M${x0} ${y}H${x1+r}Q${x1} ${y} ${x1} ${y+r}V${y+h-r}Q${x1} ${y+h} ${x1+r} ${y+h}H${x0}Z`}
@@ -626,7 +752,7 @@ function matrix(){let h='';
   $('#rlist').innerHTML=sorted.map(r=>{const s=r.l*r.i,{p,c}=pressure(r.id);
     const arrow=p>0?`<span style="color:var(--r)">${icon('trending-up')} +${p}</span>`:p<0?`<span style="color:var(--g)">${icon('trending-down')} ${p}</span>`:`<span class="mute">${icon('minus')} 0</span>`;
     return `<div class="card ritem${selRisk===r.id?' on':''}" data-r="${esc(r.id)}" tabindex="0" role="button" aria-pressed="${selRisk===r.id}"><span class="sc" style="background:${heatR(s)}">${s}</span>
-     <div><b>${esc(r.id)} · ${esc(r.name)}</b><div class="small mute">${L(r.why).map(esc).join(' ')}</div></div>
+     <div><b>${esc(r.id)} · ${esc(r.name)}</b><div class="small mute">${gl(L(r.why).join(' '))}</div></div>
      <div class="press">${arrow}<div class="small mute">${c} berita/30 hr</div></div></div>`}).join('');refresh()}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-r]');if(!t||!D)return;selRisk=selRisk===t.dataset.r?null:t.dataset.r;matrix();strategies()});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList?.contains('ritem'))e.target.click()});
@@ -635,9 +761,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList?.
 function papers(){
   $('#pgrid').innerHTML=D.papers.map(p=>{const c=N.items.filter(i=>daysAgo(i.date)<=30&&(i.papers||[]).includes(p.id)).length;
     return `<article class="card pq"><div class="h"><h3><small>${esc(p.id)}</small>${esc(p.q)}</h3><span class="pill s-${esc(p.status)}">${PS[p.status]||esc(p.status)}</span></div>
-    <div class="cols"><div><h4>Kondisi terkini</h4>${bl(p.now)}</div><div><h4>Implikasi</h4>${bl(p.impact,'acc')}</div></div>
+    <div class="cols"><div><h4>Kondisi terkini</h4>${glb(p.now)}</div><div><h4>Implikasi</h4>${glb(p.impact,'acc')}</div></div>
     <div class="ev">${(p.ev||[]).map(e=>{const ind=D.indicators.find(i=>i.id===e);return ind?`<span class="pill st-${esc(ind.status)}"><span class="dot d-${esc(ind.status)}"></span>${esc(e)} ${esc(ind.name)}</span>`:''}).join('')}<span class="pill s-pending">${icon('newspaper')} ${c} berita baru</span></div></article>`}).join('');
-  $('#claims tbody').innerHTML=D.paper_claims.map(c=>`<tr><td class="b" data-l="Klaim">${esc(c.claim)}</td><td data-l="Sebelumnya">${esc(c.baseline)}</td><td class="now" data-l="Kini">${esc(c.now||'—')}</td><td data-l="Status"><span class="pill s-${esc(c.status)}">${PS[c.status]||esc(c.status)}</span></td><td data-l="Catatan" class="mute">${esc(c.note)}</td></tr>`).join('');
+  $('#claims tbody').innerHTML=D.paper_claims.map(c=>`<tr><td class="b" data-l="Klaim">${esc(c.claim)}</td><td data-l="Sebelumnya">${esc(c.baseline)}</td><td class="now" data-l="Kini">${gl(c.now||'—')}<div class="small mute" style="font-weight:400;margin-top:4px">Sumber: ${esc(c.note)}</div></td><td data-l="Status"><span class="pill s-${esc(c.status)}">${PS[c.status]||esc(c.status)}</span></td><td data-l="Artinya">${gl(c.arti||'—')}</td></tr>`).join('');
 }
 
 /* strategi */
@@ -646,7 +772,7 @@ function strategies(){
   $('#sgrid').innerHTML=hs.map(([k,lab,ic])=>{const ss=D.strategies.filter(s=>s.h===k);return `<div class="scol"><div class="hz">${icon(ic)}<b>${esc(lab)}</b><span>${ss.length} strategi</span></div>${ss.map(s=>{const hit=!selRisk||s.risks.includes(selRisk);
     return `<article class="card strat" style="${hit?'':'opacity:.32'}"><div class="h"><span class="ic">${icon(s.icon)}</span><b>${esc(s.name)}</b></div>
     <div><span class="pill t-${esc(s.type)}">${esc(s.type)}</span> ${s.risks.map(r=>`<span class="tag">${esc(r)}</span>`).join(' ')}</div>
-    <p>${esc(s.do)}</p><div class="tr">${icon('crosshair')}<span>Pemicu: ${esc(s.trigger)}</span></div></article>`}).join('')}</div>`}).join('');refresh()}
+    <p>${gl(s.do)}</p><div class="tr">${icon('crosshair')}<span>Pemicu: ${esc(s.trigger)}</span></div></article>`}).join('')}</div>`}).join('');refresh()}
 
 /* berita */
 function newsUI(){$('#fRisk').innerHTML='<option value="">Semua risiko</option>'+D.risks.map(r=>`<option value="${esc(r.id)}">${esc(r.id)} · ${esc(r.name)}</option>`).join('');drawNews()}
