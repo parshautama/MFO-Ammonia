@@ -2,23 +2,24 @@
   "meta": {
     "title": "Radar NZF & Amonia Marine Fuel",
     "subtitle": "Pemantauan kajian lanjutan Team Ammonite (DBTC-IKMS 2026)",
-    "curated_updated": "2026-12-11",
+    "curated_updated": "2026-12-23",
     "schema": 2,
     "notes": [
-      "Status EWS, skor risiko, dan strategi adalah penilaian penyusun berdasarkan sumber yang dicantumkan.",
-      "Angka kajian mengikuti Kanon Ammonite per 11 Des 2026 (deck Kajian Lanjutan Pasca-G1 v9); hitungan baru bersifat indikatif.",
+      "Status indikator memakai ambang AMAN / WASPADA / KRITIS (usulan, menunggu persetujuan tim). Status resmi berubah setelah dua bacaan mingguan berturut-turut sama; tanda * = calon.",
+      "Angka kajian mengikuti Kanon Ammonite per 23 Des 2026 (deck Kajian Lanjutan Pasca-G1 PDCA); hitungan baru bersifat indikatif.",
+      "Klaim kajian sebelumnya dan deviasinya berasal dari register klaim; klaim berbasis data internal tidak ditampilkan.",
       "Penomoran risiko web (R1–R8) berbeda dengan Tabel 10 kajian sebelumnya (R1–R5); padanannya tertulis di nama risiko."
     ]
   },
   "headline": {
     "level": "SIAGA",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-23",
     "finding": "NZF kembali ditunda; jadwal dan harga karbon dibuka ulang hingga MEPC 87 (Okt 2027).",
     "points": [
       "Target adopsi NZF di MEPC 87 (11–15 Okt 2027); kepatuhan paling cepat 2030.",
       "Blue NH₃ dengan nilai default IMO (45,5 g/MJ) tidak lolos ambang ZNZ 19/14 g/MJ; NH₃ green (±12 g/MJ) lolos.",
       "Celah 2027–2030 diisi biofuel jelantah (B30, HVO); reduksi portofolio PPN 2040 hingga 1.790 t CO₂e/hari.",
-      "NPV NH₃ aset ringan pasca-G1: +29,3 / +6,0 / −11,4 juta USD (optimis / moderat / pesimis)."
+      "Monitoring 17 indikator publik (ambang usulan): 1 KRITIS (harga kredit FuelEU €76), 12 WASPADA, 4 AMAN; status masih calon sampai bacaan kedua."
     ]
   },
   "timeline": [
@@ -102,24 +103,29 @@
   ],
   "indicators": [
     {
-      "id": "E1",
+      "id": "I-01",
       "icon": "landmark",
-      "group": "Regulasi",
-      "name": "Status adopsi NZF",
-      "status": "red",
-      "reading": "Ditunda ke MEPC 87 (11–15 Okt 2027)",
+      "group": "Regulasi IMO",
+      "name": "Status adopsi dan jadwal NZF",
+      "status": "amber",
+      "calon": true,
+      "reading": "Belum diadopsi; target Okt 2027; draf teks Jan 2027",
       "detail": [
-        "MEPC 85 tidak mengadopsi amandemen MARPOL Annex VI.",
-        "Negosiasi berlanjut di ISWG-GHG 24 (31 Mar–6 Apr 2027) dan MEPC 86 (8 Apr 2027)."
+        "Ukuran: Tahap teks NZF.",
+        "AMAN: Diadopsi di MEPC 87 (Okt 2027).",
+        "WASPADA: Teks beredar; adopsi belum pasti atau ditunda ≤12 bulan.",
+        "KRITIS: Ditunda >12 bulan, atau dibatalkan tanpa harga karbon.",
+        "Dasar ambang: Skenario = hasil G1R; mundur 1 th: NPV −4 s.d. −8 juta.",
+        "Bacaan: 2026-12-22 (ABS Brief MEPC 85). Status masih calon; resmi setelah bacaan kedua yang sama."
       ],
-      "trigger": "Kuning bila MEPC 86 menyetujui teks untuk disirkulasikan; hijau bila diadopsi di MEPC 87.",
+      "trigger": "usulan · KRITIS bila: Ditunda >12 bulan, atau dibatalkan tanpa harga karbon",
       "risks": [
         "R1"
       ],
       "papers": [
         "Q1"
       ],
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-22",
       "src": [
         {
           "t": "ABS — Brief MEPC 85",
@@ -128,29 +134,37 @@
         {
           "t": "Lloyd's Register — MEPC 85",
           "u": "https://www.lr.org/en/knowledge/regulatory-updates/imo-meetings-and-future-legislation/mepc-85-summary-report/"
+        },
+        {
+          "t": "DNV — Outline kerangka GHG",
+          "u": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/"
         }
       ]
     },
     {
-      "id": "E2",
-      "icon": "calendar-clock",
-      "group": "Regulasi",
-      "name": "Jadwal kepatuhan",
+      "id": "I-02",
+      "icon": "landmark",
+      "group": "Regulasi IMO",
+      "name": "Harga karbon di teks NZF",
       "status": "amber",
-      "reading": "Usulan: berlaku 2029, kepatuhan 1 Jan 2030",
+      "calon": true,
+      "reading": "Price cap lewat rumus; besaran belum ada",
       "detail": [
-        "Tanggal implementasi belum ditetapkan (ABS Brief MEPC 85).",
-        "Angka 2029/2030 berasal dari outline Ketua kelompok kerja; diputuskan bersama teks hukum di MEPC 87."
+        "Ukuran: Tier / price cap (US$/t CO₂e).",
+        "AMAN: Setara teks 2025 (US$100/380).",
+        "WASPADA: Dibatasi rumus, efektif ≤US$100/t.",
+        "KRITIS: Tanpa harga karbon.",
+        "Dasar ambang: Tiga tingkat harga Kanon keputusan 9.",
+        "Bacaan: 2026-12-22 (ABS Brief MEPC 85). Status masih calon; resmi setelah bacaan kedua yang sama."
       ],
-      "trigger": "Merah bila target adopsi 2027 bergeser lagi; hijau bila tanggal dikunci dalam teks yang diadopsi.",
+      "trigger": "usulan · KRITIS bila: Tanpa harga karbon",
       "risks": [
         "R1"
       ],
       "papers": [
-        "Q1",
-        "Q2"
+        "Q1"
       ],
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-22",
       "src": [
         {
           "t": "DNV — Outline kerangka GHG",
@@ -159,54 +173,30 @@
       ]
     },
     {
-      "id": "E3",
-      "icon": "trending-up",
-      "group": "Regulasi",
-      "name": "Bentuk trajektori GFI",
+      "id": "I-03",
+      "icon": "landmark",
+      "group": "Regulasi IMO",
+      "name": "Status blue/green NH₃ di LCA dan ZNZ",
       "status": "amber",
-      "reading": "Lunak di awal, makin curam; target 2040",
+      "calon": true,
+      "reading": "Default 45,5; WtT aktual diputus Okt 2027",
       "detail": [
-        "Pendekatan hibrida: satu kurva, lalu terpisah menjadi dua tier.",
-        "Tinjauan trajektori paling lambat 2035.",
-        "Tekanan permintaan bahan bakar ZNZ bergeser ke belakang."
+        "Ukuran: WtT blue diakui (g/MJ).",
+        "AMAN: WtT aktual diakui; blue Pupuk ≤45,5 g/MJ.",
+        "WASPADA: Default 45,5 tetap; WtT aktual dibahas.",
+        "KRITIS: Blue diakui >80,6 g/MJ (reduksi ≤0) atau ZNZ <14 sebelum 2035.",
+        "Dasar ambang: 80,6 = 93,3 ÷ 1,157 (hitungan baru, dicek).",
+        "Bacaan: 2026-12-22 (ABS Brief MEPC 85; Rystad). Status masih calon; resmi setelah bacaan kedua yang sama."
       ],
-      "trigger": "Pantau angka tier dan tahun pemisahan kurva saat teks hukum disusun (Apr 2027).",
-      "risks": [
-        "R1",
-        "R6"
-      ],
-      "papers": [
-        "Q2",
-        "Q3"
-      ],
-      "as_of": "2026-12-04",
-      "src": [
-        {
-          "t": "DNV — Outline kerangka GHG",
-          "u": "https://www.dnv.com/news/2026/imo-mepc-85-outline-for-an-adjusted-ghg-framework/"
-        }
-      ]
-    },
-    {
-      "id": "E4",
-      "icon": "badge-check",
-      "group": "Regulasi",
-      "name": "Status amonia di LCA dan ZNZ",
-      "status": "red",
-      "reading": "Blue NH₃ default (45,5–120,9 g/MJ) tidak lolos ZNZ",
-      "detail": [
-        "MEPC 85 menerima empat jalur amonia fosil (dengan/tanpa CCS): WtT 45,5–120,9 g CO₂e/MJ.",
-        "Ambang ZNZ teks 2025: ≤19 g/MJ s.d. 2034, ≤14 g/MJ mulai 2035 (well-to-wake).",
-        "Nilai WtT aktual jalur fosil dibahas MEPC 86; pedoman sertifikasi interim MEPC.1/Circ.930."
-      ],
-      "trigger": "Kuning bila MEPC 86 mengesahkan nilai WtT aktual tersertifikasi; hijau bila jalur green/blue bersertifikat diakui ≤19 g/MJ.",
+      "trigger": "usulan · KRITIS bila: Blue diakui >80,6 g/MJ (reduksi ≤0) atau ZNZ <14 sebelum 2035",
       "risks": [
         "R2"
       ],
       "papers": [
+        "Q2",
         "Q4"
       ],
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-22",
       "src": [
         {
           "t": "ABS — Brief MEPC 85",
@@ -219,142 +209,53 @@
       ]
     },
     {
-      "id": "E5",
-      "icon": "ship",
-      "group": "Pasar",
-      "name": "Momentum order kapal amonia",
+      "id": "I-04",
+      "icon": "landmark",
+      "group": "Regulasi IMO",
+      "name": "ILUC dan nilai default biofuel",
+      "status": "amber",
+      "calon": true,
+      "reading": "Diesel jelantah 11,9/14,0; ILUC dibahas MEPC 86",
+      "detail": [
+        "Ukuran: Kategori ILUC; default UCOME (g/MJ).",
+        "AMAN: Jelantah low-ILUC; UCOME ≤15,9 g/MJ.",
+        "WASPADA: Kerangka ILUC belum final.",
+        "KRITIS: Jelantah kena ILUC atau UCOME >24,3 g/MJ.",
+        "Dasar ambang: 24,3 = batas agar B30 ≤73,7 g/MJ (hitungan baru, dicek).",
+        "Bacaan: 2026-12-22 (ABS Brief MEPC 85; ICCT). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: Jelantah kena ILUC atau UCOME >24,3 g/MJ",
+      "risks": [
+        "R1"
+      ],
+      "papers": [],
+      "as_of": "2026-12-22",
+      "src": []
+    },
+    {
+      "id": "I-05",
+      "icon": "coins",
+      "group": "Harga",
+      "name": "Harga kredit FuelEU",
       "status": "red",
-      "reading": "4 pesanan kapal amonia vs 73 LNG (Semester I 2026)",
+      "calon": true,
+      "reading": "€76,15 (11 Des 2026)",
       "detail": [
-        "Total pesanan kapal berbahan bakar alternatif turun ke 137.",
-        "LNG dominan; metanol hanya 2 kapal."
+        "Ukuran: €/t CO₂e (OPX).",
+        "AMAN: ≥€190.",
+        "WASPADA: €107–190.",
+        "KRITIS: <€107.",
+        "Dasar ambang: €190 B30 jelantah (Kanon); €107 B30 sawit, margin US$25/t (hitungan baru, dicek).",
+        "Bacaan: 2026-12-22 (OceanScore OPX). Status masih calon; resmi setelah bacaan kedua yang sama."
       ],
-      "trigger": "Kuning bila pesanan amonia tahunan >15 kapal; hijau bila >30.",
-      "risks": [
-        "R6"
-      ],
-      "papers": [
-        "Q3"
-      ],
-      "as_of": "2026-07-02",
-      "src": [
-        {
-          "t": "Argus — Order kapal BBM alternatif S1 2026",
-          "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2847293-alternative-fuel-vessel-orders-fall-in-1h-2026-dnv"
-        }
-      ]
-    },
-    {
-      "id": "E6",
-      "icon": "fuel",
-      "group": "Infrastruktur",
-      "name": "Kesiapan bunkering amonia global",
-      "status": "green",
-      "reading": "3 operasi bunkering komersial pertama pada 2026",
-      "detail": [
-        "Ulsan: port-to-ship (Apr 2026).",
-        "Jepang: STS konsorsium NYK (Sep 2026).",
-        "Zhoushan: STS 1.000 t amonia hijau (13 Okt 2026)."
-      ],
-      "trigger": "Pantau hub terdekat (Singapura, kapal bunker pertama 2027) dan rencana hub amonia Pupuk Indonesia di Batam.",
-      "risks": [
-        "R4"
-      ],
-      "papers": [
-        "Q2"
-      ],
-      "as_of": "2026-10-14",
-      "src": [
-        {
-          "t": "Ship & Bunker — Zhoushan",
-          "u": "https://shipandbunker.com/news/apac/965358-cmbtechs-ammonia-fuelled-bulker-bunkers-green-ammonia-in-china"
-        },
-        {
-          "t": "Maritime Executive — Ulsan",
-          "u": "https://maritime-executive.com/article/first-commercial-bunkering-of-ammonia-completed-on-exmar-ship-in-ulsan"
-        }
-      ]
-    },
-    {
-      "id": "E7",
-      "icon": "circle-dollar-sign",
-      "group": "Pasar",
-      "name": "Harga amonia rendah-karbon",
-      "status": "amber",
-      "reading": "JKAP US$365–450/t CFR (2025); belum ada premi rendah karbon",
-      "detail": [
-        "JKAP mengikuti harga amonia konvensional (S&P Global, Jul–Okt 2025).",
-        "Price agreement kajian (US$550–700/t) di atas pasar spot rendah karbon Asia.",
-        "Premi blue domestik (IESR 2026) ±US$195/t NH₃, di atas premi kajian US$141/t.",
-        "Data publik 2026 belum tersedia."
-      ],
-      "trigger": "Hijau bila tawaran rendah karbon Asia stabil <US$600/t; merah bila >US$900/t.",
-      "risks": [
-        "R3"
-      ],
-      "papers": [
-        "Q1",
-        "Q4"
-      ],
-      "as_of": "2025-10-16",
-      "stale": true,
-      "src": [
-        {
-          "t": "S&P Global — Blue ammonia prices Sep 2025",
-          "u": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/101625-blue-ammonia-prices-extend-gains-in-sep-market-digests-india-green-auction"
-        },
-        {
-          "t": "S&P Global — Blue ammonia prices Jul 2025",
-          "u": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/082125-global-blue-ammonia-prices-rise-in-july-tracking-tighter-conventional-markets"
-        }
-      ]
-    },
-    {
-      "id": "E8",
-      "icon": "shield-check",
-      "group": "Keselamatan",
-      "name": "Kerangka keselamatan amonia",
-      "status": "green",
-      "reading": "Pedoman interim MSC disetujui (Mei 2026)",
-      "detail": [
-        "Pedoman interim kapal berbahan bakar amonia.",
-        "Pedoman pelatihan awak."
-      ],
-      "trigger": "Merah bila terjadi insiden kebocoran amonia besar pada bunkering atau kapal.",
-      "risks": [
-        "R5"
-      ],
-      "papers": [
-        "Q2"
-      ],
-      "as_of": "2026-09-18",
-      "src": [
-        {
-          "t": "Safety4Sea — STS pertama & pedoman MSC",
-          "u": "https://safety4sea.com/world-first-ship-to-ship-ammonia-bunkering-marks-step-toward-fuel-supply-at-sea/"
-        }
-      ]
-    },
-    {
-      "id": "E9",
-      "icon": "euro",
-      "group": "Regional",
-      "name": "Tekanan karbon regional (UE)",
-      "status": "amber",
-      "reading": "EU ETS 100% mulai 2026; denda FuelEU ±€640/t CO₂e",
-      "detail": [
-        "Surplus FuelEU diperdagangkan €180–210/t CO₂e.",
-        "Relevan untuk pelayaran internasional (PIS non-captive); kecil untuk armada domestik eks-PIS.",
-        "NH₃ green dihitung 2× (pengali RFNBO) s.d. 2033."
-      ],
-      "trigger": "Pantau reformasi EU ETS/MRV/FuelEU 2026 dan sikap UE bila NZF diadopsi.",
+      "trigger": "usulan · KRITIS bila: <€107",
       "risks": [
         "R7"
       ],
       "papers": [
-        "Q1"
+        "Q4"
       ],
-      "as_of": "2026-09-29",
+      "as_of": "2026-12-22",
       "src": [
         {
           "t": "S&P Global — FuelEU & IMO",
@@ -367,27 +268,148 @@
       ]
     },
     {
-      "id": "E10",
-      "icon": "leaf",
-      "group": "Domestik",
-      "name": "Bahan bakar transisi domestik (biofuel)",
+      "id": "I-06",
+      "icon": "coins",
+      "group": "Harga",
+      "name": "Harga NH₃ rendah karbon dan green Asia",
       "status": "amber",
-      "reading": "MFO LS belum punya produk bio-blend; jelantah menjadi basis",
+      "calon": true,
+      "reading": "Green impor 700–930 (perkiraan rute); blue rendah karbon belum ada harga terbuka",
       "detail": [
-        "Bio-MFO LS B24/B30: ISO 8217:2024 kelas bio-residu; hingga B30 tanpa uji NOx tambahan; belum pernah diuji di Indonesia.",
-        "Ekspor UCO turun 78% (317 → 69 ribu t, 2024 → 2025) setelah Permendag 2/2025; bersaing dengan mandat SAF dan HDRD.",
-        "Risiko ILUC: ICCT mengusulkan bahan baku high-ILUC (mis. sawit) setara fosil terburuk.",
-        "HIP biodiesel Des 2026 Rp14.043/L; marjin impas bio-blend moderat setara ±Rp17.310/L."
+        "Ukuran: US$/t NH₃.",
+        "AMAN: Blue ≤550; green ≤620.",
+        "WASPADA: Blue 550–700; green 620–1.105.",
+        "KRITIS: Blue >700; green >1.105.",
+        "Dasar ambang: PA kajian 550–700; harga beli green maksimum 620 / 1.105 (Kanon).",
+        "Bacaan: 2026-12-22 (Kanon; Argus; H2Global). Status masih calon; resmi setelah bacaan kedua yang sama."
       ],
-      "trigger": "Hijau bila uji bio-MFO LS lolos dan kontrak jelantah ≥123 ribu t/th sebelum G2 (Des 2028); merah bila sawit ditetapkan high-ILUC tanpa jalur jelantah memadai.",
+      "trigger": "usulan · KRITIS bila: Blue >700; green >1.105",
       "risks": [
-        "R8",
-        "R6"
+        "R3"
+      ],
+      "papers": [
+        "Q4"
+      ],
+      "as_of": "2026-12-22",
+      "src": [
+        {
+          "t": "S&P Global — Blue ammonia prices Sep 2025",
+          "u": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/101625-blue-ammonia-prices-extend-gains-in-sep-market-digests-india-green-auction"
+        },
+        {
+          "t": "S&P Global — Blue ammonia prices Jul 2025",
+          "u": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/082125-global-blue-ammonia-prices-rise-in-july-tracking-tighter-conventional-markets"
+        },
+        {
+          "t": "BMWK — H2Global (Jul 2024)",
+          "u": "https://bmwk.de/Redaktion/EN/Pressemitteilungen/2024/07/20240711-h2global.html"
+        },
+        {
+          "t": "Argus — AM Green dan lelang SECI (Sep 2026)",
+          "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2884702-india-s-am-green-wins-h2global-asia-ammonia-contract"
+        },
+        {
+          "t": "Indonesia Business Post — Garuda GH2",
+          "u": "https://indonesiabusinesspost.com/5907/energy-and-resources/acwa-power-to-launch-indonesia-s-green-ammonia-project-this-year"
+        }
+      ]
+    },
+    {
+      "id": "I-07",
+      "icon": "coins",
+      "group": "Harga",
+      "name": "Rasio harga NH₃/VLSFO per energi",
+      "status": "amber",
+      "calon": true,
+      "reading": "2,2–2,5× (Okt 2026)",
+      "detail": [
+        "Ukuran: Kali (×).",
+        "AMAN: ≤1,5×.",
+        "WASPADA: 1,5–2,5×.",
+        "KRITIS: ≥2,5×.",
+        "Dasar ambang: Rubrik paper: 2,5× = skor 0; ≤1,5× syarat Scale Up.",
+        "Bacaan: 2026-12-22 (Paper [31]). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: ≥2,5×",
+      "risks": [
+        "R3"
+      ],
+      "papers": [],
+      "as_of": "2026-12-22",
+      "src": []
+    },
+    {
+      "id": "I-09",
+      "icon": "coins",
+      "group": "Harga",
+      "name": "HIP biodiesel",
+      "status": "green",
+      "calon": true,
+      "reading": "Rp14.043/L (Des 2026)",
+      "detail": [
+        "Ukuran: Rp/L.",
+        "AMAN: ≤Rp14.043.",
+        "WASPADA: Rp14.043–17.310.",
+        "KRITIS: >Rp17.310.",
+        "Dasar ambang: 17.310 = margin impas B30 moderat; pemicu G2 jelantah saja.",
+        "Bacaan: 2026-12-22 (PEI Weekly ed. 48). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: >Rp17.310",
+      "risks": [
+        "R8"
+      ],
+      "papers": [],
+      "as_of": "2026-12-22",
+      "src": []
+    },
+    {
+      "id": "I-10",
+      "icon": "package",
+      "group": "Pasokan",
+      "name": "Pasokan NH₃ rendah karbon domestik",
+      "status": "amber",
+      "calon": true,
+      "reading": "PPN belum LoI; hub Batam rencana; Kaltim Parna sewa kapal gas",
+      "detail": [
+        "Ukuran: LoI/kontrak; FID proyek.",
+        "AMAN: LoI Pupuk berdata intensitas dan ≥1 proyek FID.",
+        "WASPADA: Belum ada LoI; proyek masih studi.",
+        "KRITIS: Volume dikontrak pihak lain tanpa porsi PPN, atau hub Batam tanpa peran PPN.",
+        "Dasar ambang: Syarat G2 NH₃ (Kanon); risiko Lampiran J4.",
+        "Bacaan: 2026-12-22 (IBP; Splash247). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: Volume dikontrak pihak lain tanpa porsi PPN, atau hub Batam tanpa peran PPN",
+      "risks": [
+        "R3"
+      ],
+      "papers": [],
+      "as_of": "2026-12-22",
+      "src": []
+    },
+    {
+      "id": "I-11",
+      "icon": "package",
+      "group": "Pasokan",
+      "name": "Pasokan jelantah dan HVO",
+      "status": "amber",
+      "calon": true,
+      "reading": "Belum ada LoI; FID fase 2 belum terkonfirmasi",
+      "detail": [
+        "Ukuran: LoI jelantah; FID Cilacap fase 2.",
+        "AMAN: LoI jelantah volume 2029 dan FID fase 2.",
+        "WASPADA: Salah satu belum ada.",
+        "KRITIS: Sep 2028 tanpa LoI, atau jelantah penuh untuk SAF.",
+        "Dasar ambang: MB6; R8.",
+        "Bacaan: 2026-12-22 (Kanon; S&P Global). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: Sep 2028 tanpa LoI, atau jelantah penuh untuk SAF",
+      "risks": [
+        "R3"
       ],
       "papers": [
         "Q3"
       ],
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-22",
       "src": [
         {
           "t": "IMO Future Fuels — Indonesia Marine Biofuel Pathway",
@@ -404,40 +426,217 @@
       ]
     },
     {
-      "id": "E11",
-      "icon": "leaf",
-      "group": "Pasar",
-      "name": "Harga dan pasokan NH₃ green",
+      "id": "I-12",
+      "icon": "ship",
+      "group": "Kapal dan bunkering",
+      "name": "Pesanan kapal berbahan bakar NH₃",
       "status": "amber",
-      "reading": "Impor US$700–930/t sampai Indonesia; pasar NZF saja butuh ≤US$620/t (2040)",
+      "calon": true,
+      "reading": "Baseline 2,9%; armada 8 + 42 (Nov 2026)",
       "detail": [
-        "H2Global: Fertiglobe (Mesir) €1.000/t terkirim ke UE, harga bersih €811/t.",
-        "Lelang SECI India: US$519–675/t (Sep 2026); NEOM 1,2 juta t/th mulai ekspor 2027.",
-        "Domestik: Garuda Green Hydrogen (ACWA–PLN–Pupuk) 150 ribu t/th, target operasi 2026 (belum terkonfirmasi).",
-        "Rute UE (FuelEU) membuat green impor berprofit ±US$365/t NH₃."
+        "Ukuran: Porsi pesanan baru (%).",
+        "AMAN: ≥9%.",
+        "WASPADA: 2,9–9%.",
+        "KRITIS: <2,9%.",
+        "Dasar ambang: 9% = pemicu G3 2030 (Kanon); 2,9% = baseline paper.",
+        "Bacaan: 2026-12-22 (DNV AFI via ENGINE). Status masih calon; resmi setelah bacaan kedua yang sama."
       ],
-      "trigger": "Hijau bila tawaran green terkirim Asia ≤US$620/t atau ada kontrak kapal rute UE; merah bila >US$1.100/t.",
+      "trigger": "usulan · KRITIS bila: <2,9%",
+      "risks": [
+        "R6"
+      ],
+      "papers": [
+        "Q3"
+      ],
+      "as_of": "2026-12-22",
+      "src": [
+        {
+          "t": "Argus — Order kapal BBM alternatif S1 2026",
+          "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2847293-alternative-fuel-vessel-orders-fall-in-1h-2026-dnv"
+        }
+      ]
+    },
+    {
+      "id": "I-13",
+      "icon": "ship",
+      "group": "Kapal dan bunkering",
+      "name": "Operasi bunkering NH₃ dan standar",
+      "status": "amber",
+      "calon": true,
+      "reading": "5 operasi tercatat 2026; TR 148 terbit",
+      "detail": [
+        "Ukuran: Operasi; status hub Selat Malaka.",
+        "AMAN: Bunkering komersial rutin di hub Selat Malaka.",
+        "WASPADA: Uji atau sporadis di hub Asia.",
+        "KRITIS: Hub utama menghentikan bunkering NH₃.",
+        "Dasar ambang: Kesiapan pasar (R5); hub tetangga juga pesaing (J4).",
+        "Bacaan: 2026-12-22 (ENGINE; MPA). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: Hub utama menghentikan bunkering NH₃",
+      "risks": [
+        "R4"
+      ],
+      "papers": [
+        "Q2"
+      ],
+      "as_of": "2026-12-22",
+      "src": [
+        {
+          "t": "Ship & Bunker — Zhoushan",
+          "u": "https://shipandbunker.com/news/apac/965358-cmbtechs-ammonia-fuelled-bulker-bunkers-green-ammonia-in-china"
+        },
+        {
+          "t": "Maritime Executive — Ulsan",
+          "u": "https://maritime-executive.com/article/first-commercial-bunkering-of-ammonia-completed-on-exmar-ship-in-ulsan"
+        }
+      ]
+    },
+    {
+      "id": "I-14",
+      "icon": "ship",
+      "group": "Kapal dan bunkering",
+      "name": "Keselamatan NH₃",
+      "status": "green",
+      "calon": true,
+      "reading": "Tidak ada insiden besar dilaporkan",
+      "detail": [
+        "Ukuran: Insiden kebocoran.",
+        "AMAN: Tidak ada insiden besar.",
+        "WASPADA: Insiden/near-miss tanpa korban.",
+        "KRITIS: Kebocoran besar dengan korban.",
+        "Dasar ambang: E8; R3.",
+        "Bacaan: 2026-12-22 (Pantauan berita). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: Kebocoran besar dengan korban",
+      "risks": [
+        "R5"
+      ],
+      "papers": [
+        "Q2"
+      ],
+      "as_of": "2026-12-22",
+      "src": [
+        {
+          "t": "Safety4Sea — STS pertama & pedoman MSC",
+          "u": "https://safety4sea.com/world-first-ship-to-ship-ammonia-bunkering-marks-step-toward-fuel-supply-at-sea/"
+        }
+      ]
+    },
+    {
+      "id": "I-15",
+      "icon": "flag",
+      "group": "Kebijakan Indonesia",
+      "name": "Izin bunkering NH₃ domestik",
+      "status": "amber",
+      "calon": true,
+      "reading": "Belum ada aturan domestik",
+      "detail": [
+        "Ukuran: Status aturan/izin Kemenhub.",
+        "AMAN: Izin uji/SOP terbit ≤Des 2027.",
+        "WASPADA: Proses berjalan, belum terbit.",
+        "KRITIS: Belum ada proses saat G2 (Des 2028).",
+        "Dasar ambang: R3 optimis di paper; G2 mewajibkan izin.",
+        "Bacaan: 2026-12-22 (Kanon). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: Belum ada proses saat G2 (Des 2028)",
+      "risks": [
+        "R4"
+      ],
+      "papers": [],
+      "as_of": "2026-12-22",
+      "src": []
+    },
+    {
+      "id": "I-16",
+      "icon": "flag",
+      "group": "Kebijakan Indonesia",
+      "name": "Uji dan standar bio-MFO LS",
+      "status": "green",
+      "calon": true,
+      "reading": "Belum jatuh tempo (MB2 Sep 2027)",
+      "detail": [
+        "Ukuran: MB2–MB5 vs tenggat.",
+        "AMAN: MB2–MB5 sesuai tenggat.",
+        "WASPADA: Terlambat ≤1 kuartal.",
+        "KRITIS: MB wajib gagal atau terlambat >1 kuartal.",
+        "Dasar ambang: Slide 26 deck.",
+        "Bacaan: 2026-12-22 (Kanon). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: MB wajib gagal atau terlambat >1 kuartal",
+      "risks": [
+        "R8"
+      ],
+      "papers": [
+        "Q3"
+      ],
+      "as_of": "2026-12-22",
+      "src": [
+        {
+          "t": "IMO Future Fuels — Indonesia Marine Biofuel Pathway",
+          "u": "https://futurefuels.imo.org/wp-content/uploads/2026/02/09.-Indonesias-Marine-Biofuel-Pathway-for-energy-transition.pdf"
+        },
+        {
+          "t": "USDA FAS — Biofuels Annual Indonesia 2026",
+          "u": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biofuels+Annual_Jakarta_Indonesia_ID2026-0033.pdf"
+        },
+        {
+          "t": "ICCT — Kerangka ILUC IMO (Okt 2026)",
+          "u": "https://theicct.org/publication/considerations-for-a-qualitative-risk-based-indirect-land-use-change-framework-for-the-imo-oct26/"
+        }
+      ]
+    },
+    {
+      "id": "I-17",
+      "icon": "flag",
+      "group": "Kebijakan Indonesia",
+      "name": "Regulasi CCS dan insentif H₂–NH₃",
+      "status": "amber",
+      "calon": true,
+      "reading": "Perpres 14/2024 CCS ada; RPP H₂ belum terbit",
+      "detail": [
+        "Ukuran: Status RPP H₂, CfD/NEK, aturan CCS.",
+        "AMAN: Insentif/CfD H₂–NH₃ terbit.",
+        "WASPADA: RPP dan insentif masih proses.",
+        "KRITIS: Insentif dibatalkan/ditunda tanpa jadwal.",
+        "Dasar ambang: Premium rendah karbon belum tertutup pasar domestik.",
+        "Bacaan: 2026-12-22 (ESDM). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: Insentif dibatalkan/ditunda tanpa jadwal",
+      "risks": [
+        "R8"
+      ],
+      "papers": [],
+      "as_of": "2026-12-22",
+      "src": [
+        {
+          "t": "ESDM — Perpres 14/2024 CCS",
+          "u": "https://esdm.go.id/id/media-center/arsip-berita/rilis-aturan-penyimpanan-karbon-dirjen-migas-jamin-kepastian-hukum-investor"
+        }
+      ]
+    },
+    {
+      "id": "I-18",
+      "icon": "flag",
+      "group": "Kebijakan Indonesia",
+      "name": "Harga gas industri (HGBT)",
+      "status": "green",
+      "calon": true,
+      "reading": "Gas pupuk US$6,50; alokasi HGBT terbatas",
+      "detail": [
+        "Ukuran: US$/MMBtu pupuk.",
+        "AMAN: ≤6,5.",
+        "WASPADA: 6,5–10.",
+        "KRITIS: >10.",
+        "Dasar ambang: Rentang uji paper 6,5 / 8 / 10 → impas 880 / 929 / 995.",
+        "Bacaan: 2026-12-22 (Kanon; Kepmen 76.K/2025). Status masih calon; resmi setelah bacaan kedua yang sama."
+      ],
+      "trigger": "usulan · KRITIS bila: >10",
       "risks": [
         "R3"
       ],
-      "papers": [
-        "Q4"
-      ],
-      "as_of": "2026-12-11",
-      "src": [
-        {
-          "t": "BMWK — H2Global (Jul 2024)",
-          "u": "https://bmwk.de/Redaktion/EN/Pressemitteilungen/2024/07/20240711-h2global.html"
-        },
-        {
-          "t": "Argus — AM Green dan lelang SECI (Sep 2026)",
-          "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2884702-india-s-am-green-wins-h2global-asia-ammonia-contract"
-        },
-        {
-          "t": "Indonesia Business Post — Garuda GH2",
-          "u": "https://indonesiabusinesspost.com/5907/energy-and-resources/acwa-power-to-launch-indonesia-s-green-ammonia-project-this-year"
-        }
-      ]
+      "papers": [],
+      "as_of": "2026-12-22",
+      "src": []
     }
   ],
   "risks": [
@@ -594,8 +793,8 @@
         "Skenario ditentukan hasil G1R (MEPC 87): NPV NH₃ +29,3 / +6,0 / −11,4 juta USD."
       ],
       "ev": [
-        "E1",
-        "E2"
+        "I-01",
+        "I-02"
       ]
     },
     {
@@ -611,9 +810,9 @@
         "G1–G2 diisi langkah opsi: uji bio-MFO LS, model GFI/CII armada, SOP TR 148, LoI pasokan."
       ],
       "ev": [
-        "E3",
-        "E6",
-        "E8"
+        "I-03",
+        "I-13",
+        "I-14"
       ]
     },
     {
@@ -629,8 +828,9 @@
         "Komersial setelah G2 bila uji dan kontrak bahan baku lolos."
       ],
       "ev": [
-        "E5",
-        "E10"
+        "I-12",
+        "I-11",
+        "I-16"
       ]
     },
     {
@@ -647,75 +847,102 @@
         "Green impor layak untuk kapal rute UE (+US$365/t); untuk pasar NZF saja harga harus ≤US$620/t."
       ],
       "ev": [
-        "E4",
-        "E7",
-        "E11"
+        "I-03",
+        "I-06"
       ]
     }
   ],
   "paper_claims": [
     {
-      "claim": "Kebutuhan NH₃ (substitusi 10/20/30% MFO LS)",
-      "baseline": "2.100 / 4.210 / 6.310 t/hari",
-      "now": "Volume bisnis PPN 2040: 912 / 833 / 0 t/hari",
-      "status": "shift",
-      "note": "Dampak kini memakai volume bisnis per skenario."
-    },
-    {
-      "claim": "Sumber pasokan blue NH₃",
-      "baseline": "Pasokan internal 120% (2030) → 40% (2040)",
-      "now": "Kemitraan Pupuk Indonesia; kebutuhan PPN ±19% surplus nasional",
-      "status": "shift",
-      "note": "PPN berperan sebagai agregator."
-    },
-    {
-      "claim": "Reduksi emisi",
-      "baseline": "1.340–5.480 t CO₂/hari (potensi)",
-      "now": "Portofolio PPN 2040: 1.790 / 1.484 / 118 t CO₂e/hari",
-      "status": "shift",
-      "note": "NH₃ + biofuel; faktor B30 0,864 t CO₂e/t."
-    },
-    {
-      "claim": "Nilai karbon (cost avoidance)",
-      "baseline": "US$49–200 juta/th pada US$100/t",
-      "now": "2040: ±245 / 54,2 / 0 juta USD/th",
-      "status": "shift",
-      "note": "Nilai karbon efektif per skenario, bukan US$100 flat."
-    },
-    {
-      "claim": "NPV aset ringan 15 tahun",
-      "baseline": "−12,5 s.d. +52,0 juta USD",
-      "now": "+29,3 / +6,0 / −11,4 juta USD",
-      "status": "shift",
-      "note": "Marjin impas PPN US$71–75/t."
-    },
-    {
-      "claim": "Harga impas pabrik blue NH₃ + CCUS",
-      "baseline": "US$880 / 929 / 995 per t",
-      "now": "Tetap; retrofit CCS Pupuk ±US$452–496/t",
-      "status": "valid",
-      "note": "Pabrik baru tetap menunggu G4 (2035)."
-    },
-    {
-      "claim": "Posisi kuadran bisnis",
-      "baseline": "X 3,2 / Y 6,75 (Low Cost Development)",
-      "now": "Biofuel Scale Up; NH₃ aset ringan X 1,5 / 4,9 / 6,3",
-      "status": "shift",
-      "note": "Kini dinilai per komoditas."
-    },
-    {
-      "claim": "Gerbang G1 (Nov–Des 2026)",
-      "baseline": "Keputusan NZF",
-      "now": "Tidak terpenuhi (MEPC 85)",
+      "claim": "K04 · Sidang lanjutan 4 Des 2026 memutuskan NZF",
+      "baseline": "Sidang 4 Des 2026 memutuskan NZF",
+      "now": "NZF tidak diadopsi; MEPC 86 8 Apr 2027, MEPC 87 11–15 Okt 2027",
       "status": "void",
-      "note": "G1R = MEPC 87 (Okt 2027)."
+      "note": "ABS Brief MEPC 85 (Des 2026)"
     },
     {
-      "claim": "Ambang ZNZ",
-      "baseline": "19 / 14 g/MJ (2028–2034 / 2035)",
-      "now": "Green ±12 g/MJ lolos; campuran perlu green ≥79%",
+      "claim": "K06 · Pungutan karbon = tier 1 draf NZF US$100/t",
+      "baseline": "US$100/t untuk seluruh reduksi",
+      "now": "Harga dibahas ulang; price cap lewat rumus; 0 / ≤100 / 100–430 per skenario",
       "status": "shift",
-      "note": "Bentuk insentif ZNZ masih dinegosiasikan."
+      "note": "ABS Brief MEPC 85; DNV (Des 2026)"
+    },
+    {
+      "claim": "K07 · IEA: permintaan produk kilang memuncak ±2027",
+      "baseline": "Permintaan produk kilang memuncak ±2027",
+      "now": "IEA menunda Oil 2026; permintaan 2026 −2,5 juta b/h (krisis Hormuz); puncak ±akhir dekade",
+      "status": "pending",
+      "note": "IEA OMR Sep 2026; OPIS (2026)"
+    },
+    {
+      "claim": "K13 · Yuri 2026; Yara 15 kapal; Korea co-firing 24 PLTU; Mitsui/GS–ADNOC",
+      "baseline": "Korea co-firing 24 PLTU 2030; Mitsui/GS–ADNOC",
+      "now": "Korea mencabut dukungan co-firing (Agu 2026); Mitsui/GS ikut Ta'ziz 1 juta t/th (terverifikasi)",
+      "status": "partial",
+      "note": "CRU, TEI Times (Agu 2026); Mitsui (2024)"
+    },
+    {
+      "claim": "K25 · Pilot PGE Ulubelu 100 kg H₂/hari; PNRE–TEPCO Lahendong",
+      "baseline": "Pilot Ulubelu 100 kg/hari",
+      "now": "Terverifikasi: groundbreaking 9 Sep 2025, 80–100 kg/hari, target produksi akhir 2026",
+      "status": "valid",
+      "note": "PGE (Sep 2025); Jakarta Post"
+    },
+    {
+      "claim": "K28 · Permen ESDM 2/2023 menghambat JV migas berinvestasi CCUS",
+      "baseline": "Permen ESDM 2/2023 belum memungkinkan CCUS mandiri",
+      "now": "Perpres 14/2024: CCS dedicated lewat Wilayah Izin Penyimpanan Karbon oleh badan usaha",
+      "status": "shift",
+      "note": "ESDM (Feb 2024)"
+    },
+    {
+      "claim": "K30 · Peringkat ESG MSCI AA",
+      "baseline": "MSCI AA",
+      "now": "Pertamina BBB, PPN A (per Des 2025)",
+      "status": "shift",
+      "note": "Katadata (Jan 2026); IQPlus (21 Jan 2026)"
+    },
+    {
+      "claim": "K37, K38 · Faktor 1,5–2,1 t CO₂ per t MFO LS digantikan",
+      "baseline": "Faktor 1,5–2,1; reduksi 5.480 t/hari",
+      "now": "0,654 t/t NH₃ (1,63 per t MFO); potensi 4.032; porsi PPN 1.790 / 1.484 / 118",
+      "status": "shift",
+      "note": "ABS Brief MEPC 85; Kanon"
+    },
+    {
+      "claim": "K39 · Cost avoidance US$49 / 122 / 200 juta/th @US$100/t",
+      "baseline": "US$49–200 juta/th",
+      "now": "2040: ±245 / 54,2 / 0 juta/th per skenario",
+      "status": "shift",
+      "note": "Kanon keputusan 9"
+    },
+    {
+      "claim": "K41, K43 · Kesiapan pasar X 3,2; keunggulan Y 6,75; Low Cost Development",
+      "baseline": "X 3,2 (2,6 bila IMO tidak sahkan)",
+      "now": "X 1,5 (posisi kini); kuadran tetap Low Cost Development",
+      "status": "shift",
+      "note": "Kanon"
+    },
+    {
+      "claim": "K45 · NPV asset-light −12,5 / +4,8 / +52,0 US$ juta; BEP 2034",
+      "baseline": "NPV −12,5 / +4,8 / +52,0",
+      "now": "+29,3 / +6,0 / −11,4 (pasca-G1)",
+      "status": "shift",
+      "note": "Kanon (model direplikasi)"
+    },
+    {
+      "claim": "U03, K48 · Gerbang G1–G4 (2026, 2027, 2029, 2033)",
+      "baseline": "G1 2026 · G2 Des 2027 · G3 2029 · G4 2033",
+      "now": "G1a Apr 2027 · G1R Okt 2027 · G2 Des 2028 · G3 2031 · G4 2035",
+      "status": "shift",
+      "note": "Kanon keputusan 8"
+    },
+    {
+      "claim": "U04 · Konversi 5% MFO LS ±2035; green ≥50%",
+      "baseline": "5% MFO LS ±2035; green ≥50%",
+      "now": "NH₃ mundur ±2 th; biofuel sejak 2029; near-zero butuh green ≥79% / ≥94%",
+      "status": "shift",
+      "note": "Kanon keputusan 6; Lampiran A"
     }
   ],
   "strategies": [
@@ -883,13 +1110,13 @@
     }
   ],
   "kajian": {
-    "as_of": "2026-12-11",
-    "source": "Kanon Ammonite; deck Kajian Lanjutan Pasca-G1 v9; Excel perhitungan (indikatif)",
+    "as_of": "2026-12-23",
+    "source": "Kanon Ammonite; deck Kajian Lanjutan Pasca-G1 PDCA (23 Des 2026); Excel perhitungan (indikatif)",
     "points": [
       "Pengungkit NPV terbesar adalah marjin, bukan waktu: penundaan 1 tahun −US$4–8 juta, harga karbon rendah membuat moderat rugi.",
-      "Biofuel jelantah menghasilkan reduksi di semua skenario sejak 2029; NH₃ menentukan skala setelah 2031.",
-      "B30 jelantah sudah berprofit pada kondisi kini; NH₃ blue baru berprofit pada optimis 2040 atau rute UE.",
-      "NH₃ green impor berprofit di rute UE; pasar NZF saja membutuhkan harga green ≤US$620/t."
+      "Biofuel jelantah menghasilkan reduksi di semua skenario sejak 2029, bila uji bio-MFO LS (MB1–MB6) lolos sebelum G2 Des 2028; NH₃ menentukan skala setelah 2031.",
+      "Dengan harga karbon kini, belum ada produk yang menutup biayanya; B30 jelantah berprofit mulai optimis 2035, NH₃ blue mulai optimis 2040.",
+      "Rute UE baru menarik bila harga kredit FuelEU ≥€190 (B30 jelantah) atau ≥€206 (NH₃ green impor); harga 11 Des 2026 €76."
     ],
     "npv": [
       {
@@ -1080,7 +1307,7 @@
           ]
         },
         {
-          "k": "FuelEU (rute UE)",
+          "k": "Rute UE · denda (batas atas)",
           "v": [
             507,
             432,
@@ -1088,9 +1315,19 @@
             288,
             365
           ]
+        },
+        {
+          "k": "Rute UE · harga kredit kini (€76)",
+          "v": [
+            -3,
+            -78,
+            -173,
+            -98,
+            -281
+          ]
         }
       ],
-      "note": "Rute UE s.d. 2033: NH₃ green +1.267 berkat pengali RFNBO. Moderat NH₃ green memakai 2035."
+      "note": "Baris denda = batas atas; harga kredit FuelEU 11 Des 2026 €76/t CO₂e (OceanScore). Rute UE s.d. 2033 dengan denda: NH₃ green +1.267 berkat pengali RFNBO. Moderat NH₃ green memakai 2035."
     },
     "routes": {
       "unit": "US$/t NH₃ (basis 2030)",
