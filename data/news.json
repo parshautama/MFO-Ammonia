@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-26T22:40:23Z",
- "fetched": 455,
+ "updated": "2026-12-27T22:42:35Z",
+ "fetched": 442,
  "errors": [],
  "items": [
+  {
+   "title": "Isuzu Ingatkan Pemilik Mobil Diesel Periksa Filter BBM B50",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0JLWmpJSnlPSTFweUEwTWh4dFFIeThqbm5Sd0R6WTdibE5OTG8xVzdBbmVmU0d3bThteUMxVlBmU1ozR1F6LWlJZW02ejRLNnZDU0dZNWEwdFhqbWhPYmVPMFkwZlZyRlhMMzRoSWJOcFBPZ3hSNHFaejYzVTR6bndWM1MtYTUyWEZaeHludVpscEwy?oc=5",
+   "source": "MediaKompeten",
+   "date": "2026-12-27",
+   "lang": "id",
+   "query": "B50 biodiesel kapal",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "d84e49f198"
+  },
   {
    "title": "B40 dan B50: Biodiesel Sawit dan Kesiapan Indonesia",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1eWg2VXJsUlB1YTF3Q3psRGZkb0NROFo5dGk0NmhTTDB6bHBTRE9aSEg4OXQ5MkZzX3o0dnZSN2FXeHdKM3pRSjBlZXpERGlxeDVQUWNoMDRPTDlMS3p4SnFsVmx0SndlMmhMTENZRkhyUlBGOVBpeklIdll2Zw?oc=5",
@@ -1126,6 +1143,23 @@
    "signal": "neu",
    "score": 1.5,
    "id": "496df8477f"
+  },
+  {
+   "title": "Avenir LNG orders two LNG bunker vessels, with first secured on nine-year Axpo charter",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQklLV3ZadHd6NkRaYXctQ3hHQXUyZDZWbVFRSHE2UWxlSklReGRkb1hJeV9IM19lTjFOdm5DSU1CeVlCOVZtbDZyaGhjMEtwQm93RFpQbHdwSE5COU5LVHRqZkE3WjJhSFZPQzhNbDRkbFhNNC1jYUIzUEdnVGJGY0VNM1AwYVpNQ2hTTmk4YmlPVmhjS3hlRlBTS0pIY21LeVk0ZmRlbVJMRnFFSW1HbndiTTY5M21aWTU2TmNB?oc=5",
+   "source": "Manifold Times",
+   "date": "2026-12-21",
+   "lang": "en",
+   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
+   "risks": [
+    "R4"
+   ],
+   "papers": [
+    "Q2"
+   ],
+   "signal": "pos",
+   "score": 1.5,
+   "id": "37acdc447b"
   },
   {
    "title": "Langh Ship orders three LNG-fuelled cargo vessels from Chinese yard",
@@ -2578,6 +2612,24 @@
    "signal": "neu",
    "score": 2.0,
    "id": "1d302f696f"
+  },
+  {
+   "title": "Singapore to start receiving and using green ammonia, hydrogen in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUUhFS0drUW5oV3ZrUHRMWXBXbzd6MjdjejNVNHhuVF9WRWEzdzhpLVdOTFQzLW96blBhODFpTXhQNUI3V09JNTlxTm5zZHZ1ZTllZlJ5UmRvQzNIcnBRa29sQmdHZ3BESG85RnVYQW1xUV9EcnpLTDN1S0xLVHZvUVNxM09rN3RwejNINVNTNlZmRFM5Vlo4MnNiZ2NueE8wT3NaOG5TWEtzalZyZkUzMzdjQQ?oc=5",
+   "source": "Singapore Economic Development Board (EDB)",
+   "date": "2026-12-13",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "95a8689c9c"
   },
   {
    "title": "Keppel-led consortium appointed for next phase of ammonia power and bunkering project on Jurong Island",
@@ -4906,6 +4958,19 @@
    "id": "9f0be6053c"
   },
   {
+   "title": "As Shipping’s Climate Action runs aground, can IMO Member States salvage UN Agency’s Climate Goals?",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSU44RzN5RGFMQk10Z0JRcU45cHNxMFU5SGFXRTlJQjJxY0NjQXRMVnZXT1l4d1FyTmNGdmx0T2JYTzdpd21TLTRCWWlmTy1mRm93Y0E1dzBUSjI4VU53VnFMY3NybGc3RkJjelNLaHV4NWRNY05rTnZ5cE5wTUJCNTUteW9ZM1czWVZsRU5tWUlTblZRcUJ6NnNWbWkxWFVIbDFWRVhEel9uckRadFJsTU5MSGMya0psQ2xTenJ4c0JmSkNORFZ0VkZ2TXh6ZUV0RUFsUg?oc=5",
+   "source": "Cyprus Shipping News",
+   "date": "2026-12-07",
+   "lang": "en",
+   "query": "\"Net-Zero Framework\" IMO",
+   "risks": [],
+   "papers": [],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "3cfe88e2c3"
+  },
+  {
    "title": "IMO MEPC 85: Certified emissions could widen LNG dual-fuel cost advantage",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGFPZVBGMXdVMlZXc1ZXb3ByclZPOHRKRDVzMzVXcHhJdU1yXzl6dzM3X3lEU1JDQ2VWSjZsbUJlaXNDOTVQZjdabTI1elBlLXhiY1V5TFZ2RmZqSGN0WnIyeExvVTF5OTA3aEQyYk9PR3BSLVY1MXN3Zk52QTdNWDZmZFZpUFZhSXNIa2UySTBIOEtaYVhLbGprcE1Ob0dXTVRrMHVpRlhRRmd3Vkln?oc=5",
    "source": "Rystad Energy",
@@ -5816,6 +5881,23 @@
    "id": "c0f21706e2"
   },
   {
+   "title": "CPG Bunkering adds bunker vessel to boost marine fuel supply in Mozambique",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFQwUFg2dTRaX2FEaVdHQlU4UjNodlF0OWY4LUQ2cmotWk1RTHFGdl9HR2s5bDRmenlMVzNHMFgtTXhodXhQS3RhYnZoRWZiNVRIaS1iaTNjbmpidEZLSGg4NHhHYnhST0V5elZId3Z6b0JRQkN2TU1FNGJOa2hqa1RwTzhxcGtSQV9DQmxxdXlxZ1ZVdk9XUFBDLUxXRTktSDZKOU9GMVBJWDROb1BF?oc=5",
+   "source": "Manifold Times",
+   "date": "2026-12-03",
+   "lang": "en",
+   "query": "\"ammonia-fuelled\" OR \"ammonia-fueled\" vessel",
+   "risks": [
+    "R4"
+   ],
+   "papers": [
+    "Q2"
+   ],
+   "signal": "neu",
+   "score": 2.0,
+   "id": "051e804e42"
+  },
+  {
    "title": "IMO’s Net-Zero Framework heads for December as states still divided",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQk1aU1VTdHlZUmRnUXZUR3J4b3Rsd1BHNHdKR0R6VFJMYnBJTDJZRFNZdnZYUnBYTmtLZXZJeTlHU2dUOXQ3MjlIYmRsZS1JZnpzaUVUTTdTWEtmWGx6aGVvUmFoU0t1TnZacGF2YWo4Y1RCdFk3T0dLdGJNeDNLamd3TUxkSHEwejFIamtUa3BqZVNGcFhsbGJERmN5Q1pHcWphUmU0RmxtdS02VnhqQzNocw?oc=5",
    "source": "Shipping Telegraph",
@@ -6411,6 +6493,23 @@
    "id": "49596c0a9a"
   },
   {
+   "title": "LNG bunkering pioneer sets up law firm focused on energy transition",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHlxZ040N2Y3ZWZpRmFjbEVOTVpuWDdQRDZSWFRvNHNjUlh6LTBnVHM3cDFhd0RHVHZpYWhMQ3NjeDlfaWlFajYxNGtHRTUzWlFjMEtDUUdkMC1nMDBnWkFsNHJpcE93eEI3MmxpRGJ6dnU4ZFd1S0JabXZ1dkVENzJoZ1dvMTZoNVpIS2FyZlNJZS10ejVlNF9SZllUUjJmZUk2R1VBQVF2YThJWi1XcXRqYk4?oc=5",
+   "source": "TradeWinds News",
+   "date": "2026-12-02",
+   "lang": "en",
+   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "124ce887ae"
+  },
+  {
    "title": "COSCO Boxship First to Receive Green Methanol in Shenzhen's Western Port Area",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYWpQSXJoMlJndWJsbEVvcU14cVR5cGtySWpTOGRScElrVWxxYnNjSHU3RGhuNGx0LUdDeGR5UzBKaGo1TGR3VXMyUXVrZHozS0tuVDAxMFZzYVNFanJpUXB3ZFBKaGhueDE4RDEtVFJLR1ozSm1HVlR0LTJXc3JEd3hPSE0xZlVNbHl0YUdoUnQyNUNtRmh5SENJSmo2UER5WXN5NjBkZlBfNk42MVFzVlp4SEFRME1IVTRr?oc=5",
    "source": "Ship & Bunker",
@@ -6525,102 +6624,6 @@
    "signal": "neu",
    "score": 1.0,
    "id": "f4a2040654"
-  },
-  {
-   "title": "IMO Delays Net Zero Framework Decision Again as Global Shipping Faces Regulatory Uncertainty",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWtnVnZwTnJHaWtldTNCZE9WX2pBTGthbjNHOFZlOTNuajdnR0ltZGdHYkNnMFY3NWdzUUwyWkVQeEdnZG8zNTdQMXBGLVFBdUM5a3duMi0yWkRwSHBaRExOX0p1aWc4bEJrcHEyWXRYcHN0Rm1TOXU5WkdNdDB6M2tqc2taMWpETDVXOVd5em5fRTRlenpvcVpHYkc4eXlQZHltZWFHVWp6VkQ5XzJXY2tOMVpIZTJHUGVmX2M3WQ?oc=5",
-   "source": "Ships & Ports",
-   "date": "2026-12-02",
-   "lang": "en",
-   "query": "\"GHG fuel intensity\" OR \"GFI\" IMO shipping",
-   "risks": [],
-   "papers": [],
-   "signal": "neg",
-   "score": 1.0,
-   "id": "3b03ada27a"
-  },
-  {
-   "title": "IMO Secretary-General Warns Shipping Emissions Charges Could Slip to 2029: how 7 outlets framed it",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSjlnSmlyY3hjV2VzUWdjcHVnYnBuempqNXF5NjlqcXpJZ3BLNm40NFB5MWQ1RzN2LUF3MTJETTBmam9nSmgzaWNhMVl2QlBqMmFKUkE3ZndyZmlfRjQ5dzZQZHpLajRQbFp2a3I3eDlxbVJZWkNKdXRWY1M3WGZLTmJkY29pVlNOZzFac25QTEdBLTlHV1RVRG9MRU5CMHFULWhJaWFnNkd1dUFDNDRQWXd0eFpTOVVOZmt6d19HUzlhVDFqeWhyYlNreHhDcnRrS2JMekh1THVFeXpreFBFVg?oc=5",
-   "source": "NewsCord",
-   "date": "2026-12-02",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [],
-   "papers": [],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "8c412e111e"
-  },
-  {
-   "title": "IMO opens MEPC session unable to adopt the Net-Zero Framework",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVm1Lcm05RGw0NWFwc1dxTEpRWS1XSmJvNElpNUstY0pQQkMtczFDV1gxUl95RjlJaElESUtOVmhjb3Z4bzRnYVVLSWQtV28wUmFFRVlMaGsza3hsdERnQnEyUU13T3dhUi1mbG9vQzh0UHFrVkNjU0lYR0lubzBndkhleUpxRFJNd2g5WXdfSzY?oc=5",
-   "source": "energynews.pro",
-   "date": "2026-12-01",
-   "lang": "en",
-   "query": "MEPC greenhouse gas shipping",
-   "risks": [
-    "R1"
-   ],
-   "papers": [
-    "Q1",
-    "Q2"
-   ],
-   "signal": "pos",
-   "score": 3.0,
-   "id": "38f0e71d4d"
-  },
-  {
-   "title": "COP31 Failure Accelerates Focus on MEPC 85, IMO Net-Zero Framework",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbVFiZ2dVdVJjRVctWUhiRG5lSHI3Yng2R05lV25nN0pfMDJqbDVCbENhMUQ3Y3Rxb0pYaV9hTkJMR3YwU0RQTk1RX3IyLWxEeURtaEhvd3J4ajc1SGFiYVZkbWdpUTZndXhhVUx1S1d5TjYxUjdPendVNmxhSW5JeVZZYW5qSlpseGJNNjB0UzhhYk1VWUFvUEgzc2drYnFU?oc=5",
-   "source": "Sea News",
-   "date": "2026-12-01",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [
-    "R1"
-   ],
-   "papers": [
-    "Q1",
-    "Q2"
-   ],
-   "signal": "neg",
-   "score": 3.0,
-   "id": "b2b3541c15"
-  },
-  {
-   "title": "Norway’s Azane orders three ammonia bunkering barges",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXplT19nTzNsQjVLTHhZR1huSDQ3TGVmc2duTjlVbDVIWVRSR2ZaU3Q0MVktdVNiYzNQblRMMVNxTWtLSHMwVDAxaFJVZjJNcC1YaWt4SS05Y2NTUXRXOHViS2JWR1FGcE5nZUdOZjhoNkNHcnlqVGVBZ19ZUUtWb0VTeUgyQmh3NUl6ZFFMdU9Dblg5QXJHOFF6UEtZWEI5UXNDN3FDZmxpV0laYWI0?oc=5",
-   "source": "TradeWinds News",
-   "date": "2026-12-01",
-   "lang": "en",
-   "query": "\"ammonia bunkering\"",
-   "risks": [
-    "R4"
-   ],
-   "papers": [
-    "Q2"
-   ],
-   "signal": "pos",
-   "score": 2.0,
-   "id": "894220760f"
-  },
-  {
-   "title": "Azane orders 3 ammonia bunkering barges from China for Norwegian fuel network",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1R1U2QxU1lfQ1k4MV82ZmtPdFpFYUU5TW0zYkt4NlFnM05vbER5NEF4Um5xSzB5Z0FtM0ZncjFKaGpJR2Zvb2d5TWdDbnFyYjhBYmhYc2RaOFVGVl9WUDlWU2tvWkVra0tWcGtMRVRWOEJCNWdGWWVNM2M2TDBTb1JYT2I4Z3NjbGZYandzMTYzaTJOaDVmUVNWT1F4YmZqWVhr?oc=5",
-   "source": "Breakbulk.News",
-   "date": "2026-12-01",
-   "lang": "en",
-   "query": "\"ammonia bunkering\"",
-   "risks": [
-    "R4"
-   ],
-   "papers": [
-    "Q2"
-   ],
-   "signal": "pos",
-   "score": 2.0,
-   "id": "86187a452a"
   },
   {
    "id": "c05",
