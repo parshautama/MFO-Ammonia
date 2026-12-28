@@ -2,24 +2,25 @@
  "meta": {
   "title": "Radar NZF & Amonia Marine Fuel",
   "subtitle": "Pemantauan kajian lanjutan Team Ammonite (DBTC-IKMS 2026)",
-  "curated_updated": "2026-12-23",
+  "curated_updated": "2026-12-28",
   "schema": 2,
   "notes": [
-   "Status indikator memakai ambang AMAN / WASPADA / KRITIS (usulan, menunggu persetujuan tim). Status resmi berubah setelah dua bacaan mingguan berturut-turut sama; tanda * = calon.",
-   "Angka kajian mengikuti kajian lanjutan Ammonite per 23 Des 2026 (deck Kajian Lanjutan Pasca-G1 PDCA); hitungan baru bersifat indikatif.",
+   "Status indikator memakai ambang AMAN / WASPADA / KRITIS (usulan, menunggu persetujuan tim). Status resmi ditetapkan bila dua data terbitan berbeda berturut-turut memberi status sama; tanda * = calon.",
+   "Angka kajian mengikuti kajian lanjutan Ammonite per 28 Des 2026; hitungan baru bersifat indikatif dan memakai teks NZF 2025 serta harga pasar terbuka.",
    "Klaim kajian sebelumnya dan deviasinya berasal dari register klaim; klaim berbasis data internal tidak ditampilkan.",
    "Penomoran risiko web (R1–R8) berbeda dengan Tabel 10 kajian sebelumnya (R1–R5); padanannya tertulis di nama risiko."
   ]
  },
  "headline": {
   "level": "SIAGA",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-28",
   "finding": "Aturan net-zero IMO untuk kapal (NZF) kembali ditunda; jadwal dan harga karbonnya baru diputuskan di MEPC 87 (Okt 2027).",
   "points": [
-   "Selama NZF belum diadopsi, posisi kajian adalah skenario pesimis: belum ada harga karbon IMO, sehingga investasi aset amonia ditahan dan 2027 diisi studi, uji, dan LoI. Kewajiban paling cepat berlaku 2030.",
+   "Selama NZF belum diadopsi, posisi kajian adalah skenario pesimis: belum ada harga karbon IMO, sehingga investasi aset amonia ditahan. Studi NH₃ 2027 dibagi dua tahap dan berhenti bila MEPC 87 tidak mengadopsi aturan.",
+   "Bisnis NH₃ baru layak ±2036, dengan dua syarat: nilai karbon ≥US$344/t CO₂e dan harga beli NH₃ ±US$475/t. Tanpa keduanya, bisnis NH₃ tidak dijalankan.",
    "Dengan nilai emisi default IMO (45,5 g/MJ), amonia blue tetap mengurangi emisi, tetapi belum masuk kategori near-zero (ZNZ, batas 19/14 g/MJ) yang mendapat insentif; amonia green (±12 g/MJ) lolos.",
    "Sebelum amonia siap, biofuel jelantah (B30 dan HVO) mengisi celah mulai 2029 bila uji teknisnya lolos; reduksi portofolio PPN 2040 hingga 1.790 t CO₂e/hari (optimis).",
-   "Dari 17 indikator publik: 1 kritis (harga kredit FuelEU), 12 waspada, 4 aman. Batas status masih usulan; status bertanda * masih calon sampai bacaan kedua yang sama."
+   "Dari 17 indikator publik: 3 kritis (harga kredit FuelEU; harga NH₃ rendah karbon di Asia; pesanan kapal berbahan bakar NH₃), 12 waspada, 2 aman. Batas status masih usulan; status bertanda * masih calon sampai ada data terbitan kedua yang berstatus sama."
   ]
  },
  "timeline": [
@@ -108,21 +109,21 @@
    "group": "Regulasi IMO",
    "name": "Status adopsi dan jadwal NZF",
    "status": "amber",
-   "calon": true,
-   "reading": "Belum diadopsi; target Okt 2027; draf teks Jan 2027",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "ABS Brief MEPC 85",
+   "calon": false,
+   "reading": "Belum diadopsi; draf teks tetap Jan 2027; target MEPC 87 (Okt 2027)",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "T&E via SAFETY4SEA (23 Des 2026); ABS Brief MEPC 85",
    "apa": "Net-Zero Framework (NZF) adalah aturan IMO yang akan mewajibkan kapal internasional menurunkan intensitas emisi bahan bakarnya dan membayar emisi yang melebihi target.",
    "kenapa": "Permintaan amonia sebagai bahan bakar kapal bergantung pada aturan ini. Skenario optimis, moderat, dan pesimis kajian ditentukan oleh hasil sidang MEPC 87 (Okt 2027).",
-   "kini": "NZF belum diadopsi. MEPC 85 menunda keputusan; draf teks baru diperkirakan Jan 2027 dan adopsi ditargetkan MEPC 87 (11–15 Okt 2027), ±10 bulan setelah jadwal yang dipakai kajian sebelumnya (Des 2026). Penundaan masih di bawah 12 bulan, jadi WASPADA, belum KRITIS.",
-   "dampak": "Selama NZF belum diadopsi, posisi kajian adalah skenario pesimis: belum ada harga karbon IMO, sehingga investasi aset amonia ditahan dan langkah 2027 terbatas pada studi, uji, dan LoI.",
-   "langkah": "Pantau draf teks (Jan 2027) dan MEPC 86 (8 Apr 2027). Menjadi AMAN bila diadopsi di MEPC 87; KRITIS bila mundur lebih dari 12 bulan dari Okt 2027 atau dibatalkan tanpa harga karbon.",
+   "kini": "Tidak ada perubahan sejak MEPC 85: NZF belum diadopsi, draf teks hukum dijadwalkan Jan 2027, dan adopsi ditargetkan MEPC 87 (11–15 Okt 2027). Jadwal masih berjalan tetapi hasilnya belum pasti, jadi WASPADA.",
+   "dampak": "Posisi kajian tetap skenario pesimis: belum ada harga karbon IMO dan investasi aset amonia ditahan. T&E menilai elemen baru kerangka revisi berisiko memberi celah bagi bahan bakar fosil; bila terjadi, nilai NH₃ dan biofuel bagi pembeli lebih kecil dari skenario optimis.",
+   "langkah": "Pantau draf teks (Jan 2027), rapat teknis (31 Mar–6 Apr 2027), dan MEPC 86 (8 Apr 2027). Bila MEPC 87 tidak mengadopsi NZF, belanja studi NH₃ dihentikan di G1R.",
    "ukuran": "Tahap teks NZF",
-   "dasar": "Skenario kajian ditentukan hasil MEPC 87; bila adopsi mundur 1 tahun lagi, NPV NH₃ turun US$4–8 juta.",
+   "dasar": "Skenario kajian ditentukan hasil MEPC 87. Penundaan dihitung dari target Okt 2027. Bila adopsi mundur 1 tahun lagi, NPV NH₃ optimis turun ±US$6 juta.",
    "ladder": {
     "aman": "Diadopsi di MEPC 87 (Okt 2027)",
-    "waspada": "Teks beredar; adopsi belum pasti atau ditunda ≤12 bulan",
-    "kritis": "Ditunda >12 bulan, atau dibatalkan tanpa harga karbon"
+    "waspada": "Teks beredar; adopsi belum pasti atau mundur ≤12 bulan dari Okt 2027",
+    "kritis": "Mundur >12 bulan dari Okt 2027, atau dibatalkan tanpa harga karbon"
    },
    "gauge": null,
    "risks": [
@@ -152,14 +153,14 @@
    "group": "Regulasi IMO",
    "name": "Harga karbon di teks NZF",
    "status": "amber",
-   "calon": true,
-   "reading": "Price cap lewat rumus; besaran belum ada",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "ABS Brief MEPC 85",
+   "calon": false,
+   "reading": "Besaran harga karbon dan price cap belum ditetapkan",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "T&E via SAFETY4SEA (23 Des 2026); ENGINE (11 Des 2026)",
    "apa": "Besaran biaya yang dibayar kapal untuk setiap ton CO₂e di atas target NZF. Biaya inilah yang membuat bahan bakar rendah karbon bernilai bagi pembeli.",
    "kenapa": "Nilai karbon menentukan harga yang mau dibayar pembeli untuk NH₃ atau biofuel dari PPN. Kajian memakai tiga tingkat: pesimis 0, moderat ≤US$100/t, optimis US$100/380 per t (teks 2025).",
-   "kini": "Outline MEPC 85 mempertahankan mekanisme harga karbon, tetapi besarannya dibuka ulang dan akan dibatasi rumus (price cap). Angkanya belum ada, sehingga belum bisa dipastikan setara teks 2025 (AMAN) atau hilang (KRITIS).",
-   "dampak": "Bila harga efektif ≤US$100/t (moderat), NH₃ blue belum menutup biayanya; dengan marjin lebih rendah NPV moderat bisa −US$14,9 juta (kasus S2). Skenario optimis membutuhkan harga setara teks 2025.",
+   "kini": "Kerangka belum disepakati, sehingga besaran harga karbon dan price cap belum ada. Mekanisme harga tetap dibahas, tetapi belum bisa dipastikan setara teks 2025 (AMAN) atau hilang (KRITIS).",
+   "dampak": "NH₃ blue baru memberi margin yang cukup bila nilai karbon ≥US$344/t CO₂e (harga beli US$475/t). Bila harga efektif dibatasi ≤US$100/t (moderat), bisnis NH₃ tidak dijalankan.",
    "langkah": "Pantau draf teks Jan 2027 dan MEPC 86. KRITIS bila teks final tanpa harga karbon.",
    "ukuran": "Tier / price cap (US$/t CO₂e)",
    "dasar": "Tiga tingkat harga karbon kajian lanjutan: pesimis 0, moderat ≤US$100/t, optimis US$100/380 (teks NZF 2025).",
@@ -190,7 +191,7 @@
    "status": "amber",
    "calon": true,
    "reading": "Default 45,5; WtT aktual diputus Okt 2027",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-28",
    "sumber_bacaan": "ABS Brief MEPC 85; Rystad",
    "apa": "Nilai emisi hulu (WtT) yang diakui IMO untuk amonia blue (dari gas alam + CCS) dan green (dari listrik terbarukan). Nilai ini menentukan besar reduksi yang diakui dan apakah amonia masuk kategori near-zero (ZNZ) yang mendapat insentif.",
    "kenapa": "Pasokan PPN direncanakan berupa NH₃ blue dari Pupuk Indonesia. Bila nilai blue yang diakui terlalu tinggi, reduksinya kecil atau nol dan NH₃ blue tidak punya nilai karbon bagi pembeli.",
@@ -231,7 +232,7 @@
    "status": "amber",
    "calon": true,
    "reading": "Diesel jelantah 11,9/14,0; ILUC dibahas MEPC 86",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-28",
    "sumber_bacaan": "ABS Brief MEPC 85; ICCT",
    "apa": "ILUC (indirect land-use change) adalah tambahan emisi bagi biofuel yang bahan bakunya dapat memicu pembukaan lahan. IMO juga menetapkan nilai emisi default untuk tiap jenis biofuel.",
    "kenapa": "Bahan bakar transisi pilihan kajian adalah B30 jelantah (MFO LS + 30% biodiesel minyak jelantah/UCOME). Nilai default UCOME menentukan apakah campuran B30 lolos target IMO.",
@@ -258,28 +259,28 @@
    "group": "Harga",
    "name": "Harga kredit FuelEU",
    "status": "red",
-   "calon": true,
-   "reading": "€76,15 (11 Des 2026)",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "OceanScore OPX",
-   "apa": "FuelEU Maritime adalah aturan Uni Eropa bagi kapal yang singgah di pelabuhan UE. Kapal yang emisinya di atas target bisa membayar denda (±€640 per t CO₂e) atau membeli surplus dari kapal lain (pooling); pada 2025, 87% kapal memilih pooling. Karena itu harga pooling (indeks OPX) menjadi batas atas yang mau dibayar pembeli untuk bahan bakar rendah karbon, bukan dendanya.",
-   "kenapa": "Selama NZF belum diadopsi (posisi kini: skenario pesimis), FuelEU adalah satu-satunya sumber nilai karbon bagi pelanggan PPN, yaitu kapal yang berlayar ke UE. Rute UE juga menjadi pasar kargo percontohan NH₃ green.",
-   "kini": "Harga kredit €76,15 (11 Des 2026), €31 di bawah batas KRITIS €107. Batas €107 adalah harga kredit minimum agar B30 sawit, produk termurah PPN, masih memberi marjin US$25/t. Pada €76, kapal rute UE lebih murah membeli kredit daripada membeli B30 atau NH₃ dari PPN.",
-   "dampak": "Pada harga ini semua produk merugi di rute UE: B30 sawit −US$3/t, B30 jelantah −78, NH₃ blue −98 s.d. −173, NH₃ green impor −281 (tabel profit di bagian Angka kunci). Rencana utama (pasar domestik dan NZF) tidak berubah; yang tertunda adalah opsi penjualan ke kapal rute UE dan kargo percontohan NH₃ green.",
-   "langkah": "Belum menawarkan produk ke kapal rute UE. Naik ke WASPADA bila harga ≥€107 pada dua bacaan berturut-turut; B30 jelantah layak di rute UE mulai €190, NH₃ green impor mulai €206.",
+   "calon": false,
+   "reading": "€76,15 (OPX Des 2026)",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "OceanScore OPX (Des 2026); ENGINE via IndexBox (22 Des 2026)",
+   "apa": "FuelEU Maritime adalah aturan Uni Eropa bagi kapal yang singgah di pelabuhan UE. Kapal yang emisinya di atas target bisa membayar denda (±€640 per t CO₂e) atau membeli surplus dari kapal lain (pooling); pada 2025, 87% kapal memilih pooling. Karena itu harga pooling (indeks OPX), bukan dendanya, yang menjadi batas nilai bahan bakar rendah karbon.",
+   "kenapa": "Selama NZF belum diadopsi, aturan Uni Eropa (FuelEU dan EU ETS) adalah sumber nilai karbon bagi pelanggan PPN yang berlayar ke UE. Produk yang diakui hanya biofuel berbasis limbah seperti jelantah dan NH₃ green bersertifikat; biodiesel sawit dan NH₃ blue 45,5 g/MJ tidak diakui.",
+   "kini": "Harga kredit €76,15, €109 di bawah batas KRITIS €185. Pada harga ini, kapal rute UE lebih murah membeli kredit daripada membeli bahan bakar rendah karbon dari PPN. Bulan sebelumnya €83,15, juga di bawah batas, sehingga statusnya resmi.",
+   "dampak": "Dua produk PPN yang diakui aturan UE masih merugi: B30 jelantah −US$76/t dan NH₃ green impor −US$276/t. Nilai tambahan dari EU ETS (±US$32–65/t untuk B30) belum menutup kerugian. Hanya opsi rute UE yang terdampak; uji biofuel dan rencana NZF tidak berubah.",
+   "langkah": "Belum menawarkan produk ke kapal rute UE. Pantau OPX bulanan dan jendela pooling 1–30 Apr 2027. Naik ke WASPADA bila harga ≥€185 pada dua terbitan berturut-turut.",
    "ukuran": "€/t CO₂e (OPX)",
-   "dasar": "€107 = harga kredit minimum agar B30 sawit, produk termurah PPN, memberi marjin US$25/t (hitungan baru, sudah dicek silang). €190 = minimum agar B30 jelantah layak (kajian lanjutan).",
+   "dasar": "€185–210 = harga kredit minimum agar B30 jelantah memberi margin US$25/t, dihitung dari harga pasar 20 Nov, 11 Des, dan 21 Des 2026. NH₃ green impor membutuhkan ±€200 (hitungan baru, sudah dicek silang).",
    "ladder": {
-    "aman": "≥€190",
-    "waspada": "€107–190",
-    "kritis": "<€107"
+    "aman": "≥€210",
+    "waspada": "€185–210",
+    "kritis": "<€185"
    },
    "gauge": {
     "min": 0,
-    "max": 250,
+    "max": 300,
     "batas": [
-     107,
-     190
+     185,
+     210
     ],
     "arah": "naik",
     "satuan": "€/t CO₂e",
@@ -307,30 +308,30 @@
    "id": "I-06",
    "icon": "coins",
    "group": "Harga",
-   "name": "Harga NH₃ rendah karbon dan green Asia",
-   "status": "amber",
+   "name": "Harga NH₃ rendah karbon di Asia",
+   "status": "red",
    "calon": true,
-   "reading": "Green impor 700–930 (perkiraan rute); blue rendah karbon belum ada harga terbuka",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "kajian lanjutan; Argus; H2Global",
+   "reading": "Green impor 700–930 (perkiraan rute, tetap); blue belum ada harga terbuka",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "Argus (30 Sep 2026); H2Global; Energetica India (21 Des 2026)",
    "apa": "Harga beli amonia blue (rendah karbon) dan green di Asia, dalam US$ per ton NH₃.",
    "kenapa": "PPN berperan sebagai agregator: membeli NH₃ lalu menjualnya ke kapal. Harga beli menentukan apakah marjin PPN US$75/t tercapai.",
-   "kini": "Perkiraan harga NH₃ green impor 700–930 US$/t: di atas batas AMAN 620, tetapi di bawah batas KRITIS 1.105, jadi WASPADA. Harga NH₃ blue rendah karbon belum ada yang dipublikasikan, sehingga sisi blue belum terbaca.",
-   "dampak": "Pada 700–930 US$/t, NH₃ green impor hanya menguntungkan bila dijual ke kapal rute UE dengan harga kredit tinggi. Untuk pasar NZF saja, harga beli harus turun ke ≤620 US$/t.",
-   "langkah": "Pantau hasil lelang H2Global dan SECI India serta penawaran Pupuk Indonesia.",
+   "kini": "Perkiraan harga NH₃ green impor US$700–930/t, di atas batas KRITIS US$620/t. Pada harga ini belum ada pasar kapal yang sanggup menutup biayanya, baik lewat aturan IMO maupun harga kredit UE kini. Harga NH₃ blue rendah karbon belum dipublikasikan, sehingga sisi blue belum terbaca.",
+   "dampak": "NH₃ green impor belum layak dijual sebagai bahan bakar kapal. Kargo percontohan hanya dipertimbangkan bila ada kontrak pembeli yang menutup selisih harga.",
+   "langkah": "Pantau hasil lelang H2Global dan SECI India serta penawaran Pupuk Indonesia. Status masih calon karena belum ada harga baru.",
    "ukuran": "US$/t NH₃",
-   "dasar": "Harga perjanjian (PA) blue kajian 550–700 US$/t. Harga beli green maksimum agar marjin US$75/t: 620 (pasar NZF, optimis 2040) dan 1.105 (kapal rute UE).",
+   "dasar": "Green: US$460/t = harga beli maksimum untuk kapal rute UE pada harga kredit kini; US$620/t = harga beli maksimum untuk pasar IMO pada 2040 (optimis). Blue: di atas ±US$525/t NPV proyek NH₃ negatif bahkan pada skenario optimis (hitungan baru, sudah dicek silang).",
    "ladder": {
-    "aman": "Blue ≤550; green ≤620",
-    "waspada": "Blue 550–700; green 620–1.105",
-    "kritis": "Blue >700; green >1.105"
+    "aman": "Blue ≤500; green ≤460",
+    "waspada": "Blue 500–525; green 460–620",
+    "kritis": "Blue >525; green >620"
    },
    "gauge": {
     "min": 400,
     "max": 1300,
     "batas": [
-     620,
-     1105
+     460,
+     620
     ],
     "arah": "turun",
     "satuan": "US$/t NH₃ green",
@@ -375,15 +376,15 @@
    "group": "Harga",
    "name": "Rasio harga NH₃/VLSFO per energi",
    "status": "amber",
-   "calon": true,
-   "reading": "2,2–2,5× (Okt 2026)",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "kajian sebelumnya [31]",
+   "calon": false,
+   "reading": "1,8–1,9× (NH₃ konvensional 550–585; VLSFO 766)",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "Fibre2Fashion (2 Des 2026); Ammonia Observatory (Nov 2026); ENGINE (21 Des 2026)",
    "apa": "Perbandingan harga NH₃ dengan VLSFO (bahan bakar kapal konvensional) pada jumlah energi yang sama. Rasio 2× berarti energi dari NH₃ dua kali lebih mahal.",
    "kenapa": "Rasio ini dipakai di skor kesiapan pasar kajian. Selama rasionya tinggi dan belum ada harga karbon, pemilik kapal tidak punya alasan ekonomi untuk beralih ke NH₃.",
-   "kini": "Rasio 2,2–2,5× (Okt 2026), di ujung atas zona WASPADA (1,5–2,5×). Batas atas bacaan sudah menyentuh ambang KRITIS 2,5×.",
-   "dampak": "Tanpa harga karbon, pemilik kapal belum punya alasan ekonomi untuk beralih ke NH₃. Rasio perlu turun ke ≤1,5×, atau selisihnya ditutup harga karbon, agar NH₃ masuk kuadran Scale Up.",
-   "langkah": "Sumber utama berbayar (Platts); bacaan berikut memakai rilis harga ENGINE bila tersedia.",
+   "kini": "Rasio NH₃ konvensional 1,8–1,9× VLSFO, dihitung dari sumber terbuka (NH₃ US$550–585/t, VLSFO US$766/t, 2,5 t NH₃ per t bahan bakar). Nilai ini di dalam zona WASPADA 1,5–2,5×. Untuk NH₃ green rasionya 2,3–3,0×.",
+   "dampak": "Tanpa harga karbon, pemilik kapal belum punya alasan ekonomi untuk beralih ke NH₃. Rasio perlu turun ke ≤1,5×, atau selisihnya ditutup harga karbon.",
+   "langkah": "Pantau harga NH₃ Timur Tengah dan Asia serta VLSFO Singapura tiap bulan.",
    "ukuran": "Kali (×)",
    "dasar": "Rubrik kesiapan pasar kajian sebelumnya: rasio 2,5× = skor keekonomian 0; ≤1,5× = syarat kuadran Scale Up.",
    "ladder": {
@@ -402,8 +403,8 @@
     "satuan": "× (per energi)",
     "des": 1,
     "nilai": [
-     2.2,
-     2.5
+     1.8,
+     1.9
     ]
    },
    "risks": [
@@ -416,35 +417,35 @@
    "id": "I-09",
    "icon": "coins",
    "group": "Harga",
-   "name": "HIP biodiesel",
-   "status": "green",
-   "calon": true,
-   "reading": "Rp14.043/L (Des 2026)",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "PEI Weekly ed. 48",
-   "apa": "Harga Indeks Pasar (HIP) biodiesel yang ditetapkan Kementerian ESDM setiap bulan, dalam Rp per liter. HIP menjadi acuan biaya komponen biodiesel dalam B30.",
-   "kenapa": "Biaya B30 sangat dipengaruhi harga biodiesel. Bila HIP terlalu tinggi, B30 tidak lagi memberi marjin bagi PPN.",
-   "kini": "HIP Des 2026 Rp14.043/L, sama dengan acuan kajian dan Rp3.267/L di bawah batas KRITIS. Statusnya AMAN, tetapi tepat di batas atas zona AMAN: kenaikan kecil saja memindahkannya ke WASPADA.",
-   "dampak": "Marjin B30 masih sesuai asumsi kajian. Bila HIP >Rp17.310/L, B30 tidak lagi impas dan gerbang G2 hanya meloloskan B30 berbahan jelantah.",
-   "langkah": "Pantau penetapan HIP bulanan Kementerian ESDM.",
-   "ukuran": "Rp/L",
-   "dasar": "Rp17.310/L = HIP saat marjin B30 moderat tepat impas (US$25/t); di atasnya gerbang G2 hanya meloloskan jelantah. Rp14.043/L = HIP acuan Des 2026.",
+   "name": "Premi harga B30 jelantah",
+   "status": "amber",
+   "calon": false,
+   "reading": "299 (21 Des 2026); HIP sawit Rp14.043/L",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "ENGINE via Manifold Times (22 Des 2026); ESDM via Kontan (7 Des 2026)",
+   "apa": "Selisih harga B30 jelantah terhadap bahan bakar kapal biasa (VLSFO) di Singapura, dinyatakan sebagai harga karbon yang dibutuhkan agar pembeli impas. Makin tinggi angkanya, makin mahal B30 bagi pembeli.",
+   "kenapa": "B30 jelantah adalah bahan bakar transisi pilihan kajian. Premi menentukan apakah pembeli mau membayar tanpa atau dengan aturan karbon. Ukuran ini menggantikan HIP biodiesel sawit karena kajian memakai jelantah, bukan sawit.",
+   "kini": "B30 Singapura US$1.007/t dan VLSFO US$766/t. Pembeli butuh harga karbon US$299/t CO₂e agar impas, naik dari 185 (20 Nov) dan 243 (11 Des). Nilainya di antara batas 184 dan 380, jadi WASPADA.",
+   "dampak": "Bagi pembeli, B30 masih lebih mahal daripada nilai karbon yang ada, sehingga penjualan bergantung pada pembeli yang mau membayar premi. Bagi PPN, margin pencampuran pada harga pasar justru naik dari US$13/t (20 Nov) menjadi US$95/t (21 Des), di atas break-even US$25/t.",
+   "langkah": "Pantau ENGINE Biofuel Bunker Snapshot tiap minggu dan HIP biodiesel tiap bulan. Kumpulkan seri harga 12 bulan sebelum gerbang G2.",
+   "ukuran": "Harga karbon impas pembeli (US$/t CO₂e)",
+   "dasar": "US$184/t = nilai karbon B30 pada skenario optimis 2030; US$380/t = nilai pada 2035. HIP biodiesel sawit tetap dipantau sebagai pendamping (pemicu Rp17.310/L; Des 2026 Rp14.043/L).",
    "ladder": {
-    "aman": "≤Rp14.043",
-    "waspada": "Rp14.043–17.310",
-    "kritis": ">Rp17.310"
+    "aman": "≤184",
+    "waspada": "184–380",
+    "kritis": ">380"
    },
    "gauge": {
-    "min": 10000,
-    "max": 20000,
+    "min": 0,
+    "max": 500,
     "batas": [
-     14043,
-     17310
+     184,
+     380
     ],
     "arah": "turun",
-    "satuan": "Rp/L",
+    "satuan": "US$/t CO₂e",
     "des": 0,
-    "nilai": 14043
+    "nilai": 299
    },
    "risks": [
     "R8"
@@ -458,15 +459,15 @@
    "group": "Pasokan",
    "name": "Pasokan NH₃ rendah karbon domestik",
    "status": "amber",
-   "calon": true,
-   "reading": "PPN belum LoI; hub Batam rencana; Kaltim Parna sewa kapal gas",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "IBP; Splash247",
+   "calon": false,
+   "reading": "PPN belum LoI; Pupuk: peta dekarbonisasi, green NH₃ ber-REC; hub Batam rencana",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "Okezone (25 Des 2026); KabarBursa (25 Des 2026); IBP (Nov 2026)",
    "apa": "Kemajuan kesepakatan pasokan NH₃ rendah karbon untuk PPN (surat minat/LoI, kontrak) dan keputusan investasi final (FID) proyek pasokan di Indonesia.",
    "kenapa": "PPN tidak membangun pabrik; pasokan direncanakan lewat kemitraan dengan Pupuk Indonesia. Gerbang G2 (Des 2028) mensyaratkan LoI pasokan Pupuk dengan data intensitas emisi.",
-   "kini": "PPN belum memiliki LoI pasokan. Pupuk Indonesia merencanakan hub amonia di Batam untuk bahan bakar kapal, dan Kaltim Parna mulai menyewa kapal gas. Pemain lain bergerak lebih dulu, tetapi volumenya belum terkunci ke pihak lain, jadi WASPADA.",
-   "dampak": "Bila volume Pupuk atau hub Batam terkontrak tanpa porsi PPN, peran PPN sebagai agregator hilang sebelum gerbang G2.",
-   "langkah": "Pantau keputusan hub Batam dan rencana LoI pasokan pilot dengan Pupuk Indonesia sebelum G2.",
+   "kini": "PPN belum memiliki LoI pasokan. Pupuk Indonesia (25 Des) memaparkan peta jalan dekarbonisasi (−96% emisi pada 2050), green NH₃ bersertifikat REC, dan tujuh proyek revitalisasi pabrik; hub amonia Batam masih rencana. Belum ada volume yang terkunci ke pihak lain, jadi WASPADA.",
+   "dampak": "Pupuk bergerak di sisi produksi, sehingga peran agregator PPN masih terbuka. Bila volume Pupuk atau hub Batam terkontrak tanpa porsi PPN, peran itu hilang sebelum gerbang G2.",
+   "langkah": "Pantau keputusan hub Batam dan rencana LoI pasokan dengan Pupuk Indonesia sebelum G2.",
    "ukuran": "LoI/kontrak; FID proyek",
    "dasar": "Syarat gerbang G2: LoI pasokan Pupuk berdata intensitas emisi. Risiko: pemain lain mengunci volume lebih dulu.",
    "ladder": {
@@ -489,7 +490,7 @@
    "status": "amber",
    "calon": true,
    "reading": "Belum ada LoI; FID fase 2 belum terkonfirmasi",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-28",
    "sumber_bacaan": "kajian lanjutan; S&P Global",
    "apa": "Ketersediaan minyak jelantah bersertifikat untuk B30 (LoI volume 2029) dan keputusan investasi kilang HVO Cilacap fase 2.",
    "kenapa": "Biofuel jelantah mengisi celah 2029–2031 sebelum NH₃ siap. Tanpa bahan baku yang terkunci, B30 dan HVO tidak bisa dijual setelah G2.",
@@ -530,18 +531,18 @@
    "icon": "ship",
    "group": "Kapal dan bunkering",
    "name": "Pesanan kapal berbahan bakar NH₃",
-   "status": "amber",
-   "calon": true,
-   "reading": "Baseline 2,9%; armada 8 + 42 (Nov 2026)",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "DNV AFI via ENGINE",
-   "apa": "Porsi kapal berbahan bakar amonia dalam pesanan kapal baru dunia (data DNV Alternative Fuels Insight).",
+   "status": "red",
+   "calon": false,
+   "reading": "1,8% s.d. Nov 2026 (8 dari 443); armada 8 + 42",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "DNV AFI via ENGINE, gCaptain (1–2 Des 2026)",
+   "apa": "Porsi kapal berbahan bakar amonia di antara pesanan kapal berbahan bakar alternatif (LNG, LPG, metanol, amonia, dan lain-lain) menurut DNV. Terhadap seluruh pesanan kapal baru, porsinya jauh lebih kecil: 0,27% pada Semester I 2026.",
    "kenapa": "Tanpa kapal berbahan bakar amonia, tidak ada pembeli NH₃. Porsi pesanan menunjukkan seberapa cepat pasar terbentuk.",
-   "kini": "Porsi pesanan terbaru belum terbit, sehingga dipakai baseline 2,9%, tepat di batas bawah zona WASPADA. Armada amonia dunia: 8 kapal beroperasi dan 42 dipesan (Nov 2026).",
-   "dampak": "Bila porsi turun di bawah 2,9%, pasar kapal amonia lebih kecil dari asumsi kajian; pesanan kapal kini didominasi LNG.",
-   "langkah": "Pantau laporan DNV AFI; AMAN bila porsi ≥9%, yang juga membuka percepatan G3 ke 2030.",
-   "ukuran": "Porsi pesanan baru (%)",
-   "dasar": "9% = syarat untuk mempercepat gerbang G3 ke 2030. 2,9% = porsi saat kajian sebelumnya disusun.",
+   "kini": "Sampai November 2026 hanya 8 dari 443 pesanan kapal berbahan bakar alternatif yang memakai amonia (1,8%), 1,1 poin di bawah batas KRITIS 2,9%. Tidak ada pesanan baru pada November. Bulan sebelumnya 2,2%, juga di bawah batas.",
+   "dampak": "Permintaan NH₃ sebagai bahan bakar kapal tumbuh lebih lambat dari asumsi; pesanan didominasi LNG. Syarat percepatan gerbang G3 (≥9%) makin jauh, sehingga NH₃ disiapkan dengan biaya rendah.",
+   "langkah": "Pantau rilis DNV AFI awal Jan 2027 (rekap 2026). Naik ke WASPADA bila porsi ≥2,9% pada dua terbitan berturut-turut.",
+   "ukuran": "Porsi terhadap pesanan kapal berbahan bakar alternatif (%)",
+   "dasar": "9% = syarat untuk mempercepat gerbang G3. 2,9% = porsi Semester I 2026 saat kajian sebelumnya disusun (4 dari 137 kapal).",
    "ladder": {
     "aman": "≥9%",
     "waspada": "2,9–9%",
@@ -555,9 +556,9 @@
      9
     ],
     "arah": "naik",
-    "satuan": "% pesanan baru",
+    "satuan": "% pesanan kapal berbahan bakar alternatif",
     "des": 1,
-    "nilai": 2.9
+    "nilai": 1.8
    },
    "risks": [
     "R6"
@@ -579,14 +580,14 @@
    "name": "Operasi bunkering NH₃ dan standar",
    "status": "amber",
    "calon": true,
-   "reading": "5 operasi tercatat 2026; TR 148 terbit",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "ENGINE; MPA",
+   "reading": "5 operasi 2026; TR 148 terbit; demo Itochu di Singapura akhir 2027",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "ENGINE (18 Des 2026); MPA",
    "apa": "Jumlah operasi pengisian bahan bakar (bunkering) amonia ke kapal dan kesiapan standar teknisnya, terutama di hub dekat Indonesia (Singapura, Selat Malaka).",
    "kenapa": "Kapal berbahan bakar amonia hanya akan beroperasi di kawasan ini bila rantai bunkering berjalan. Hub Singapura juga pesaing bagi bunkering domestik.",
-   "kini": "Tercatat 5 operasi bunkering amonia, termasuk pengisian ke kapal komersial pertama di Ulsan (Apr 2026) dan Zhoushan; sisanya uji coba. Standar teknis TR 148 sudah terbit. Operasi belum rutin di Selat Malaka, jadi WASPADA.",
+   "kini": "Tercatat 5 operasi bunkering amonia pada 2026, termasuk pengisian ke kapal komersial pertama di Ulsan (Apr 2026) dan Zhoushan; sisanya uji coba. Standar TR 148 sudah terbit, dan Itochu menyiapkan demonstrasi di Singapura pada akhir 2027. Operasi belum rutin di Selat Malaka, jadi WASPADA.",
    "dampak": "Bunkering rutin di Singapura memperkuat permintaan kawasan, tetapi juga dapat menarik pembeli dari hub domestik.",
-   "langkah": "Pantau MPA Singapura. KRITIS bila hub utama menghentikan bunkering amonia.",
+   "langkah": "Pantau MPA Singapura dan rencana demonstrasi Itochu. KRITIS bila hub utama menghentikan bunkering amonia.",
    "ukuran": "Operasi; status hub Selat Malaka",
    "dasar": "Kesiapan pasar kawasan; hub tetangga sekaligus pesaing bunkering domestik.",
    "ladder": {
@@ -618,13 +619,13 @@
    "group": "Kapal dan bunkering",
    "name": "Keselamatan NH₃",
    "status": "green",
-   "calon": true,
-   "reading": "Tidak ada insiden besar dilaporkan",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "Pantauan berita",
+   "calon": false,
+   "reading": "Tidak ada insiden kapal atau bunkering amonia dilaporkan (22–28 Des 2026)",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "Pantauan berita 22–28 Des 2026",
    "apa": "Insiden kebocoran amonia pada kapal atau saat bunkering. Amonia beracun, sehingga satu insiden besar dapat menghentikan adopsinya.",
    "kenapa": "Penerimaan regulator, awak, dan publik terhadap NH₃ sebagai bahan bakar bergantung pada rekam jejak keselamatan.",
-   "kini": "Tidak ada insiden besar yang dilaporkan sampai bacaan ini, jadi AMAN.",
+   "kini": "Tidak ada insiden kebocoran amonia pada kapal atau saat bunkering yang dilaporkan dalam periode ini; kebocoran di fasilitas darat di AS (22 Des) berada di luar cakupan indikator. Kesimpulan ini berdasar tidak adanya laporan, sehingga keyakinannya sedang.",
    "dampak": "Asumsi kajian tetap berlaku. Pedoman interim IMO tersedia, tetapi pengalaman operasi amonia sebagai bahan bakar masih terbatas.",
    "langkah": "WASPADA bila ada insiden atau near-miss tanpa korban; KRITIS bila terjadi kebocoran besar dengan korban.",
    "ukuran": "Insiden kebocoran",
@@ -656,7 +657,7 @@
    "status": "amber",
    "calon": true,
    "reading": "Belum ada aturan domestik",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-28",
    "sumber_bacaan": "kajian lanjutan",
    "apa": "Status aturan dan izin Kementerian Perhubungan untuk bunkering amonia di pelabuhan Indonesia.",
    "kenapa": "Pilot NH₃ pada gerbang G2 (Des 2028) tidak dapat berjalan tanpa izin uji atau SOP bunkering.",
@@ -685,7 +686,7 @@
    "status": "green",
    "calon": true,
    "reading": "Belum jatuh tempo (MB2 Sep 2027)",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-28",
    "sumber_bacaan": "kajian lanjutan",
    "apa": "Kemajuan uji teknis campuran biodiesel jelantah dalam MFO LS (bio-MFO LS): uji lab MB2 (Sep 2027), uji kapal MB3, emisi tersertifikasi MB4, dan izin jual MB5.",
    "kenapa": "Di Indonesia biodiesel baru diuji dalam solar, belum dalam MFO LS. Tanpa uji ini, B30 jelantah tidak dapat dijual pada gerbang G2.",
@@ -729,7 +730,7 @@
    "status": "amber",
    "calon": true,
    "reading": "Perpres 14/2024 CCS ada; RPP H₂ belum terbit",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-28",
    "sumber_bacaan": "ESDM",
    "apa": "Status aturan penyimpanan karbon (CCS) dan insentif hidrogen/amonia rendah karbon: RPP hidrogen, kontrak selisih harga (CfD), dan nilai ekonomi karbon.",
    "kenapa": "NH₃ blue membutuhkan CCS di pabrik Pupuk. Pasar domestik belum membayar premi harga rendah karbon; insentif pemerintah dapat menutup selisih ini.",
@@ -760,16 +761,16 @@
    "icon": "flag",
    "group": "Kebijakan Indonesia",
    "name": "Harga gas industri (HGBT)",
-   "status": "green",
+   "status": "amber",
    "calon": true,
-   "reading": "Gas pupuk US$6,50; alokasi HGBT terbatas",
-   "as_of": "2026-12-22",
-   "sumber_bacaan": "kajian lanjutan; Kepmen 76.K/2025",
+   "reading": "6,50 (PIM, Pusri) s.d. 6,90 (Kujang)",
+   "as_of": "2026-12-28",
+   "sumber_bacaan": "Kepmen ESDM 281.K/2026 (10 Jul 2026) via RuangEnergi; Warta Ekonomi (Des 2026)",
    "apa": "Harga gas bumi tertentu (HGBT) untuk industri pupuk, dalam US$/MMBtu. Gas adalah bahan baku utama amonia.",
    "kenapa": "Harga gas menentukan biaya produksi NH₃ Pupuk Indonesia dan harga yang dapat ditawarkan ke PPN.",
-   "kini": "Harga gas pupuk US$6,50/MMBtu, sama dengan asumsi terendah kajian, jadi AMAN. Alokasi HGBT terbatas, sehingga volume tambahan untuk NH₃ bahan bakar belum tentu mendapat harga ini.",
-   "dampak": "Biaya NH₃ Pupuk sesuai asumsi kajian. Bila harga gas >10 US$/MMBtu, harga impas pabrik melewati 995 US$/t.",
-   "langkah": "Pantau Kepmen ESDM tentang HGBT dan alokasinya.",
+   "kini": "Kepmen ESDM 281.K/2026 menetapkan gas pupuk US$6,50/MMBtu untuk Pupuk Iskandar Muda dan Pusri, serta US$6,90 untuk Pupuk Kujang. Nilai tertinggi sedikit di atas batas AMAN 6,5, jadi WASPADA.",
+   "dampak": "Selisih US$0,40/MMBtu menaikkan biaya NH₃ ±US$13/t (33 MMBtu per t), belum mengubah kesimpulan kajian. Harga Pupuk Kaltim dan Petrokimia Gresik belum terbaca.",
+   "langkah": "Cari harga untuk Pupuk Kaltim dan Petrokimia Gresik. KRITIS bila harga gas >10 US$/MMBtu.",
    "ukuran": "US$/MMBtu pupuk",
    "dasar": "Uji sensitivitas kajian sebelumnya: gas 6,5 / 8 / 10 US$/MMBtu → harga impas pabrik NH₃ 880 / 929 / 995 US$/t.",
    "ladder": {
@@ -787,7 +788,10 @@
     "arah": "turun",
     "satuan": "US$/MMBtu",
     "des": 1,
-    "nilai": 6.5
+    "nilai": [
+     6.5,
+     6.9
+    ]
    },
    "risks": [
     "R3"
@@ -839,7 +843,7 @@
    "name": "Harga & pasokan amonia rendah-karbon (= R4 kajian)",
    "l": 4,
    "i": 4,
-   "why": "Pasar belum memberi premi rendah karbon; premi blue domestik ±US$195/t dan green impor ±US$265/t di atas PA 550.",
+   "why": "Pasar belum memberi premi rendah karbon. Pabrik blue baru ±US$195/t lebih mahal dari NH₃ konvensional, dan green impor US$700–930/t masih di atas harga yang sanggup dibayar pembeli (≤US$620/t).",
    "kw": [
     "ammonia price",
     "green ammonia",
@@ -905,7 +909,7 @@
    "name": "Fragmentasi aturan regional",
    "l": 3,
    "i": 3,
-   "why": "EU ETS/FuelEU berjalan sendiri; rezim ganda bagi pelayaran internasional.",
+   "why": "EU ETS dan FuelEU berjalan sendiri. FuelEU tidak mengakui biodiesel sawit dan NH₃ blue 45,5 g/MJ, sehingga produk untuk rute UE berbeda dari produk untuk aturan IMO.",
    "kw": [
     "eu ets",
     "fueleu",
@@ -947,7 +951,7 @@
    ],
    "impact": [
     "Kerangka aset ringan dan gerbang investasi tetap berlaku.",
-    "Skenario ditentukan hasil G1R (MEPC 87): NPV NH₃ +29,3 / +6,0 / −11,4 juta USD."
+    "Skenario ditentukan hasil G1R (MEPC 87). NPV NH₃ optimis +16,1 juta USD (harga beli US$475/t, mulai 2036); moderat dan pesimis berhenti di G1R dengan rugi studi ≤US$5,5 juta."
    ],
    "ev": [
     "I-01",
@@ -959,7 +963,7 @@
    "q": "Jalur baru untuk horizon G1–G2",
    "status": "shift",
    "now": [
-    "Gerbang adaptif: G1a Apr 2027 · G1R Okt 2027 · G2 Des 2028 · G3 2031 · G4 2035.",
+    "Gerbang adaptif: G1a Apr 2027 · G1R Okt 2027 · G2 Des 2028 · G3 ditinjau tiap tahun mulai 2031 · G4 setelah G3.",
     "Bunkering amonia komersial baru dimulai di Asia Timur (2026)."
    ],
    "impact": [
@@ -997,11 +1001,12 @@
    "now": [
     "NZF menilai intensitas WtW tersertifikasi, bukan warna amonia.",
     "Blue default 45,5 g/MJ tidak lolos ZNZ; green ±12 g/MJ lolos.",
-    "Campuran blue–green baru ZNZ bila porsi green ≥79% (≤19 g/MJ) atau ≥94% (≤14 g/MJ)."
+    "Campuran blue–green baru ZNZ bila porsi green ≥79% (≤19 g/MJ) atau ≥94% (≤14 g/MJ).",
+    "Di Uni Eropa, FuelEU tidak mengakui NH₃ blue 45,5 g/MJ (hemat 52%, syarat 70%)."
    ],
    "impact": [
     "Blue NH₃ = bahan bakar transisi rendah karbon; status ZNZ hanya lewat sertifikasi atau green.",
-    "Green impor layak untuk kapal rute UE (+US$365/t); untuk pasar NZF saja harga harus ≤US$620/t."
+    "Green impor (US$815/t) baru layak untuk kapal rute UE bila harga kredit ≥€200/t CO₂e (kini €76); untuk pasar NZF saja harga harus ≤US$620/t."
    ],
    "ev": [
     "I-03",
@@ -1069,7 +1074,7 @@
   {
    "claim": "K37, K38 · Faktor 1,5–2,1 t CO₂ per t MFO LS digantikan",
    "baseline": "Faktor 1,5–2,1; reduksi 5.480 t/hari",
-   "now": "0,654 t/t NH₃ (1,63 per t MFO); potensi 4.032; porsi PPN 1.790 / 1.484 / 118",
+   "now": "0,654 t/t NH₃ (1,63 per t MFO); potensi 4.032; porsi PPN 1.790 / 940 / 118",
    "status": "shift",
    "note": "ABS Brief MEPC 85; kajian lanjutan",
    "arti": "Reduksi per ton lebih kecil karena IMO menghitung emisi hulu NH₃ blue (default 45,5 g/MJ). Target reduksi NH₃ PPN 2040 turun dari 715 ke 597 t CO₂e/hari; biofuel menutup sebagian selisihnya."
@@ -1077,7 +1082,7 @@
   {
    "claim": "K39 · Cost avoidance US$49 / 122 / 200 juta/th @US$100/t",
    "baseline": "US$49–200 juta/th",
-   "now": "2040: ±245 / 54,2 / 0 juta/th per skenario",
+   "now": "2040: ±245 / 34,3 / 0 juta/th per skenario",
    "status": "shift",
    "note": "kajian lanjutan",
    "arti": "Di skenario pesimis (posisi kini) nilai karbon nol; manfaat ekonomi bagi pembeli baru muncul bila NZF diadopsi dengan harga karbon."
@@ -1093,26 +1098,26 @@
   {
    "claim": "K45 · NPV asset-light −12,5 / +4,8 / +52,0 US$ juta; BEP 2034",
    "baseline": "NPV −12,5 / +4,8 / +52,0",
-   "now": "+29,3 / +6,0 / −11,4 (pasca-G1)",
+   "now": "Optimis +16,1 (margin turunan, beli US$475/t); lainnya berhenti di G1R",
    "status": "shift",
    "note": "kajian lanjutan (model direplikasi)",
-   "arti": "NPV optimis turun karena jadwal mundur ±2 tahun; moderat sedikit naik; pesimis tetap negatif, dengan rugi dibatasi bila berhenti di G2."
+   "arti": "NPV kajian sebelumnya mengandaikan margin tetap. Setelah margin dihitung dari harga yang sanggup dibayar pembeli, NH₃ hanya layak bila aturan karbon kuat dan harga beli ±US$475/t."
   },
   {
    "claim": "U03, K48 · Gerbang G1–G4 (2026, 2027, 2029, 2033)",
    "baseline": "G1 2026 · G2 Des 2027 · G3 2029 · G4 2033",
-   "now": "G1a Apr 2027 · G1R Okt 2027 · G2 Des 2028 · G3 2031 · G4 2035",
+   "now": "G1R Okt 2027 · G2 Des 2028 · G3 ditinjau mulai 2031 · G4 setelah G3",
    "status": "shift",
    "note": "kajian lanjutan",
-   "arti": "Semua gerbang mundur 1–2 tahun mengikuti jadwal IMO, dengan dua titik baru: G1a (Apr 2027) dan G1R (Okt 2027)."
+   "arti": "Semua gerbang mundur mengikuti jadwal IMO dan keekonomian NH₃, dengan dua titik baru: G1a (Apr 2027) dan G1R (Okt 2027)."
   },
   {
    "claim": "U04 · Konversi 5% MFO LS ±2035; green ≥50%",
    "baseline": "5% MFO LS ±2035; green ≥50%",
-   "now": "NH₃ mundur ±2 th; biofuel sejak 2029; near-zero butuh green ≥79% / ≥94%",
+   "now": "NH₃ ±2036; biofuel 2029; near-zero butuh green ≥79% / ≥94%",
    "status": "shift",
    "note": "kajian lanjutan",
-   "arti": "NH₃ mundur ±2 tahun; biofuel jelantah mengisi 2029–2031. Status near-zero membutuhkan porsi green jauh lebih besar daripada asumsi awal."
+   "arti": "Biofuel jelantah mengisi celah sampai NH₃ layak secara ekonomi. Status near-zero membutuhkan porsi green jauh lebih besar daripada asumsi awal."
   }
  ],
  "strategies": [
@@ -1167,7 +1172,7 @@
    "type": "Hedge",
    "icon": "handshake",
    "name": "Kontrak opsi pasokan amonia bersertifikat",
-   "do": "LoI pasokan pilot dengan Pupuk Indonesia di G2 beserta data intensitas per pabrik; price agreement ≥10 tahun di G3 dengan syarat intensitas tersertifikasi.",
+   "do": "LoI pasokan pilot dengan Pupuk Indonesia di G2 beserta data intensitas per pabrik; kontrak ≥10 tahun hanya setelah G3 lolos, dengan syarat harga dan intensitas tersertifikasi.",
    "risks": [
     "R3",
     "R2"
@@ -1190,7 +1195,7 @@
    "type": "Trigger",
    "icon": "door-open",
    "name": "Gate investasi konversi armada",
-   "do": "Aset bunker NH₃ hanya setelah G3 (≥150 ribu t/th terkontrak); pabrik atau JV hanya setelah G4 (2035).",
+   "do": "Aset bunker NH₃ hanya setelah G3 (≥150 ribu t/th terkontrak dan marjin ≥US$75/t); pabrik atau JV hanya setelah G4 (tidak sebelum 2035).",
    "risks": [
     "R1",
     "R3",
@@ -1230,7 +1235,7 @@
     "R3",
     "R7"
    ],
-   "trigger": "Kontrak kapal rute UE dan data porsi pelanggan UE (sebelum G3 2031)"
+   "trigger": "Kontrak kapal rute UE dan data porsi pelanggan UE ; harga kredit FuelEU ≥€200/t"
   }
  ],
  "milestones": [
@@ -1280,62 +1285,57 @@
   }
  ],
  "kajian": {
-  "as_of": "2026-12-23",
-  "source": "kajian lanjutan Ammonite; deck Kajian Lanjutan Pasca-G1 PDCA (23 Des 2026); Excel perhitungan (indikatif)",
+  "as_of": "2026-12-28",
+  "source": "kajian lanjutan Ammonite (28 Des 2026); Excel perhitungan (indikatif)",
   "points": [
-   "Pengungkit NPV terbesar adalah marjin, bukan waktu: penundaan 1 tahun −US$4–8 juta, harga karbon rendah membuat moderat rugi.",
-   "Biofuel jelantah menghasilkan reduksi di semua skenario sejak 2029, bila uji bio-MFO LS (MB1–MB6) lolos sebelum G2 Des 2028; NH₃ menentukan skala setelah 2031.",
-   "Dengan harga karbon kini, belum ada produk yang menutup biayanya; B30 jelantah berprofit mulai optimis 2035, NH₃ blue mulai optimis 2040.",
-   "Rute UE baru menarik bila harga kredit FuelEU ≥€190 (B30 jelantah) atau ≥€206 (NH₃ green impor); harga 11 Des 2026 €76."
+   "NPV NH₃ positif hanya bila aturan karbon kuat dan harga beli ±US$475/t: +16,1 juta USD, mulai 2036. Bila nilai karbon ≤US$100/t, bisnis tidak dijalankan.",
+   "Biofuel jelantah menurunkan emisi di semua skenario sejak 2029, bila uji bio-MFO LS (MB1–MB6) lolos sebelum G2 Des 2028; NH₃ menambah reduksi setelah 2036.",
+   "Bila pembeli hanya menghitung penghematan karbon, semua produk masih rugi. Pada harga pasar Singapura, marjin B30 jelantah US$13/t (20 Nov) naik ke US$95/t (21 Des); titik impas US$25/t.",
+   "Rute UE baru menarik bila harga kredit FuelEU ≥€185–210 (B30 jelantah) atau ≥€200 (NH₃ green impor); harga Des 2026 €76. Sawit dan NH₃ blue tidak diakui."
   ],
   "npv": [
    {
     "k": "Kajian sebelumnya",
-    "opt": 52.0,
-    "mod": 4.8,
+    "tgt": 52.0,
+    "tur": null,
     "note": "Acuan IKMS 2026"
    },
    {
     "k": "S0 Dasar pasca-G1",
-    "opt": 29.3,
-    "mod": 6.0,
-    "note": "Optimis mundur 2 tahun"
+    "tgt": 29.3,
+    "tur": 16.1,
+    "note": "Beli US$475/t; mulai 2036"
    },
    {
-    "k": "S1 MEPC 87 ditunda 1 th",
-    "opt": 21.8,
-    "mod": 2.2,
-    "note": "G2 Des 2029, G3 2032"
+    "k": "S1 MEPC 87 mundur 1 th",
+    "tgt": 21.8,
+    "tur": 9.8,
+    "note": "Mulai 2037"
    },
    {
-    "k": "S2 Harga karbon rendah",
-    "opt": 10.7,
-    "mod": -14.9,
-    "note": "Marjin 85 dan 50 US$/t"
+    "k": "S2 Nilai karbon ≤100",
+    "tgt": 10.7,
+    "tur": null,
+    "stop": 1,
+    "note": "Marjin tidak tercapai"
    },
    {
-    "k": "S3 Optimis dipercepat",
-    "opt": 39.8,
-    "mod": 6.0,
-    "note": "G3 2030"
+    "k": "S3 Volume maju 1 th",
+    "tgt": 39.8,
+    "tur": 21.7,
+    "note": "Mulai 2036"
    },
    {
-    "k": "S4 Premi pasokan +54",
-    "opt": 9.2,
-    "mod": -9.7,
-    "note": "Separuh diserap PPN"
+    "k": "S4 Beli naik US$54/t",
+    "tgt": 9.2,
+    "tur": -0.5,
+    "note": "Mulai 2038"
    },
    {
-    "k": "S5 = S1 + S2",
-    "opt": 6.4,
-    "mod": -14.7,
-    "note": "Kasus terburuk bersyarat"
-   },
-   {
-    "k": "S6 PA retrofit (ilustratif)",
-    "opt": 56.8,
-    "mod": 26.8,
-    "note": "Marjin +37 US$/t"
+    "k": "S5 VLSFO turun ke 766",
+    "tgt": null,
+    "tur": 13.6,
+    "note": "Harga 21 Des; mulai 2037"
    }
   ],
   "reduksi": {
@@ -1362,13 +1362,13 @@
     {
      "y": 2035,
      "s": "Optimis",
-     "nh3": 296,
+     "nh3": 0,
      "bio": 1193
     },
     {
      "y": 2035,
      "s": "Moderat",
-     "nh3": 358,
+     "nh3": 0,
      "bio": 940
     },
     {
@@ -1386,7 +1386,7 @@
     {
      "y": 2040,
      "s": "Moderat",
-     "nh3": 545,
+     "nh3": 0,
      "bio": 940
     },
     {
@@ -1405,19 +1405,15 @@
    },
    "cols": [
     {
-     "k": "B30 FAME sawit",
+     "k": "B30 jelantah",
      "g": "B30"
     },
     {
-     "k": "B30 UCOME",
+     "k": "B30 sawit",
      "g": "B30"
     },
     {
-     "k": "NH₃ blue · PA 550",
-     "g": "NH3"
-    },
-    {
-     "k": "NH₃ blue · retrofit 475",
+     "k": "NH₃ blue · beli 475",
      "g": "NH3"
     },
     {
@@ -1429,9 +1425,8 @@
     {
      "k": "Pesimis",
      "v": [
-      -72,
       -147,
-      -225,
+      -72,
       -150,
       -490
      ]
@@ -1439,9 +1434,8 @@
     {
      "k": "Moderat",
      "v": [
-      14,
       -61,
-      -160,
+      14,
       -85,
       -426
      ]
@@ -1449,9 +1443,8 @@
     {
      "k": "Optimis 2030",
      "v": [
-      87,
       12,
-      -160,
+      87,
       -85,
       -425
      ]
@@ -1459,9 +1452,8 @@
     {
      "k": "Optimis 2035",
      "v": [
-      256,
       181,
-      -35,
+      256,
       40,
       -300
      ]
@@ -1469,56 +1461,47 @@
     {
      "k": "Optimis 2040",
      "v": [
-      256,
       181,
-      55,
+      256,
       130,
       -120
      ]
     },
     {
-     "k": "Rute UE · denda (batas atas)",
+     "k": "Rute UE · harga kredit kini (€76)",
      "v": [
-      507,
-      432,
-      213,
-      288,
-      365
+      -76,
+      null,
+      null,
+      -276
      ]
     },
     {
-     "k": "Rute UE · harga kredit kini (€76)",
+     "k": "Rute UE · denda (batas atas)",
      "v": [
-      -3,
-      -78,
-      -173,
-      -98,
-      -281
+      432,
+      null,
+      null,
+      365
      ]
     }
    ],
-   "note": "Baris denda = batas atas; harga kredit FuelEU 11 Des 2026 €76/t CO₂e (OceanScore). Rute UE s.d. 2033 dengan denda: NH₃ green +1.267 berkat pengali RFNBO. Moderat NH₃ green memakai 2035."
+   "note": "Tanda – = tidak diakui aturan FuelEU. Harga bahan bakar 20 Nov 2026 (VLSFO US$812/t). Harga kredit €76/t CO₂e = indeks OPX Des 2026 (OceanScore); denda ±€640 adalah batas atas. NH₃ blue memakai perkiraan biaya retrofit US$475/t."
   },
   "routes": {
    "unit": "US$/t NH₃ (basis 2030)",
    "items": [
     {
-     "k": "Blue · retrofit CCS Pupuk",
+     "k": "Blue · retrofit CCS",
      "t": "blue",
      "lo": 452,
      "hi": 496
     },
     {
-     "k": "Blue · price agreement",
-     "t": "blue",
-     "lo": 550,
-     "hi": 550
-    },
-    {
-     "k": "Campuran 50% blue–green",
+     "k": "Campuran 50%",
      "t": "mix",
-     "lo": 625,
-     "hi": 740
+     "lo": 588,
+     "hi": 703
     },
     {
      "k": "Green · impor",
@@ -1541,12 +1524,12 @@
    ],
    "refs": [
     {
-     "k": "Harga maks. pembeli green, optimis 2040",
-     "v": 696
+     "k": "Harga beli maks. green, rute UE harga kredit kini",
+     "v": 464
     },
     {
-     "k": "Harga maks. pembeli green, rute UE 2034+",
-     "v": 1181
+     "k": "Harga beli maks. green, NZF optimis 2040",
+     "v": 620
     }
    ]
   },
