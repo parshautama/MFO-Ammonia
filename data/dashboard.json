@@ -729,13 +729,13 @@
    "name": "Regulasi CCS dan insentif H₂–NH₃",
    "status": "amber",
    "calon": true,
-   "reading": "Perpres 14/2024 CCS ada; RPP H₂ belum terbit",
+   "reading": "Perpres 14/2024 dan 110/2025 ada; harga karbon ±US$4–5/t; RPP H₂ belum terbit",
    "as_of": "2026-12-28",
-   "sumber_bacaan": "ESDM",
+   "sumber_bacaan": "CNBC Indonesia (2 Sep 2026); Katadata (29 Jan 2026); ESDM",
    "apa": "Status aturan penyimpanan karbon (CCS) dan insentif hidrogen/amonia rendah karbon: RPP hidrogen, kontrak selisih harga (CfD), dan nilai ekonomi karbon.",
    "kenapa": "NH₃ blue membutuhkan CCS di pabrik Pupuk. Pasar domestik belum membayar premi harga rendah karbon; insentif pemerintah dapat menutup selisih ini.",
-   "kini": "Perpres 14/2024 sudah membuka CCS oleh badan usaha, tetapi RPP hidrogen dan insentif H₂–NH₃ belum terbit, jadi WASPADA.",
-   "dampak": "Tanpa insentif, NH₃ rendah karbon untuk pasar domestik bergantung sepenuhnya pada harga karbon IMO.",
+   "kini": "Perpres 14/2024 membuka CCS oleh badan usaha dan Perpres 110/2025 membuka nilai ekonomi karbon. Namun, harga karbon Indonesia masih ±US$4–5/t CO₂ dan insentif H₂–NH₃ belum terbit, jadi WASPADA.",
+   "dampak": "Biaya menangkap dan menyimpan CO₂ pabrik amonia diperkirakan US$31–75/t CO₂. Tanpa insentif atau harga karbon IMO, selisih ini tidak tertutup di pasar domestik.",
    "langkah": "KRITIS bila insentif dibatalkan atau ditunda tanpa jadwal; AMAN bila insentif atau CfD H₂–NH₃ terbit.",
    "ukuran": "Status RPP H₂, CfD/NEK, aturan CCS",
    "dasar": "Premi harga NH₃ rendah karbon belum dibayar pasar domestik.",
@@ -1494,8 +1494,8 @@
     {
      "k": "Blue · retrofit CCS",
      "t": "blue",
-     "lo": 452,
-     "hi": 496
+     "lo": 458,
+     "hi": 506
     },
     {
      "k": "Campuran 50%",
