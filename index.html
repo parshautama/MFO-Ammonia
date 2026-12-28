@@ -202,7 +202,7 @@ abbr.gl{text-decoration:underline dotted;text-decoration-color:color-mix(in srgb
 </style>
 <section class="band alt" id="ews"><div class="wrap">
  <div class="sh"><div><span class="eyebrow"><b>02</b>Early warning system</span><h2 id="ewsH">Indikator peringatan dini</h2></div>
-  <ul class="bl"><li>Tiap kartu menjawab tiga hal: apa yang diukur, kenapa statusnya begitu dibanding batasnya, dan artinya bagi rencana Ammonite.</li><li><b>KRITIS</b> = asumsi kajian tidak terpenuhi pada bacaan ini dan perlu respons di gerbang terdekat (bukan berarti rencana gagal). <b>WASPADA</b> = menyimpang, masih dalam skenario. <b>AMAN</b> = sesuai asumsi.</li><li>Batas status masih usulan tim. Status resmi berubah setelah dua bacaan mingguan berturut-turut sama; tanda * = calon.</li><li>Istilah bergaris titik dapat disentuh atau diarahkan kursor untuk melihat artinya.</li></ul></div>
+  <ul class="bl"><li>Tiap kartu menjawab tiga hal: apa yang diukur, kenapa statusnya begitu dibanding batasnya, dan artinya bagi rencana Ammonite.</li><li><b>KRITIS</b> = asumsi kajian tidak terpenuhi pada bacaan ini dan perlu respons di gerbang terdekat (bukan berarti rencana gagal). <b>WASPADA</b> = menyimpang, masih dalam skenario. <b>AMAN</b> = sesuai asumsi.</li><li>Batas status masih usulan tim. Status resmi ditetapkan bila dua data terbitan berbeda memberi status sama; tanda * = calon.</li><li>Istilah bergaris titik dapat disentuh atau diarahkan kursor untuk melihat artinya.</li></ul></div>
  <div class="ewsbar" id="ewsFilter"></div>
  <div class="grid ewsgrid" id="ewsGrid"></div>
 </div></section>
@@ -235,23 +235,23 @@ abbr.gl{text-decoration:underline dotted;text-decoration-color:color-mix(in srgb
 @media(max-width:560px){.keypts{grid-template-columns:1fr}}
 </style>
 <section class="band" id="angka"><div class="wrap">
- <div class="sh"><div><span class="eyebrow"><b>03</b>Angka kunci kajian</span><h2>Marjin menentukan NH₃; biofuel jelantah mengisi celah</h2></div>
-  <ul class="bl"><li>Angka indikatif dari kajian lanjutan pasca-G1 (deck v9 dan Excel perhitungan).</li><li>Setiap grafik punya tampilan tabel; arahkan kursor ke batang untuk rincian.</li></ul></div>
+ <div class="sh"><div><span class="eyebrow"><b>03</b>Angka kunci kajian</span><h2>NH₃ layak ±2036 bila aturan karbon kuat; biofuel jelantah lebih dulu</h2></div>
+  <ul class="bl"><li>Angka indikatif dari kajian lanjutan pasca-G1 (28 Des 2026) dan Excel perhitungan.</li><li>Setiap grafik punya tampilan tabel; arahkan kursor ke batang untuk rincian.</li></ul></div>
  <div class="keypts" id="keypts"></div>
  <div class="grid agrid">
   <article class="card vc">
-   <div class="hd"><div><h3>NPV NH₃ aset ringan per perubahan aturan</h3><p>US$ juta, 2026–2041, r 10%, pajak 22%</p></div><button class="tbtn" data-tv="npv" aria-pressed="false"><i data-lucide="table-2" class="ico"></i>Tabel</button></div>
-   <div class="lg"><span><span class="sw" style="background:var(--s1)"></span>Optimis</span><span><span class="sw" style="background:var(--s2)"></span>Moderat</span></div>
+   <div class="hd"><div><h3>NPV NH₃ aset ringan, skenario optimis</h3><p>US$ juta, 2026–2041, r 10%, pajak 22%</p></div><button class="tbtn" data-tv="npv" aria-pressed="false"><i data-lucide="table-2" class="ico"></i>Tabel</button></div>
+   <div class="lg"><span><span class="sw" style="background:var(--s1)"></span>Marjin dari harga pembeli (acuan)</span><span><span class="sw" style="background:var(--s2)"></span>Bila marjin target tercapai</span></div>
    <div class="chart" id="cNpv" role="img" aria-label="Grafik batang NPV NH3 per skenario aturan"></div>
    <div class="tv scroll" id="tv-npv"></div>
-   <p class="vnote">Pesimis (tidak lolos G3): −11,4; berhenti di G2: −8,8. Marjin impas PPN US$71–75/t.</p>
+   <p class="vnote">Acuan: marjin = harga maksimum pembeli − harga beli NH₃, dihitung per tahun; operasi bila volume ≥150 ribu t/th dan marjin ≥US$75/t. Moderat dan pesimis tidak dijalankan: rugi studi 5,5 bila berhenti di G1R, 11,4 bila studi dibelanjakan penuh.</p>
   </article>
   <article class="card vc">
    <div class="hd"><div><h3>Reduksi emisi portofolio PPN</h3><p>t CO₂e/hari, well-to-wake</p></div><button class="tbtn" data-tv="red" aria-pressed="false"><i data-lucide="table-2" class="ico"></i>Tabel</button></div>
    <div class="lg"><span><span class="sw" style="background:var(--s1)"></span>NH₃ blue</span><span><span class="sw" style="background:var(--s2)"></span>Biofuel jelantah (B30 + HVO)</span></div>
    <div class="chart" id="cRed" role="img" aria-label="Grafik kolom bertumpuk reduksi emisi per tahun dan skenario"></div>
    <div class="tv scroll" id="tv-red"></div>
-   <p class="vnote">Faktor: NH₃ 0,654; B30 0,864; HVO 3,40 t CO₂e/t. Transisi green (usulan) menambah +28 / +171 t/hari pada 2035 / 2040 (optimis).</p>
+   <p class="vnote">Faktor: NH₃ 0,654; B30 0,864; HVO 3,40 t CO₂e/t. Transisi green (usulan) menambah +40 / +171 t/hari pada 2036 / 2040 (optimis). NH₃ hanya beroperasi pada optimis mulai 2036.</p>
   </article>
   <article class="card vc full">
    <div class="hd"><div><h3>Potensi profit PPN per produk</h3><p id="profUnit">US$/t produk = harga maksimum pembeli − biaya PPN</p></div></div>
@@ -260,8 +260,8 @@ abbr.gl{text-decoration:underline dotted;text-decoration-color:color-mix(in srgb
    <p class="vnote" id="profNote"></p>
   </article>
   <article class="card vc">
-   <div class="hd"><div><h3>Harga pasokan NH₃ per rute</h3><p>US$/t NH₃, basis 2030; garis putus = harga maksimum pembeli</p></div><button class="tbtn" data-tv="rt" aria-pressed="false"><i data-lucide="table-2" class="ico"></i>Tabel</button></div>
-   <div class="lg"><span><span class="sw" style="background:var(--s1)"></span>Blue</span><span><span class="sw" style="background:var(--s2)"></span>Campuran</span><span><span class="sw" style="background:var(--s3)"></span>Green</span><span><span class="sw ln"></span>Harga maks. pembeli</span></div>
+   <div class="hd"><div><h3>Harga pasokan NH₃ per rute</h3><p>US$/t NH₃, basis 2030; garis putus = harga beli maksimum agar PPN tidak rugi</p></div><button class="tbtn" data-tv="rt" aria-pressed="false"><i data-lucide="table-2" class="ico"></i>Tabel</button></div>
+   <div class="lg"><span><span class="sw" style="background:var(--s1)"></span>Blue</span><span><span class="sw" style="background:var(--s2)"></span>Campuran</span><span><span class="sw" style="background:var(--s3)"></span>Green</span><span><span class="sw ln"></span>Harga beli maksimum</span></div>
    <div class="chart" id="cRt" role="img" aria-label="Grafik rentang harga pasokan NH3 per rute"></div>
    <div class="tv scroll" id="tv-rt"></div>
   </article>
@@ -478,7 +478,6 @@ const GL={
 'RPP':'Rancangan Peraturan Pemerintah.',
 'LoI':'Letter of intent: surat minat sebelum kontrak.',
 'FID':'Final investment decision: keputusan investasi final suatu proyek.',
-'PA':'Price agreement: perjanjian harga pasokan jangka panjang.',
 'PPN':'PT Pertamina Patra Niaga.',
 'agregator':'Peran PPN: membeli bahan bakar dari produsen lalu menjual dan menyalurkannya ke kapal, tanpa membangun pabrik.',
 'bunkering':'Pengisian bahan bakar ke kapal.',
@@ -491,8 +490,8 @@ const GL={
 'G1a':'Gerbang April 2027: hasil MEPC 86 dan sidang teknis IMO.',
 'G1R':'Gerbang Oktober 2027: hasil MEPC 87, penentu skenario optimis, moderat, atau pesimis.',
 'G2':'Gerbang Desember 2028: pilot NH₃ (LoI pembeli dan pasokan) dan izin jual bio-blend.',
-'G3':'Gerbang 2031 (paling cepat 2030): kontrak pembeli ≥150 ribu t/th sebelum aset bunker NH₃.',
-'G4':'Gerbang 2035: keputusan kemitraan atau pabrik produksi NH₃.',
+'G3':'Gerbang komersial NH₃, ditinjau tiap tahun mulai 2031: volume pembeli ≥150 ribu t/th dan marjin ≥US$75/t. Acuan ekonomi 2036.',
+'G4':'Gerbang setelah G3 lolos, tidak sebelum 2035: keputusan kemitraan atau pabrik produksi NH₃.',
 'MB1':'Milestone bio-blend Apr 2027: kategori ILUC dan nilai default IMO.',
 'MB2':'Milestone bio-blend Sep 2027: uji lab biodiesel jelantah dalam MFO LS.',
 'MB3':'Milestone bio-blend Okt 2027–Jun 2028: uji 1–2 kapal ±1.000 jam.',
@@ -553,7 +552,7 @@ function render(){
   $('#kEwsBar').innerHTML=['red','amber','green'].map(s=>`<span class="d-${s}" style="flex:${cnt(s)}" title="${ST[s]}: ${cnt(s)}"></span>`).join('');
   $('#kEwsBar').setAttribute('aria-label',`${cnt('red')} kritis, ${cnt('amber')} waspada, ${cnt('green')} aman dari ${tot}`);
   const s0=(D.kajian?.npv||[]).find(x=>x.k.startsWith('S0'));
-  if(s0){$('#kNpv').textContent=`${sg(s0.opt)} jt`;$('#kNpvS').textContent=`US$ · moderat ${sg(s0.mod)} · pesimis −11,4`}
+  if(s0){$('#kNpv').textContent=`${sg(s0.tur)} jt`;$('#kNpvS').textContent='US$ · beli 475/t, mulai 2036 · moderat dan pesimis tidak dijalankan'}
   const dly=daily();$('#kNews').textContent=dly.reduce((a,b)=>a+b.neg+b.pos+b.neu,0);spark(dly);
   $('#notes').innerHTML=L(D.meta.notes||D.meta.assessment_note).map(t=>`<li>${esc(t)}</li>`).join('')+'<li>Skala risiko: kemungkinan dan dampak 1–5; skor = K × D.</li>';
   const up=new Date(N.updated);
@@ -647,7 +646,7 @@ function ews(){
      <h5>Batas status (usulan) · ${esc(i.ukuran||'')}</h5>${lad(i)}
      ${i.dasar?`<h5>Dasar batas</h5><p>${gl(i.dasar)}</p>`:''}
      ${i.langkah?`<h5>Langkah dan pemantauan</h5><p>${gl(i.langkah)}</p>`:''}
-     <h5>Bacaan</h5><p>${fmt(i.as_of)}${i.sumber_bacaan?' · '+esc(i.sumber_bacaan):''}. ${i.calon?'Status masih calon; menjadi resmi bila bacaan berikutnya sama.':'Status resmi (dua bacaan berturut-turut sama).'}</p>
+     <h5>Bacaan</h5><p>${fmt(i.as_of)}${i.sumber_bacaan?' · '+esc(i.sumber_bacaan):''}. ${i.calon?'Status masih calon; menjadi resmi bila data terbitan berikutnya memberi status sama.':'Status resmi (dua data terbitan berbeda memberi status sama).'}</p>
     </div></details>
     <div class="meta"><span>Per ${fmt(i.as_of)}${i.stale?' · <span class="stale">perlu data baru</span>':''}</span>${(i.risks||[]).map(rk).join('')}${(i.papers||[]).map(qk).join('')}</div>
     <div class="meta">${(i.src||[]).map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${icon('external-link','ico')} ${esc(s.t)}</a>`).join('')}</div></article>`).join('');
@@ -666,7 +665,7 @@ $('#ewsFilter').addEventListener('click',e=>{const b=e.target.closest('button');
 
 /* angka kunci */
 function keypts(){const K=D.kajian;if(!K){$('#angka').hidden=true;return}
-  const heads=['NPV','Reduksi','Profit','NH₃ green'];
+  const heads=['NPV','Reduksi','Profit','Rute Uni Eropa'];
   $('#keypts').innerHTML=L(K.points).map((t,i)=>`<div class="card kp"><b>${esc(heads[i]||'Temuan')}</b>${gl(t)}</div>`).join('')}
 const ticks=(a,b,n=5)=>{const span=b-a,st0=Math.pow(10,Math.floor(Math.log10(span/n))),st=[1,2,2.5,5,10].map(m=>m*st0).find(s=>span/s<=n)||st0*10;const out=[];for(let v=Math.ceil(a/st)*st;v<=b+1e-9;v+=st)out.push(+v.toFixed(6));return out};
 function rbar(x0,x1,y,h,r=4){/* bar horizontal, ujung data membulat */const l=Math.min(x0,x1),w=Math.abs(x1-x0);if(w<1)return '';r=Math.min(r,w,h/2);
@@ -680,14 +679,14 @@ function npvChart(){const el=$('#cNpv'),K=D.kajian;if(!K)return;const W=el.clien
   const lo=-20,hi=60,x=v=>LW+(v-lo)/(hi-lo)*(W-LW-RP);
   let g='';ticks(lo,hi,4).forEach(t=>{g+=`<line x1="${x(t)}" y1="${top-6}" x2="${x(t)}" y2="${H-6}" stroke="var(--grid)"/><text x="${x(t)}" y="${top-12}" text-anchor="middle" font-size="11.5" fill="var(--mute)" class="num">${nf(t)}</text>`});
   rows.forEach((r,i)=>{const y=top+i*band,hl=r.k.startsWith('S0');
-    g+=`<g class="hit" tabindex="0" data-tip="<b>${esc(r.k)}</b><br><span class='k' style='background:var(--s1)'></span>Optimis ${sg(r.opt)}<br><span class='k' style='background:var(--s2)'></span>Moderat ${sg(r.mod)}<br>${esc(r.note)}"><rect class="hb" x="0" y="${y}" width="${W}" height="${band}" rx="8" fill="${hl?'color-mix(in srgb,var(--sea) 7%,transparent)':'transparent'}"/>
+    g+=`<g class="hit" tabindex="0" data-tip="<b>${esc(r.k)}</b><br><span class='k' style='background:var(--s1)'></span>Acuan ${r.tur==null?(r.stop?'tidak dijalankan':'–'):sg(r.tur)}<br><span class='k' style='background:var(--s2)'></span>Marjin target ${r.tgt==null?'–':sg(r.tgt)}<br>${esc(r.note)}"><rect class="hb" x="0" y="${y}" width="${W}" height="${band}" rx="8" fill="${hl?'color-mix(in srgb,var(--sea) 7%,transparent)':'transparent'}"/>
      <text x="8" y="${y+(narrow?27:20)}" font-size="13" font-weight="${hl?700:600}" fill="var(--ink)">${esc(narrow?r.k.split(' ')[0]:r.k)}</text>${narrow?'':`<text x="8" y="${y+36}" font-size="11.5" fill="var(--mute)">${esc(r.note)}</text>`}`;
-    [['opt','var(--s1)',y+band/2-bh-1],['mod','var(--s2)',y+band/2+1]].forEach(([k,c,yy])=>{const v=r[k];g+=`<path d="${rbar(x(0),x(v),yy,bh)}" fill="${c}"/>`;
+    [['tur','var(--s1)',y+band/2-bh-1],['tgt','var(--s2)',y+band/2+1]].forEach(([k,c,yy])=>{const v=r[k];if(v==null){if(k==='tur')g+=`<text x="${x(0)+5}" y="${yy+bh-2}" font-size="11.5" fill="var(--mute)">${r.stop?'tidak dijalankan':'–'}</text>`;return}g+=`<path d="${rbar(x(0),x(v),yy,bh)}" fill="${c}"/>`;
       const tx=v>=0?x(v)+5:x(v)-5;g+=`<text x="${tx}" y="${yy+bh-2}" font-size="11.5" font-weight="600" fill="var(--ink2)" text-anchor="${v>=0?'start':'end'}" class="num">${sg(v)}</text>`});
     g+='</g>'});
   g+=`<line x1="${x(0)}" y1="${top-6}" x2="${x(0)}" y2="${H-6}" stroke="var(--ink2)" stroke-width="1"/>`;
   el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}">${g}</svg>`;bindTips(el);
-  tv('npv',['Skenario','Optimis','Moderat','Keterangan'],rows.map(r=>[r.k,sg(r.opt),sg(r.mod),r.note]))}
+  tv('npv',['Kemungkinan (optimis)','Acuan','Marjin target tercapai','Keterangan'],rows.map(r=>[r.k,r.tur==null?(r.stop?'tidak dijalankan':'–'):sg(r.tur),r.tgt==null?'–':sg(r.tgt),r.note]))}
 
 function redChart(){const el=$('#cRed'),K=D.kajian;if(!K)return;const W=el.clientWidth;if(!W)return;
   const R=K.reduksi.rows,years=[...new Set(R.map(r=>r.y))],H=300,top=24,bot=48,LP=44,mx=2000,y=v=>H-bot-(v/mx)*(H-top-bot);
@@ -708,18 +707,18 @@ function redChart(){const el=$('#cRed'),K=D.kajian;if(!K)return;const W=el.clien
 function rtChart(){const el=$('#cRt'),K=D.kajian;if(!K)return;const W=el.clientWidth;if(!W)return;
   const it=K.routes.items,refs=K.routes.refs,narrow=W<520,LW=narrow?120:178,RP=70,band=42,top=54,H=top+it.length*band+26;
   const lo=400,hi=1400,x=v=>LW+(v-lo)/(hi-lo)*(W-LW-RP),col={blue:'var(--s1)',green:'var(--s3)',mix:'var(--s2)'};
-  let g='';ticks(lo,hi,5).forEach(t=>{g+=`<line x1="${x(t)}" y1="${top-6}" x2="${x(t)}" y2="${H-26}" stroke="var(--grid)"/><text x="${x(t)}" y="${H-8}" text-anchor="middle" font-size="11.5" fill="var(--mute)" class="num">${nf(t)}</text>`});
+  let g='';ticks(lo,hi,narrow?2:5).forEach(t=>{g+=`<line x1="${x(t)}" y1="${top-6}" x2="${x(t)}" y2="${H-26}" stroke="var(--grid)"/><text x="${x(t)}" y="${H-8}" text-anchor="middle" font-size="11.5" fill="var(--mute)" class="num">${nf(t)}</text>`});
   it.forEach((r,i)=>{const y=top+i*band+band/2,pt=r.lo===r.hi,lab=pt?nf(r.lo):`${nf(r.lo)}–${nf(r.hi)}`;
     g+=`<g class="hit" tabindex="0" data-tip="<b>${esc(r.k)}</b><br>US$${lab}/t NH₃"><rect class="hb" x="0" y="${y-band/2}" width="${W}" height="${band}" rx="8" fill="transparent"/><text x="8" y="${y+4}" font-size="12.5" font-weight="600" fill="var(--ink)">${esc(narrow?r.k.replace('Green · ','').replace('Blue · ','B · '):r.k)}</text>`;
     g+=pt?`<circle cx="${x(r.lo)}" cy="${y}" r="6" fill="${col[r.t]}" stroke="var(--panel)" stroke-width="2"/>`:`<rect x="${x(r.lo)}" y="${y-6}" width="${x(r.hi)-x(r.lo)}" height="12" rx="6" fill="${col[r.t]}"/>`;
     g+=`<text x="${x(r.hi)+(pt?10:6)}" y="${y+4}" font-size="11.5" font-weight="600" fill="var(--ink2)" class="num">${lab}</text></g>`});
   refs.forEach((r,k)=>{const xx=x(r.v);g+=`<line x1="${xx}" y1="${top-8}" x2="${xx}" y2="${H-26}" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="6 4"/>
-    <text x="${xx}" y="${top-12-(refs.length-1-k)*15}" text-anchor="${xx>W*.62?'end':'start'}" dx="${xx>W*.62?-5:5}" font-size="11.5" fill="var(--ink2)"><tspan font-weight="700" class="num">${nf(r.v)}</tspan> ${esc(narrow?'':r.k.replace('Harga maks. pembeli green, ','maks. '))}</text>`});
+    <text x="${xx}" y="${top-12-(refs.length-1-k)*15}" text-anchor="${xx>W*.62?'end':'start'}" dx="${xx>W*.62?-5:5}" font-size="11.5" fill="var(--ink2)"><tspan font-weight="700" class="num">${nf(r.v)}</tspan> ${esc(narrow?'':r.k.replace('Harga beli maks. green, ','maks. '))}</text>`});
   el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}">${g}</svg>`;bindTips(el);
   tv('rt',['Rute','Rendah','Tinggi'],it.map(r=>[r.k,nf(r.lo),nf(r.hi)]).concat(refs.map(r=>[r.k,nf(r.v),''])))}
 
 function heat(){const P=D.kajian?.profit;if(!P)return;const mx=Math.max(...P.rows.flatMap(r=>r.v.map(Math.abs)));
-  const cell=(v,g)=>{const a=Math.round(12+Math.min(1,Math.abs(v)/mx)*46),c=v>=0?'var(--pos)':'var(--neg)',ok=v>=P.be[g];
+  const cell=(v,g)=>{if(v==null)return '<td title="tidak diakui aturan FuelEU">–</td>';const a=Math.round(12+Math.min(1,Math.abs(v)/mx)*46),c=v>=0?'var(--pos)':'var(--neg)',ok=v>=P.be[g];
     return `<td style="background:color-mix(in srgb,${c} ${v===0?0:a}%,var(--panel))">${sg(v,0)}${ok?`<span class="ok" title="di atas marjin impas">${icon('check','ico')}</span>`:''}</td>`};
   $('#heat').innerHTML=`<thead><tr><th>Kondisi</th>${P.cols.map(c=>`<th>${esc(c.k)}</th>`).join('')}</tr></thead><tbody>${P.rows.map(r=>`<tr><td>${esc(r.k)}</td>${r.v.map((v,i)=>cell(v,P.cols[i].g)).join('')}</tr>`).join('')}</tbody>`;
   $('#profUnit').textContent=`${P.unit} · harga maksimum pembeli − biaya PPN`;$('#profNote').textContent=P.note}
