@@ -1,8 +1,187 @@
 {
- "updated": "2026-12-30T22:46:10Z",
- "fetched": 436,
+ "updated": "2026-12-31T22:44:36Z",
+ "fetched": 399,
  "errors": [],
  "items": [
+  {
+   "title": "Pupuk Indonesia Jajaki Ammonia Hub Batam Senilai 500 Juta Dollar AS",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSjBFRWIyRW5zYVVKUkVSdHg2ZG5SVzA4RWlZTkp2QnMxbFUyZmU2cW9XYXdSeExVdW9EQ0NRRXdXSlNXVXFFLUlnQ0VwQ1FJa253NmNXQllhY2dETjBBaGRYMzE2WlIwbmhLZzVlV3Y0cUJUZzkzWk54TFpNRUdJenVPdGFHUnA1bFA4aFZmWTIzSk5lOUhv?oc=5",
+   "source": "gadget.qoo10.co.id",
+   "date": "2026-12-31",
+   "lang": "id",
+   "query": "amonia bahan bakar kapal",
+   "risks": [
+    "R3",
+    "R8"
+   ],
+   "papers": [
+    "Q1",
+    "Q3",
+    "Q4"
+   ],
+   "signal": "neu",
+   "score": 2.5,
+   "id": "26f2dbdb52"
+  },
+  {
+   "title": "Malaysia's PTP conducts first SIMOPS methanol bunkering",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFVGSlI1N2MyM2hCRTdoOUFiRkJTaXRsZXlsQndZdnBpVVo2LWc1ZGpCWnVKd2pWa1lxQjlOOGFQV1c5UTJHOGpGbUVIZ0VDU2wydEZ1ajJwRm1adnZKeFhJa3NSZVRBWV9oVGRzUHVWOHJMdnpvSzZMeVNVZnZZZjNoLWpQNTg0aVBJWHlYSTJkUFhH?oc=5",
+   "source": "https://www.engine.online/",
+   "date": "2026-12-31",
+   "lang": "en",
+   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "pos",
+   "score": 2.0,
+   "id": "6ec03a3bef"
+  },
+  {
+   "title": "Port of Tanjung Pelepas completes Malaysia’s first-ever SIMOPS green methanol bunkering",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHhxMm9RUUR4SUx6OVJ3a2RyYlVLa0JJTFN3M2VLbmRYUGppODhxV1gwMnh4blpNZkRiVDF2b2hEXzRmX0JwQW1TbFZla01RUHFjMFNzNm03SVJieTZqU2ctanBsM05COHluWjRsdXlSOVZ0b19BN21IYTdCcnBjSHRMaEZJYTZlRHRNUjhVRERMZzJKWnBJbnMxdkF3ajlnSkFrUW1PdDBOWE5fejV1VnpXV1VVSjhPNVdpckVuVQ?oc=5",
+   "source": "Manifold Times",
+   "date": "2026-12-31",
+   "lang": "en",
+   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "pos",
+   "score": 2.0,
+   "id": "4040481693"
+  },
+  {
+   "title": "China Coal launches 149,500-tonne green ammonia complex in Inner Mongolia",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM1A5MmRRb0QzaHQ2WG5uV2o5b2pKUVRhT3VBNTFCdkNoNU5lT3BvYTJYVnk3X1kzdlpIc1ZreGFsV0dJdHA4LUJMWmtpVjd4Q1B6N0FyOUZwdlBCRzRPLTlkWlUzZlFYVlNsV3FNaHd4TXVwQUhlYXhZVnVoR3ZpTEFFMjE3S1MwcVhfcDZWb1JucE1MRS1Ybjdicw?oc=5",
+   "source": "energynews.pro",
+   "date": "2026-12-31",
+   "lang": "en",
+   "query": "\"green ammonia\" price OR offtake",
+   "risks": [
+    "R3"
+   ],
+   "papers": [
+    "Q1",
+    "Q4"
+   ],
+   "signal": "pos",
+   "score": 1.5,
+   "id": "f733c793ed"
+  },
+  {
+   "title": "Tanker News Roundup | December 31 – Chinese asphalt carrier trials, LNG bunkering ship launch and more",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNkpzRFlaZEc4WlJtY2I5NjltRE9qejRiMl93a1BRaEMzUGNxUm1mZ2VSbXk0ZXBsUS1xdFJDeUc3VXhLLXlIcG95aGZTTE8yc2QxUWhSZjRPaUZCdjVGRTQ2TzRfZ3Z2cHhKeng1UkhVZ1Q5ckpPLVJYMXFGdmNfN2ZCV3FWby1vLS1EVE4wSlVzRzQtR0RzVkl2VkRJRFYwekNPV1JYOWRqWE5lbHJEdEJudmFUcjJhVmJLUldZUnlkN2h1UE1pOHBlbV8xYTZ0bnVoRjl2Nl9DcnAy0gHqAUFVX3lxTE9pMGdBWk1hNWFLeXZ6R0pRbE1hQ2ctYXEtTGNHdXFia1ZjU1dGbE5QdVdfSHMxQ1UwcEc5N1luY2prWTcxcVJZZFJMYzhWSWR0aGsyMkJhSFkxbzZjWXhuQUtuVEI2dzNQUzkyRUNkNnFRYU1tbzlvWVRlSV9oMjRSTXctM2tnR0ZtMW9xMmQ5UG1uU1B6WFZkSnNqQTZINXBmSnNlWHZITmdFdW1ONG85VzMxbTF5QWlvUkllcjZoNzZ0ZVhIS2FTMklYNjZHSDFrckVBZjdfcmRxLWh2djRhZ253Z2VsVFdKZw?oc=5",
+   "source": "Baird Maritime",
+   "date": "2026-12-31",
+   "lang": "en",
+   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "pos",
+   "score": 1.5,
+   "id": "7972bacdbe"
+  },
+  {
+   "title": "LNG Bunkering Ship Market: Growth Opportunity for South Korean Shipbuilders - News and Statistics",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlNoZDcyQml2TTVLal9fVExqdW5ZUmRnclNJVm5LV3dIeTR2NmJNZ2RvekxTNENka1ZjZTFFM2FLWnlLT1lKdzZoNHpORG1Hek5BWUVoWDR2U1hIUXJwaEsydTljR0hkVXVxbXRCa1hOY0tYREE0c1Fya0pqMGZCUjhvWkFsSGNDTFJPVEF2S1F3d2tCWlF5U2hPbw?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-31",
+   "lang": "en",
+   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "3b35cea5c0"
+  },
+  {
+   "title": "Jiangnan Shipyard Launches LNG Bunkering Vessel for SIPG in Shanghai, China",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1VuRGpYQmkwVjJVNjNmeTNheUZtcFVlVHMyYmtsYlRNenVRUWVwUi1jc0VTdGRKWmVpN1N6dWRqWjFNRExnTTd2NXlBZWZsUW1JWE5aOHVxWXozdGdLSTNkN1pJcklWYW1WZjVnNU1JMk5lSWpKSmJmakhpWnJ4aDl3anNaWGRkS1FIeEFpSnU4T0Q0eGdiZ240R3N2MU9xa0tqVzlTQmpWZk5KSE0zVHI3SElmRzJiTE1NX2lB?oc=5",
+   "source": "DataPortuaria",
+   "date": "2026-12-31",
+   "lang": "en",
+   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "pos",
+   "score": 1.5,
+   "id": "375b1193b2"
+  },
+  {
+   "title": "Malaysia Completes First Simultaneous Green Methanol Bunkering at Tanjung Pelepas",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQTZ4Tm5ya3RpbE1mMXY3OTU1U1JyM0RRbGp3MDgtT3BFX3FyLVFDMnNSUGtWeEEwWE1zM0hZeExFc0E0UWdmQndycmNuRXlxV3JlUmtRU184MlZVSU5UR3luN09xMVI5emlrSkRnenV6bEVGWko3YktZSlEyb2ZjdU9vSXFqVlVjQ0toSjMwSkRlTVN6cmtJV1BFdWJnNWJYbmVRXzgtNXgwenJiUTVYSmRWaEl0TDN3cTc3bVJwa0dmdw?oc=5",
+   "source": "Ship & Bunker",
+   "date": "2026-12-31",
+   "lang": "en",
+   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "pos",
+   "score": 1.5,
+   "id": "3119343801"
+  },
+  {
+   "title": "Minyak Sawit Tembus MYR 4.800 per Ton, Sentimen Ekspor dan Mandat B50 Jadi Penopang",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUk83Xy1TdU5FdDdMcHFjTlZHQUFGZUZBTnc5WjBTNTVyOFVFQ2hSbG5IMXFJUWpXS2gtTDRGczRBMzZVU2xSWHNSZkVyUnJzUmlHV2gzbk1LVlVKZVV4dFkwWmtCc1dXU21kZTJ4TWpZNXRRUmNKTG5xLXM1YUhWVlpYbFVjZm5HNHJ3UUpTSVZJYm50R2F2ck9BVjhkb2FfdFVvQUdTXzZMMTdhOVloZjd3?oc=5",
+   "source": "Inforiau",
+   "date": "2026-12-31",
+   "lang": "id",
+   "query": "B50 biodiesel kapal",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "970042c0f5"
+  },
+  {
+   "title": "Target Ammonia Bunkering di Batam, Pupuk Indonesia Siap Investasi 500 Juta USD",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3lhYngxX2t4M3p4aUl4ZFZ0eTRzTjFlVzFoLW9jaXlSUXh1V1B0elAtQUVhUHBpbjc3eUNGVmxMLVNkZFVILXYtc3hBd2dXQ196SFhyNW9FYWhEbVR6U1VrNi1iM0pSdkpTX1NUZE1PVVVUNi0zeXhRc2g0STFJajBWTFVkNDMtTXdPWWY0UXpReTNOM0dBZTdmT1c1R290R3ZLcXJ4UTlLNHFNMWUxX2Q2UmxTT0oxeGxVMl9STDQ?oc=5",
+   "source": "RRI.co.id",
+   "date": "2026-12-30",
+   "lang": "id",
+   "query": "amonia bahan bakar kapal",
+   "risks": [
+    "R3",
+    "R4",
+    "R8"
+   ],
+   "papers": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "signal": "neu",
+   "score": 4.0,
+   "id": "99ee1fc645"
+  },
   {
    "title": "Zhoushan Conducts 1,150 MT Green Ammonia Bunkering Operation",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnN1VWZiMUtLQ2hVbHBQVi01cVZoYy0wNnBKTngwbmNERjlMQXJUanpQSF9ZMWxIX0FlbG9DVm82alpVVHJ2S3daSHI3YWM4S0tETWZkQmx5SDkxMWs4dDRHNEswdnlOLTJFak43aXkzWVpNenBYTUVGeUU0RXBqa1N2anhtMGg0M2k1V2Fka2gwbUtjQjZQMl9FbUl6YlRwb2NFaA?oc=5",
@@ -447,6 +626,23 @@
    "id": "c285c6518b"
   },
   {
+   "title": "Saat Sawit Harus Mencukupi Solar B50 dan Minyak Goreng",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYU9ZOFNqbThsRllCNU0wd0dvRTZtNVo1SlVJMkJrMHBCOUpzTVRiMk1GN3hVaEVfeGdPUHVGUEg4VFdyNWNmRXdoaXdoTmJZTTB6Uk1rTFRnV3pKczR4WXlmQmllUGE2V2RxNDBWNmRCalNVUUEyc2U4YVpPUUNKaDgydHFicVhQYVlnRg?oc=5",
+   "source": "Kompas.id",
+   "date": "2026-12-26",
+   "lang": "id",
+   "query": "B50 biodiesel kapal",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "6d3ca30994"
+  },
+  {
    "title": "Pupuk Indonesia Olah Karbon dan Amonia untuk Transformasi Industri Hijau",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHlSQ2szTzl5NmpnUmRlQmhQQzZRU01HOXpvWHZsNTZNem9CSVVLWTdSTXlxSXhXcjhwaTV0T2M1UDg1eVNwanF6eHE1RTBKOG12RFpZUTdEQTBTeUN1UW44cXdac25qc3dnTDUyM2Z2dEktZXFwMWlxb0d6bGJzWXVJM0VUMnFoaXo5Q2NLZmpudw?oc=5",
    "source": "gadget.qoo10.co.id",
@@ -622,6 +818,40 @@
    "signal": "neu",
    "score": 2.0,
    "id": "87215586f7"
+  },
+  {
+   "title": "China Completes First Domestic Ammonia Bunkering Operation",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWRkVU5WSnJTSzFCT1p1RWlvM2Z5ZkdiSG9ZeW5jMzZtX1ZNSXdGc1ZIVFlFYnlDRng3MnVfa3kzVXB5MmFZQ0R4dUt6dEwyRlY4UUExUC1RbGs0MUV2bVVSQU0wLXlaRWg3NjNQUkQ0MFlMdFBxM0tLSjNrRHhyLUVEeDRaYTZnaTc1VEdQMDJqeVpiVGpnM0JTN1doX1cybGxF?oc=5",
+   "source": "Ship & Bunker",
+   "date": "2026-12-24",
+   "lang": "en",
+   "query": "\"ammonia bunkering\"",
+   "risks": [
+    "R4"
+   ],
+   "papers": [
+    "Q2"
+   ],
+   "signal": "pos",
+   "score": 2.0,
+   "id": "84e50af087"
+  },
+  {
+   "title": "Biodiesel B50 Butuh Ekstra 4 Juta Ton Sawit, Dana BPDP Tembus Rp40 Triliun",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWWdaTlJoZUxpTTJCbVZ5UzFWVm5oTHlhYzZUdmxuRnN6ajJQY0lsdXpVanBJT2dqbkRPYk9WQzJfN2pvT05xWDVzaFhQWEdIN29USHUzVnl5b2VvdllzWkpqT0dNc0h6RVlXUjd3SDN5VTNpbTFZTGpUWGp2UUVlSzI3OWs1VTBBSEU3OG1LcUZlWG92Zkk2b0lxWF9DU3pfbjlxM1dlSVNhNWxDSGlSWUdSbXpjZEtreFduYzhXeWtjVmdlb2ZuZjl5QTkxVmvSAdQBQVVfeXFMUERvLTJjV0cwSE03WHlXaENUVkJDQU9sbnAwN2pZZUdHeV9aTkxBWWxkY0J3WU13SjlwUXdMQktCR0hxSjd4bjZSR1BNczcyaWlSeHVBSkt4WlRMeUZ6eFRldjdHSnhQSERoSlQ5S0xTVDEyNzZyalM3Tmpxay1ZRGxzTjVuVjZXbllwcWRzRUVCMDhMQVVSMmk4UG9nQ0wzTFFRWWppbzZIbUk5a28tQnJyVDJKQklvb3BCS19obkJSOHAwUmZMQ3Bfb250Tm5Kc0hPQ2s?oc=5",
+   "source": "Radar Situbondo",
+   "date": "2026-12-24",
+   "lang": "id",
+   "query": "B50 biodiesel kapal",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 2.0,
+   "id": "858b6c26e4"
   },
   {
    "title": "CIMC SOE completes keel laying for five LNG bunkering vessels, including one for Equatorial",
@@ -1274,6 +1504,23 @@
    "signal": "neu",
    "score": 1.5,
    "id": "b5934a29d4"
+  },
+  {
+   "title": "BPCL likely to begin Vizhinjam LNG bunkering project work in Jan",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVFNOZFduWlU2emVKWGIzbDE1LUZWMDRWNmRwRGk5NHlIZE4xbFhOXzFmYnpCUlM2RGIyWk9WNmwySElELUdLWXJ0T1RRWDJJdWE0emlKcUtqS0lCRkduTzVQWkYxTTM5M2ZEN3l3NnJ3TUhQbHdWZjRkTkhRZXB2bkpCbHBFMVBsRk1ybVlUcWRlZElVV0QteEJWZXRhSmtUUFVHbFNackx4R0lXZlVtbWpreFN3djRzSlNnQkNqSml0dHBXQ3N3OXg2UjhtblV5bllZRU0zQzBFdnJaOXZIYk50bGjSAeoBQVVfeXFMTlRpNl9WV2tkNW4yVEdCT0F2b1lJVVNSVW9MdXBVTnRsazN5TzlRcWQxcmhnTHZxeTEtR3hGYTFPemhSbl9UMUxrWWlUd3hXTFpFeUJYeXJmV0VoZTM4NTFQR0o1d2Y0YkpDQUpIN3lyQzJFTlpvekR3Z19reTJVN1YyWXVzNjNwQ3FXYjlUbFA0RG4ycEhIZUR2bXhxNWdHTWNRWTJGQTlfLS1JVEwyUVo0blE0Zm5HUUJBLTdpZVJGZHl5bEhZY0RDSlpkUTRDanMyYnp4ODJkU3NmczUtdkJobS1GWjZRTjF3?oc=5",
+   "source": "The Times of India",
+   "date": "2026-12-22",
+   "lang": "en",
+   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "b899f20dc1"
   },
   {
    "title": "First Main Engine Started on Royal Caribbean's New LNG-Fuelled Cruise Ship",
@@ -1990,6 +2237,23 @@
    "signal": "neu",
    "score": 1.5,
    "id": "f88f23d44f"
+  },
+  {
+   "title": "China: Ningbo-Zhoushan Port’s annual bonded LNG bunkering volume tops 300,000 cbm",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXlIWEdYYjRoTmVPd25JbnR5b0tVZ2FaMWVKdEx1TWxpS2tiUXBXd3FlS2ZUWE5DNWduSkdyZk5hbWZPUXMyX2ZkbTBHWGpjSmlycFQyRGh2ankwNjBZNUFHZHZsM1pJZ1BVbDhsd1E1SngycGRSS181UkgtUk9pWEZPZUt1ZDFvTGZ3NTdzUFlDWE4tUzZsOFFBR3FJR3Q1U3lPNTViWkI0amVnN0V4WlJ0SlQ?oc=5",
+   "source": "Manifold Times",
+   "date": "2026-12-18",
+   "lang": "en",
+   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
+   "risks": [
+    "R6"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.5,
+   "id": "528f3aef4b"
   },
   {
    "title": "Govt Plans Rs 1,200-Crore Assured Offtake Scheme To Support Small Green Hydrogen Producers",
@@ -5739,6 +6003,23 @@
    "id": "9cf83ffb82"
   },
   {
+   "title": "Prabowo Klaim RI Telah Swasembada BBM Solar Berkat B50 dan E50",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWVp3QzlLZ1ZNYXlwQ3FYQXA0OHdHcmFZVG1BZmtqOUVrOC1NZkd6VFR6bzF6YmxsbjVZR09ocjdicDhjRnRqNERaNmFFeG1Ta05wVXBJeVhQZG5jNFBPeHZyU3NCTlNLa0VWUkphR2xFN3dhRVVZRTRLZW5DcDkwNTg0RkZHZEEzeWgxOWhhY0k5RTdKLXRHSWFaUHByVVR4TzhqRTlxeHB4Sy04cWFNYzdhNGc?oc=5",
+   "source": "Bisnis.com - Ekonomi",
+   "date": "2026-12-06",
+   "lang": "id",
+   "query": "B50 biodiesel kapal",
+   "risks": [
+    "R8"
+   ],
+   "papers": [
+    "Q3"
+   ],
+   "signal": "neu",
+   "score": 1.0,
+   "id": "620b1353e5"
+  },
+  {
    "id": "c04",
    "curated": true,
    "title": "IMO menunda keputusan dekarbonisasi; kritik dari kelompok lingkungan menguat",
@@ -6350,277 +6631,6 @@
    "signal": "neu",
    "score": 1.0,
    "id": "412bd57a92"
-  },
-  {
-   "title": "IMO adopts new environmental rules and advances assessment of greenhouse gas emissions from marine fuels",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pyaVBLaUpXblhfRjVoNWhrWnIzQzN3ajhqS3BBVHFyOVQteFZCMEFtVFUwSzgxTFdsYmQ2a3VTUi1MUVdNWTR0cGROME5idjJnOW0zTkJGcl9FVllZaXpWZjZCWVQ4c1hWcS1FbFJIV0RURW0wZmNFdzVKQnpqWEhCYVlqbUdvT1VMaEFMUnNrSHo0cUNrWlV3?oc=5",
-   "source": "DatamarNews",
-   "date": "2026-12-04",
-   "lang": "en",
-   "query": "MEPC greenhouse gas shipping",
-   "risks": [],
-   "papers": [],
-   "signal": "pos",
-   "score": 1.0,
-   "id": "9d218aa3ad"
-  },
-  {
-   "title": "IMO clean shipping strategy dead in the water, claims US",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXBobjlaY0pLSkRXckR1elBhYk9rRFFpR2FodUJhb3VMcFgzZmcyYWpERUc3STVvWDdzdURYZklvcHBOZnhEbEFpRTBXVkVpZWYyYkdTWUlNTDFKMGZDYU1obWxkSXltQnAzWWZjUExaTkdYVDVEQV9wR1BJcVROQ1haWGJyYmRIVHJaZVczVzZjSXVvTTEtU1VxU3dicm1rZHZzRDZiTlNQR1NCZEE?oc=5",
-   "source": "TradeWinds News",
-   "date": "2026-12-04",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [],
-   "papers": [],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "71fff07768"
-  },
-  {
-   "title": "Everllence Wins Propulsion Order for TT-Line's Two LNG-Fuelled RoPax Ferries",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVV9OazNtZDV1VFZQWEI2eEdaUkEyMThpUjFNZDJ1QXFSR3dLTGFvN0Vpa2ZoemkyTTRiTFFYOGh6T0dDNU1TSEtfZDZ0RmNqT3o4YktjSWFNaTNBUm5XTUFEakp2aTE1Ty1uSlNqYTZRc0E1UjBBRnhLOXFJa3NWNFRodVVlTUdfaTdxdDlKRTVUYjBwaFo4MHVISVoxUFNrcFlhVzYwaEdSdnpDTDZ3c2NONURDSkNuaGlV?oc=5",
-   "source": "Ship & Bunker",
-   "date": "2026-12-04",
-   "lang": "en",
-   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
-   "risks": [
-    "R6"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "pos",
-   "score": 1.0,
-   "id": "5ceb3b5689"
-  },
-  {
-   "title": "IMO Member States agree on next steps in negotiations to reduce greenhouse gas emissions from international shipping - Finnish Government",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYjJuMFdNek5IeWwtekNGTlJyTFZJZEZ3a2JXRmQ1cEV4U1h2bFBreVYyT204V0x3bkdPcDJCa0otVDRRWUpUc0o4Nkx0REpuWXd2anVObFF0cjZXbHFBUzV4RDlCVWxXc0NLWEFybEF2SG1jaTBGNFVfUk1ZWUNyZ0JXWEpGME1CRnJZR1NRYksxSU1ydlZXQ1BhSFJVUFlaR3BvbTZ5M1JlYWVqSE5rQWlXcWZoQXpVN2xkaEVzN3Jab2hLcHBOZ1ozQXgtYUl1Y1lCVWlGVHRwZWZjM0JyY3duVXVvNmdIWl9J?oc=5",
-   "source": "Valtioneuvosto",
-   "date": "2026-12-04",
-   "lang": "en",
-   "query": "MEPC greenhouse gas shipping",
-   "risks": [],
-   "papers": [],
-   "signal": "neu",
-   "score": 1.0,
-   "id": "745e6c79fa"
-  },
-  {
-   "title": "Trelleborg Safety Link Technology Supports World-First Commercial Green Ammonia Bunkering",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUGc2bGpaWVZBYWxlS1hLcFRsdTNsNlpHeFc5azVxb1VkMm5xWXYzbldaR1Nud1M4UnRzQWEwclNWRldSMEt5ZF93LWkzLXY3LUZjRHA3OHNPZi10WVAzQmNMbU9ZbllvSEdjbm12cXNWd3VMYXJZbTN3aVJxby12Q1pOY1M3X1UzMHU1ZHItN2NtQWhIVUJPQ1RIdDNXX1k2dU43TWI2TTV2UmdhTk9QRjEyc04zVjhJMTN1UVhTUnZ3ZFpqcHl4ZlllamlTVEVHSjlrZFExTQ?oc=5",
-   "source": "Fuel Cells Works",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "\"ammonia bunkering\"",
-   "risks": [
-    "R3",
-    "R4"
-   ],
-   "papers": [
-    "Q1",
-    "Q2",
-    "Q4"
-   ],
-   "signal": "pos",
-   "score": 3.0,
-   "id": "df163473a6"
-  },
-  {
-   "title": "AusBioEnergy, Pertamina NRE to study biomethanol plant in Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmZLV0xDTl9GYk1Hd0dsSEt0c2ZJWVV2V3k5QlhvNDE2TU1BZTRtTkh0TVpHT2JzeGNZZnVCTGNBV3J3aTNUbzBvTWtkR1cxNlNqeFpUQ2U5aWhCTmVOeVo5ZUtmeFJiXzRUOGJHMjhIRkVEWGU5QS0yeXlZWGg0Z19fRXJ0TnBHUTJrQlZVc2gzdTFSMWZSRzJOMzVCYTl2OUJTa1E5Z2d4Zw?oc=5",
-   "source": "Petromindo",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "Indonesia ammonia shipping OR bunkering",
-   "risks": [
-    "R6",
-    "R8"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 3.0,
-   "id": "1c98f0c3db"
-  },
-  {
-   "title": "IMO GHG debate remains in limbo as MEPC85 winds down",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFg2WlREVU1RTW15VGItYlVlNWlYTmNWQ2oyQzlfeEdtNm9JYUlUaTMtQTctU2pQWWVuUVFpUHFuc2JTWFBYaVQtY3JBSFZOSVpFMmlaOENHWHphOU1wbmo2THRjbG85Q3c5U2pNVzNOUUN4My1KRm5FSFJudTNSTTJHdHZzSkJFOXJTWUpuaHFmZ0U?oc=5",
-   "source": "Lloyd's List",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [
-    "R1"
-   ],
-   "papers": [
-    "Q1",
-    "Q2"
-   ],
-   "signal": "neu",
-   "score": 3.0,
-   "id": "54d49522bf"
-  },
-  {
-   "title": "Pupuk Indonesia Ranked 69th in Fortune Southeast Asia 500",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd19Cdy1MS0ZqNmF2dTBSUFlZMlRNUlAzSGJFN3FaTkRDNE51Zlc4Z2dvcEpaY0tfMmFMZ3M5UXZBamJYNVdzUnBqbWdnQ1dSeG1XYWV6MGd3U20wLXVfNGJXemg3cGlGVDlNME1mVE9EMjg2Z1hHU3IyUm8yalV1VnRaQ1B4LWZCZjVUNDU2ZVpBcy1OYU1xUnBTSFlkN0NCbzZpdHc5WHR6LW5XVF9URVNMX2dpc1pB?oc=5",
-   "source": "Pupuk Indonesia",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "Indonesia ammonia shipping OR bunkering",
-   "risks": [
-    "R3",
-    "R8"
-   ],
-   "papers": [
-    "Q1",
-    "Q3",
-    "Q4"
-   ],
-   "signal": "neu",
-   "score": 2.0,
-   "id": "84717b650f"
-  },
-  {
-   "title": "Chinese yard begins building two methanol-fuelled river-sea bulk carriers",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRXhUSWlVaGN4am1xRDJvUFA2THRQN1hXeV9YM3hsaWxhMlpkanFqd0ZOeUlNbUtxc29TTnB0QWpPMWtUeTVyUDFxNV9ELVBKVF9ta3hOS0V3VDlBeW5NNFFQamxKRFRVeksxVlN0cVU4RS0zem5uQzc4MkJ1Q1hmMGVxbWpzUlBWQl9DeklTTEtiOGvSAaABQVVfeXFMTkdHWjJ2bDBNYjFFTWpCdk9yeGs1TFNMTHZsdERhdFBTNjBfc0FMMXhEbXdtbTJGblF6RGgtY2oxU0FTLW81cGhsUXN3ZGxnOWFVY0FjR1BvQjUybXJVNFRScmF3N1BsRm5JYnYzR1FLOENabUFNa1d1VjVXZzM5T0ZfZmZmQldtNkVoZEpJdGR2SXlnNURQbktXQ3l2cG1WcQ?oc=5",
-   "source": "Baird Maritime",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "\"methanol-fuelled\" OR \"methanol bunkering\"",
-   "risks": [
-    "R6"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 2.0,
-   "id": "89a44c95ba"
-  },
-  {
-   "title": "Prabowo Sebut Indonesia Sudah Swasembada Solar, Buka Peluang Penerapan Biodiesel",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWmxYV2l2TW0xd2xXQTM0V1lrZUFPLTRsNTJxNEFDdHJNRGFhNjcwM2tSSG9qOWkzWEQxekh3WFEtVjFBRS0wdWREZ1RrNTl2T3pGZGdaODkyVTdQb3poQjBkWHFYYURrcHZGSHFvT3V6U2xRblZPR1EyTEdCaFpIUzlDVWpCTU5HSG0wQTRpdzBtUDdxdWlCV1BYeTk1ZV93R1ZFdHhuTDMzRTVIMUp2VHVvNU16YloxLTNGakd5amtFVTljY3dTd0stQdIB0AFBVV95cUxNZTlvNDFEUmJXS2ZJWXR2ZnNaN1A4c19kbzc3V0lXZS1zMnFVd3I3d29NdHFnU0o4ZnZfdHBjM2VhV1dEeF85UC02Rnk0M2NrTEdDQTU4Yy1PdVFibEwwT2RISmRQQnpjS2lKS2VoVG5qb2hYVkEweWpPdlFmVThfNFV6X3hkUjZuZ0hhcmdqeTh2ZUFob3Zpb3NtaXV4MGdYX2xMcmRnX1JkRTRzZ21hd3lod3FVZlVsVU9IckNHMmg2Qkp0NVJnZDhlOXpobWQx?oc=5",
-   "source": "tvOneNews",
-   "date": "2026-12-03",
-   "lang": "id",
-   "query": "B50 biodiesel kapal",
-   "risks": [
-    "R8"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 2.0,
-   "id": "c0f21706e2"
-  },
-  {
-   "title": "CPG Bunkering adds bunker vessel to boost marine fuel supply in Mozambique",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFQwUFg2dTRaX2FEaVdHQlU4UjNodlF0OWY4LUQ2cmotWk1RTHFGdl9HR2s5bDRmenlMVzNHMFgtTXhodXhQS3RhYnZoRWZiNVRIaS1iaTNjbmpidEZLSGg4NHhHYnhST0V5elZId3Z6b0JRQkN2TU1FNGJOa2hqa1RwTzhxcGtSQV9DQmxxdXlxZ1ZVdk9XUFBDLUxXRTktSDZKOU9GMVBJWDROb1BF?oc=5",
-   "source": "Manifold Times",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "\"ammonia-fuelled\" OR \"ammonia-fueled\" vessel",
-   "risks": [
-    "R4"
-   ],
-   "papers": [
-    "Q2"
-   ],
-   "signal": "neu",
-   "score": 2.0,
-   "id": "051e804e42"
-  },
-  {
-   "title": "IMO’s Net-Zero Framework heads for December as states still divided",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQk1aU1VTdHlZUmRnUXZUR3J4b3Rsd1BHNHdKR0R6VFJMYnBJTDJZRFNZdnZYUnBYTmtLZXZJeTlHU2dUOXQ3MjlIYmRsZS1JZnpzaUVUTTdTWEtmWGx6aGVvUmFoU0t1TnZacGF2YWo4Y1RCdFk3T0dLdGJNeDNLamd3TUxkSHEwejFIamtUa3BqZVNGcFhsbGJERmN5Q1pHcWphUmU0RmxtdS02VnhqQzNocw?oc=5",
-   "source": "Shipping Telegraph",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [
-    "R1"
-   ],
-   "papers": [
-    "Q1",
-    "Q2"
-   ],
-   "signal": "neu",
-   "score": 1.5,
-   "id": "e7573c6022"
-  },
-  {
-   "title": "IMO Net-Zero Framework Faces Major Overhaul as Climate Talks Stall Again",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2RxQUJVS3cycHZva3RZXzV6ZVJIdEFEeV9jWW9ralhMOTdPZ3VoUFpQQkpvZ18zeXNib1BoOThkSnQweGIyQnZSZ29KVVoycnZZdDVMaDBWbktwM0U0MUd2RUZEOFVvM1A5RGhpbElGdjRDQnpuQTU2VzNxRXl0dER1bGs4M0JMSHZtNmhSMUU2LXd5dmVGeHFR?oc=5",
-   "source": "gCaptain",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [
-    "R1"
-   ],
-   "papers": [
-    "Q1",
-    "Q2"
-   ],
-   "signal": "neg",
-   "score": 1.5,
-   "id": "6561dbd51c"
-  },
-  {
-   "title": "Pacific Island States consider legal action over IMO Net-Zero Framework delays",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUkNvTGFpYWItal9HSE1LbUtZeXJYdU5xYy1Qb200ZS1IVDhQb0RybGpsWnV2VVlDQ3hSOHo2UzRxNThhX0FSUmI4dWUta1UzVC0xZktwSzRqUVlLdjRuZWZFQ1RzNHBja3U4V1FjQk9jLTFhS0V6OVVYSnlZZEhDdGpKQUk0MjFkb0tad3llSnhESXgtOXh5X0ZUTEljUExLUUxBVw?oc=5",
-   "source": "safety4sea",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "\"Net-Zero Framework\" IMO",
-   "risks": [
-    "R1"
-   ],
-   "papers": [
-    "Q1",
-    "Q2"
-   ],
-   "signal": "neg",
-   "score": 1.5,
-   "id": "e618208c91"
-  },
-  {
-   "title": "Titan secures refinancing for LNG bunkering fleet and inland operations",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHBWdjBIUEJvc3hqbWV1UFNIWTZ4ajdJaFlNbXNEUlQyMlYyeFNYYURLbDBGQ3FwOHJXU3c0akNMcFhiTVEzb1RPdXdudWlzOFBhZ05PQjE4WlVDWUJjX1JPV0dQUDVwZmRKbmtudFVPVWRubEpUN0NYYjgyaV9mVFlHOTdvU1hoaEJKc3dxMmtnaDNwQUlRMmptMHYyLVlOMHFvQnRpbkdXbzg?oc=5",
-   "source": "Manifold Times",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "\"LNG bunkering\" OR \"LNG-fuelled\" ship",
-   "risks": [
-    "R6"
-   ],
-   "papers": [
-    "Q3"
-   ],
-   "signal": "neu",
-   "score": 1.5,
-   "id": "474c2ca19a"
-  },
-  {
-   "title": "Industry calls for stronger EU ETS to unlock clean shipping and aviation investment",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU0lNR01UWkhVT0pPRmVvV2pjY2dtaXdfQk5GUjRxLVNCTW8yX2FRUl93MWNCYzJGanNQTHJucjc3NVlJVllGUjF1YWYxRWM5T2pBcnFvSEI1U0NSYXo1c3A3bHdSOHBWRXJ0aVR1QkY3d3pFYWo1bzUzTHI3WFFROWFDa2thRnVYRE1RbV9tLTMzc0RndGdMQW5fMmdyM2tWWVRfN05n?oc=5",
-   "source": "Ειδήσεις Πειραιά",
-   "date": "2026-12-03",
-   "lang": "en",
-   "query": "\"FuelEU Maritime\" OR \"EU ETS\" shipping",
-   "risks": [
-    "R7"
-   ],
-   "papers": [
-    "Q1"
-   ],
-   "signal": "neu",
-   "score": 1.5,
-   "id": "d636c6d224"
   },
   {
    "id": "c05",
